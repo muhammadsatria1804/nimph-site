@@ -619,41 +619,6 @@
    "date": "2026-11-26"
   },
   {
-   "id": "IHSG-tutup-24nov",
-   "time": "19.06 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "IHSG naik 0,49% ke 5.241",
-   "impact": {
-    "score": 0,
-    "why": "Kenaikan kecil dan sudah hilang keesokan harinya."
-   },
-   "headline": "IHSG naik 0,49% ke 5.241,59 pada Selasa, sempat menyentuh 5.315",
-   "summary": "IHSG ditutup di 5.241,59 pada Selasa 24 November 2026, naik 25,74 poin atau 0,49%. Pagi IHSG sempat naik ke 5.315, lalu turun ke 5.199 setelah MSCI membantah kabar bahwa status pasar Indonesia aman. Nilai transaksi sekitar Rp11,7 triliun. Sektor keuangan naik 0,89%, sedangkan sektor bahan baku turun 1,66%. Asing beli bersih Rp143,54 miliar, tetapi di pasar reguler hanya Rp49,67 miliar.",
-   "why_it_matters": "Kenaikan ini didorong saham bank besar yang dibeli asing, bukan oleh pasar secara luas.",
-   "status": "confirmed",
-   "event_date": null,
-   "expires": "2026-11-26",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Naik 0,49% Jadi 5.241 Hari Ini (24/11), Net Buy Asing Masuk di Saham-Saham Ini",
-     "url": "https://pusatdata.kontan.co.id/news/ihsg-naik-049-jadi-5241-hari-ini-2411-net-buy-asing-masuk-di-saham-saham-ini",
-     "time": "2026-11-24 19.06 WIB",
-     "primary": false
-    },
-    {
-     "name": "Bloomberg Technoz",
-     "title": "IHSG Fluktuatif Sepanjang Hari, Wait and See Pernyataan MSCI",
-     "url": "https://www.bloombergtechnoz.com/detail-news/128761/ihsg-fluktuatif-sepanjang-hari-wait-and-see-pernyataan-msci",
-     "time": "2026-11-24 17.15 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-25"
-  },
-  {
    "id": "CUAN-turun-setelah-ara",
    "time": "16.33 WIB",
    "tickers": [
@@ -684,88 +649,6 @@
      "title": "Asing Net Buy Rp143,5 Miliar, 10 Saham Ini Justru Banyak Dilepas",
      "url": "https://www.cnbcindonesia.com/market/20261125064752-17-788122/asing-net-buy-rp1435-miliar-10-saham-ini-justru-banyak-dilepas",
      "time": "2026-11-25 07.35 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-25"
-  },
-  {
-   "id": "rupiah-rekor-terlemah-25nov",
-   "time": "16.17 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rupiah ditutup terlemah sepanjang masa",
-   "impact": {
-    "score": -1,
-    "why": "Rupiah yang lemah membuat dana asing enggan masuk dan menekan saham yang punya utang dolar."
-   },
-   "headline": "Rupiah ditutup di sekitar Rp18.310 sampai Rp18.332 per dolar AS, terlemah sepanjang sejarah",
-   "summary": "Rupiah ditutup melemah sekitar 0,5% pada Rabu 25 November 2026, ke Rp18.310 (Refinitiv), Rp18.319, atau Rp18.332 per dolar AS (Bloomberg). Kurs acuan Bank Indonesia (JISDOR) Rp18.303, turun 0,54%. Penyebabnya dolar AS yang menguat karena pasar memperkirakan bunga Amerika naik lagi Desember, dan ketidakpastian status MSCI. Deputi Gubernur Senior BI Destry Damayanti mengatakan rupiah sudah melemah 9,54% sejak awal tahun sampai 23 November.",
-   "why_it_matters": "Selama rupiah terus mencetak rekor terlemah, asing cenderung menjual saham Indonesia. Hati-hati dengan saham yang banyak berutang dalam dolar.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Rupiah Terjungkal ke Rp 18.332, Ketidakpastian MSCI Tekan Pasar Domestik",
-     "url": "https://investasi.kontan.co.id/news/rupiah-terjungkal-ke-rp-18332-ketidakpastian-msci-tekan-pasar-domestik",
-     "time": "2026-11-25 16.17 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Rupiah Ditutup di Rp18.310/US$, Terlemah Sepanjang Masa",
-     "url": "https://www.cnbcindonesia.com/market/20261125145703-17-788383/rupiah-ditutup-di-rp18310-us--terlemah-sepanjang-masa",
-     "time": "2026-11-25 15.05 WIB",
-     "primary": false
-    },
-    {
-     "name": "Bloomberg Technoz",
-     "title": "Rupiah Melemah Sepanjang Sejarah, Ditutup di Rp18.319/US$",
-     "url": "https://www.bloombergtechnoz.com/detail-news/128878/rupiah-melemah-sepanjang-sejarah-ditutup-di-rp18-319-us",
-     "time": "2026-11-25 15.17 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-25"
-  },
-  {
-   "id": "IHSG-tutup-25nov",
-   "time": "16.08 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "IHSG turun 0,84% ke 5.197",
-   "impact": {
-    "score": -1,
-    "why": "Pasar kembali turun karena kabar MSCI, rupiah, dan bursa Asia yang anjlok."
-   },
-   "headline": "IHSG turun 0,84% ke 5.197,61 setelah naik dua hari",
-   "summary": "IHSG ditutup di 5.197,61 pada Rabu 25 November 2026, turun 43,97 poin atau 0,84%. Titik terendah hari ini 5.165,66 dan tertinggi 5.246,79. Nilai transaksi hanya sekitar Rp6,8 triliun sampai Rp7 triliun, jauh lebih sepi dari Selasa. Sepuluh dari sebelas sektor turun, dan sektor bahan baku turun paling dalam, 2,55%. Bursa Asia jatuh lebih dalam: Kospi turun 5,98% dan Nikkei turun 2,86%.",
-   "why_it_matters": "Kenaikan Senin dan Selasa sudah hilang sebagian besar. Pasar masih rapuh, jadi belum saatnya membeli banyak.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Melemah 0,84% ke 5.197 pada Rabu (25/11/2026), ISAT, BRPT, WIFI Top Losers LQ45",
-     "url": "https://investasi.kontan.co.id/news/ihsg-melemah-084-ke-5197-pada-rabu-25112026-isat-brpt-wifi-top-losers-lq45",
-     "time": "2026-11-25 16.08 WIB",
-     "primary": false
-    },
-    {
-     "name": "Warta Ekonomi",
-     "title": "IHSG Anjlok 0,84 Persen ke Level 5.197,61, 259 Saham Berguguran",
-     "url": "https://wartaekonomi.co.id/read650376/ihsg-anjlok-084-persen-ke-level-519761-259-saham-berguguran",
-     "time": "2026-11-25 16.21 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "IHSG Turun 0,84%, CUAN, ISAT hingga BRMS Masuk Top Loser",
-     "url": "https://katadata.co.id/finansial/bursa/6b06ab80bb4b4/ihsg-turun-0-84-cuan-isat-hingga-brms-masuk-top-loser",
-     "time": "2026-11-25 16.33 WIB",
      "primary": false
     }
    ],
@@ -831,49 +714,6 @@
      "title": "IPO, Bumi Atsiri Prima (BUAT) Tawarkan Saham Rp 135 - Rp 190 per Saham",
      "url": "https://www.cnbcindonesia.com/market/20261123143442-17-787639/ipo-bumi-atsiri-prima--buat--tawarkan-saham-rp-135--rp-190-per-saham",
      "time": "2026-11-23 14.38 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-25"
-  },
-  {
-   "id": "tambang-70persen-belum-final",
-   "time": "14.20 WIB",
-   "tickers": [
-    "AMMN",
-    "ANTM",
-    "AADI",
-    "BUMI",
-    "CUAN",
-    "MDKA",
-    "INCO",
-    "PTBA"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Aturan 70% tambang belum final",
-   "impact": {
-    "score": -1,
-    "why": "Aturan bisa memotong laba penambang, tetapi besarnya belum bisa dihitung."
-   },
-   "headline": "Bahlil: aturan 70% hasil tambang untuk negara belum final, kontrak lama dihormati",
-   "summary": "Menteri ESDM Bahlil Lahadalia mengatakan arahan Presiden agar minimal 70% hasil tambang dinikmati negara masih berupa instruksi dan belum final. Pilihannya negara menguasai 70% saham, atau negara mendapat 70% pendapatan untuk pengelolaan ke depan. Untuk tambang yang sudah berjalan, pemerintah mendorong pilihan 70% pendapatan, dan kontrak yang ada akan dihormati. Belum ada bentuk aturan dan jadwalnya. Sektor bahan baku turun 1,66% pada Selasa dan 2,55% pada Rabu.",
-   "why_it_matters": "Selama aturannya belum tertulis, saham tambang bisa naik turun tajam hanya karena satu ucapan pejabat. Lebih aman menjauh dulu.",
-   "status": "official",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "70% Hasil Tambang untuk Negara, Bahlil: Buat Sekolah-Air Bersih",
-     "url": "https://www.cnbcindonesia.com/news/20261125125717-4-788308/70-hasil-tambang-untuk-negara-bahlil-buat-sekolah-air-bersih",
-     "time": "2026-11-25 14.20 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Media Asing Ramai Sorot Rencana Prabowo Kuasai 70% Hasil Tambang di RI",
-     "url": "https://cnbcindonesia.com/news/20261124084217-4-787835/media-asing-ramai-sorot-rencana-prabowo-kuasai-70-hasil-tambang-di-ri",
-     "time": "2026-11-24 09.10 WIB",
      "primary": false
     }
    ],
@@ -1191,38 +1031,6 @@
      "title": "Right Issue 100 Miliar Saham Baru, Intip Profil KOTA, Aksi Korporasi, dan Kinerjanya",
      "url": "https://stocksetup.kontan.co.id/news/right-issue-100-miliar-saham-baru-intip-profil-kota-aksi-korporasi-dan-kinerjanya",
      "time": "2026-11-25 10.30 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-25"
-  },
-  {
-   "id": "OJK-sanksi-10-kasus",
-   "time": "08.20 WIB",
-   "tickers": [
-    "HOMI",
-    "SAMF",
-    "SMDM",
-    "TECH"
-   ],
-   "category": "issue",
-   "scope": "market",
-   "short": "OJK hukum 10 kasus pasar modal",
-   "impact": {
-    "score": 0,
-    "why": "Kasus lama, hukuman terutama untuk perorangan, tidak mengubah laba perusahaan."
-   },
-   "headline": "OJK menjatuhkan sanksi untuk 10 kasus pasar modal, termasuk manipulasi saham HOMI, SAMF, dan SMDM",
-   "summary": "OJK menghukum tiga kasus manipulasi harga saham: HOMI (2023), SAMF (2021), dan SMDM (2022). Para pelaku wajib mengembalikan keuntungan tidak sah sekitar Rp23,77 miliar dan dilarang berkegiatan di pasar modal 3 sampai 10 tahun. OJK juga mendenda TECH karena pelanggaran keterbukaan informasi, serta beberapa emiten lain seperti Garudafood, Semen Indonesia, dan Steel Pipe Industry. Total denda Rp3,71 miliar.",
-   "why_it_matters": "Saham dengan sedikit saham beredar di publik mudah digoreng (dinaikkan secara tidak wajar). Ini alasan untuk tidak mengejar saham kecil yang naik tanpa berita.",
-   "status": "official",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "OJK Jatuhkan Sanksi 10 Kasus Pasar Modal, Ini Daftarnya",
-     "url": "https://www.cnbcindonesia.com/market/20261125071004-17-788132/ojk-jatuhkan-sanksi-10-kasus-pasar-modal-ini-daftarnya",
-     "time": "2026-11-25 08.20 WIB",
      "primary": false
     }
    ],
@@ -1746,71 +1554,6 @@
     }
    ],
    "date": "2026-11-19"
-  },
-  {
-   "id": "EMAS-private-placement-2026",
-   "time": "13.46 WIB",
-   "tickers": [
-    "EMAS"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Private placement sampai 1,47 miliar saham",
-   "impact": {
-    "score": -2,
-    "why": "Saham baru sampai 10% mengecilkan porsi pemegang lama, dan harga emas sedang turun."
-   },
-   "headline": "Merdeka Gold (EMAS) siapkan private placement sampai 1,47 miliar saham baru",
-   "summary": "EMAS berencana menerbitkan sampai 1,47 miliar saham baru tanpa hak beli untuk pemegang saham lama (private placement), sekitar 10% dari 14,73 miliar saham beredar. Sekitar separuh dana untuk ekspansi, seperempat untuk modal kerja, dan seperempat untuk membayar utang. Pembeli dan harganya belum diumumkan. Rapat pemegang saham dijadwalkan Kamis 26 November.",
-   "why_it_matters": "Porsi pemegang lama bisa mengecil sekitar 9%. Ditambah emas yang jatuh, tekanan ke saham ini bisa berlanjut.",
-   "status": "confirmed",
-   "event_date": "2026-11-26",
-   "sources": [
-    {
-     "name": "Katadata",
-     "title": "EMAS Bersiap Private Placement 1,47 Miliar Saham, Apa Rencana di Baliknya?",
-     "url": "https://katadata.co.id/finansial/bursa/6af6a81169440/emas-bersiap-private-placement-1-47-miliar-saham-apa-rencana-di-baliknya",
-     "time": "2026-11-13 13.46 WIB",
-     "primary": false
-    },
-    {
-     "name": "EmitenNews",
-     "title": "EMAS Racik Private Placement 1,47 Miliar Helai, Simak Tujuannya",
-     "url": "https://emitennews.com/news/emas-racik-private-placement-147-miliar-helai-simak-tujuannya",
-     "time": "2026-11-13",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-19"
-  },
-  {
-   "id": "MLBI-dividen-interim-2026",
-   "time": "15.20 WIB",
-   "tickers": [
-    "MLBI"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Dividen interim Rp228 per saham",
-   "impact": {
-    "score": 1,
-    "why": "Dividen tunai; harga biasanya turun sebesar dividen pada ex date."
-   },
-   "headline": "Multi Bintang (MLBI) bagi dividen interim Rp228 per saham, cum date Kamis 26 November",
-   "summary": "MLBI membagikan dividen interim (dividen sebelum tahun buku selesai) Rp228 per saham, total sekitar Rp480,40 miliar. Cum date (hari terakhir beli supaya dapat dividen) di pasar reguler Kamis 26 November, dan ex date (hari pertama tanpa dividen) Jumat 27 November. Dividen dibayar 15 Desember 2026. Baru satu media yang terbaca, jadi jadwalnya belum pasti.",
-   "why_it_matters": "Kalau membeli untuk dividen, ingat harga biasanya turun sebesar dividen pada ex date.",
-   "status": "unconfirmed",
-   "event_date": "2026-11-26",
-   "sources": [
-    {
-     "name": "Akurat",
-     "title": "MLBI Bagikan Dividen Interim Rp480,39 Miliar, Catat Jadwal Penting hingga Tanggal Pembayaran",
-     "url": "https://www.akurat.co/keuangan/907784/",
-     "time": "2026-11-18 15:20 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-18"
   },
   {
    "id": "MBMA-private-placement-2026",
@@ -2575,35 +2318,6 @@
    "date": "2026-11-11"
   },
   {
-   "id": "EMAS-private-placement",
-   "time": "16.22 WIB",
-   "tickers": [
-    "EMAS"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Private placement 1,47 miliar saham baru",
-   "impact": {
-    "score": -2,
-    "why": "Saham baru sampai 9,09% dijual sampai 10% di bawah harga rata-rata, walau utang perusahaan jadi jauh lebih ringan."
-   },
-   "headline": "Merdeka Gold (EMAS) berencana menerbitkan 1,47 miliar saham baru lewat private placement, RUPS luar biasa 26 November",
-   "summary": "Merdeka Gold Resources (EMAS) berencana menjual paling banyak 1,473 miliar saham baru (10% modal) kepada investor tertentu tanpa melalui pemegang saham lama (private placement). Harganya minimal 90% dari rata-rata harga penutupan 25 hari. Pemegang saham lama bisa terdilusi sampai 9,09%. Menurut perusahaan, modal sendiri naik sekitar 559 juta dolar AS dan rasio utang terhadap modal turun dari 1,7 kali ke 0,7 kali. RUPS luar biasa digelar Kamis 26 November pukul 14.00 WIB. Diberitakan Sabtu 7 November.",
-   "why_it_matters": "Penerbitan saham di bawah harga pasar biasanya menahan kenaikan harga. Di sisi lain, neraca perusahaan jadi lebih sehat.",
-   "status": "confirmed",
-   "event_date": "2026-11-26",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Merdeka Gold (EMAS) Private Placement 1,47 Miliar Saham Baru, Potensi Dilusi 9,09%",
-     "url": "https://investasi.kontan.co.id/news/merdeka-gold-emas-private-placement-147-miliar-saham-baru-potensi-dilusi-909",
-     "time": "2026-11-07 16:22 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-10"
-  },
-  {
    "id": "PKPK-stock-split-1-10",
    "time": "11.23 WIB",
    "tickers": [
@@ -3099,7 +2813,6 @@
   "AALI": "Astra Agro Lestari",
   "ADRO": "Alamtri Resources Indonesia",
   "AMMN": "Amman Mineral Internasional",
-  "ANTM": "ANTAM (Persero)",
   "ARII": "Atlas Resources",
   "ASGR": "Astra Graphia",
   "ASII": "Astra International",
@@ -3126,17 +2839,14 @@
   "CUAN": "Petrindo Jaya Kreasi",
   "DGWG": "Delta Giri Wacana",
   "DSSA": "Dian Swastatika Sentosa",
-  "EMAS": "Merdeka Gold Resources",
   "EMTK": "Elang Mahkota Teknologi",
   "GIAA": "Garuda Indonesia (Persero)",
   "GMFI": "Garuda Maintenance Facility Aero Asia",
   "GOTO": "GoTo Gojek Tokopedia",
-  "HOMI": "Grand House Mulia",
   "HRUM": "Harum Energy",
   "ICBP": "Indofood CBP Sukses Makmur",
   "IDEA": "Idea Indonesia Akademi",
   "IMAS": "Indomobil Sukses Internasional",
-  "INCO": "Vale Indonesia",
   "INDF": "Indofood Sukses Makmur",
   "ISAT": "Indosat",
   "ITMG": "Indo Tambangraya Megah",
@@ -3147,7 +2857,6 @@
   "MANG": "Manggung Polahraya",
   "MAPI": "Mitra Adiperkasa",
   "MAYA": "Bank Mayapada Internasional",
-  "MDKA": "Merdeka Copper Gold",
   "MLBI": "Multi Bintang Indonesia",
   "MTEL": "Dayamitra Telekomunikasi",
   "NFCX": "NFC Indonesia",
@@ -3156,19 +2865,15 @@
   "PPRE": "PP Presisi",
   "PRDA": "Prodia Widyahusada",
   "PSGO": "Palma Serasih",
-  "PTBA": "Bukit Asam (Persero)",
   "RAJA": "Rukun Raharja",
   "RANC": "Supra Boga Lestari",
   "SAME": "Sarana Meditama Metropolitan",
-  "SAMF": "Saraswanti Anugerah Makmur",
   "SAPX": "Satria Antaran Prima",
-  "SMDM": "Suryamas Dutamakmur",
   "SPRE": "Soraya Berjaya Indonesia",
   "SSIA": "Surya Semesta Internusa",
   "SSMS": "Sawit Sumbermas Sarana",
   "STAA": "Sumber Tani Agung Resources",
   "TBIG": "Tower Bersama Infrastructure",
-  "TECH": "Indosterling Technomedia",
   "TGKA": "Tigaraksa Satria",
   "TGUK": "Platinum Wahab Nusantara",
   "TINS": "TIMAH (Persero)",
