@@ -2,6 +2,10 @@
  {
   "date": "2026-11-30",
   "shifts": {
+   "evening": {
+    "file": "data/2026-11-30-evening.md",
+    "demo": false
+   },
    "plan": {
     "file": "data/2026-11-30-plan.md",
     "demo": false
