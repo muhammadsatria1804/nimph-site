@@ -1,6 +1,516 @@
 {
  "items": [
   {
+   "id": "BTPN-go-private",
+   "time": "30 Nov",
+   "tickers": [
+    "BTPN"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Go private, tender Rp4.500 per saham",
+   "impact": {
+    "score": 3,
+    "why": "Harga tender Rp4.500 sekitar 92% di atas harga terakhir sebelum perdagangan dihentikan."
+   },
+   "headline": "SMBC tawarkan Rp4.500 per saham untuk membawa BTPN keluar dari bursa",
+   "summary": "Pemegang saham pengendali SMBC, yang memegang sekitar 91% saham BTPN (Bank SMBC Indonesia), berencana membeli saham milik publik di harga Rp4.500 per saham. Harga ini sekitar 92,3% di atas harga penutupan terakhir Rp2.340 sebelum perdagangan dihentikan sejak 23 November 2026. Rencana ini butuh persetujuan pemegang saham independen di rapat pemegang saham luar biasa (RUPSLB) Rabu 6 Januari 2027. Pemegang saham yang tercatat pada 14 Desember 2026 berhak ikut rapat. Kalau disetujui, penawaran tender diperkirakan berjalan 10 Februari sampai 11 Maret 2027.",
+   "why_it_matters": "Saham BTPN masih dihentikan perdagangannya, jadi belum bisa dibeli. Begitu dibuka, harganya kemungkinan langsung mendekati Rp4.500 dan sisa keuntungannya kecil.",
+   "status": "confirmed",
+   "event_date": "2027-01-06",
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "SMBC Indonesia Bidik Go Private, Siapkan Tender Offer Saham di Harga Rp 4.500",
+     "url": "https://keuangan.kontan.co.id/news/smbc-indonesia-bidik-go-private-siapkan-tender-offer-saham-di-harga-rp-4500",
+     "time": "2026-11-30, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "IDX Channel",
+     "title": "Go Private, SMBC Indonesia (BTPN) Sodorkan Harga Penawaran 2 Kali Lipat",
+     "url": "https://www.idxchannel.com/market-news/go-private-smbc-indonesia-btpn-sodorkan-harga-penawaran-2-kali-lipat",
+     "time": "2026-11-30, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "asing-30nov-sepanjang-hari",
+   "time": "30 Nov",
+   "tickers": [
+    "BRMS",
+    "BRPT",
+    "BBRI",
+    "TLKM",
+    "BBNI"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Asing jual bersih, BRMS dan BRPT dilepas",
+   "impact": {
+    "score": -1,
+    "why": "Asing berbalik menjual di penutupan karena perubahan indeks MSCI."
+   },
+   "impacts": {
+    "BRMS": -1,
+    "BRPT": -1,
+    "BBRI": -1,
+    "TLKM": 1,
+    "BBNI": 1
+   },
+   "headline": "Asing berbalik jual bersih sepanjang Senin, BRMS dan BRPT paling banyak dilepas",
+   "summary": "Sesi pertama Senin 30 November asing masih beli bersih Rp243,17 miliar. Tetapi sepanjang hari asing berbalik jual bersih sekitar Rp151,91 miliar di pasar reguler. Saham yang paling banyak dijual asing adalah BRMS sekitar Rp501,6 miliar, BRPT sekitar Rp402,59 miliar, dan BBRI sekitar Rp137,6 miliar. Yang paling banyak dibeli asing antara lain TLKM sekitar Rp99,8 miliar dan BBNI sekitar Rp96,2 miliar. Angka di seluruh pasar disebut jual bersih Rp824,2 miliar, tetapi baru satu sumber yang kurang kuat yang menulisnya.",
+   "why_it_matters": "Penjualan besar ini terjadi karena dana indeks MSCI menyesuaikan isi portofolio, dan seharusnya sudah selesai. Lihat apakah asing kembali membeli mulai Selasa.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Investortrust",
+     "title": "Pemodal Asing Berbalik Net Sell Saham Rp 151,91 Miliar, Saham BRMS dan BRPT Mendominasi",
+     "url": "https://investortrust.id/market/124113/pemodal-asing-berbalik-net-sell-saham-rp-151-91-miliar-saham-brms-dan-brpt-mendominasi",
+     "time": "2026-11-30, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "Periskop",
+     "title": "Asing Jual Bersih Sekitar Rp147,35 Miliar Hari Ini, Bumi Resources Minerals (BRMS) Dilepas",
+     "url": "https://periskop.id/pasar-modal/20261130/asing-jual-bersih-rp147-35-miliar-brms",
+     "time": "2026-11-30, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "MSCI-rebalancing-30nov",
+   "time": "30 Nov",
+   "tickers": [
+    "BRPT",
+    "BRMS",
+    "AVIA",
+    "CTRA",
+    "MTEL",
+    "EMTK",
+    "JSMR",
+    "RAJA",
+    "WIFI"
+   ],
+   "category": "news",
+   "scope": "company",
+   "short": "Perubahan indeks MSCI berlaku hari ini",
+   "impact": {
+    "score": -1,
+    "why": "Penjualan paksa oleh dana indeks sudah dijalankan di penutupan Senin."
+   },
+   "impacts": {
+    "BRPT": -1,
+    "BRMS": -1,
+    "RAJA": -1,
+    "WIFI": 0,
+    "AVIA": -1,
+    "CTRA": -1,
+    "MTEL": -1,
+    "EMTK": -1,
+    "JSMR": -1
+   },
+   "headline": "Perubahan indeks MSCI berlaku Selasa 1 Desember, sembilan saham Indonesia terkena",
+   "summary": "Mulai Selasa 1 Desember 2026 BRPT dan BRMS keluar dari indeks utama MSCI, dan BRMS pindah ke indeks saham kecil. Tujuh saham keluar dari indeks saham kecil MSCI: AVIA, CTRA, MTEL, EMTK, JSMR, RAJA, dan WIFI. Samuel Sekuritas memperkirakan dana asing yang keluar sekitar 193 juta sampai 231 juta dolar AS. RHB memperkirakan sekitar Rp1,2 triliun dan menilai dampaknya terbatas. Penjualannya terjadi di penutupan Senin.",
+   "why_it_matters": "Tekanan jual dari dana indeks seharusnya sudah selesai. Mulai hari ini saham-saham ini bergerak karena kabarnya sendiri.",
+   "status": "confirmed",
+   "event_date": "2026-12-01",
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Rebalancing MSCI Berlaku Hari Ini (1/12), Cermati Prospek Kinerja Emiten Terdampak",
+     "url": "https://investasi.kontan.co.id/news/rebalancing-msci-berlaku-hari-ini-112-cermati-prospek-kinerja-emiten-terdampak",
+     "time": "2026-12-01, pagi",
+     "primary": false
+    },
+    {
+     "name": "Bisnis.com",
+     "title": "Rebalancing MSCI Efektif Selasa (1/12), Waspada Outflow Asing Ditaksir hingga US$231 Juta",
+     "url": "https://market.bisnis.com/read/20261130/7/2025414/rebalancing-msci-efektif-selasa-112-waspada-outflow-asing-ditaksir-hingga-us231-juta",
+     "time": "2026-11-30, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "CNBC Indonesia",
+     "title": "Hasil Rebalancing MSCI Efektif 1 Desember 2026, Cermati Saham Ini",
+     "url": "https://www.cnbcindonesia.com/market/20261130003714-17-789538/hasil-rebalancing-msci-efektif-1-desember-2026-cermati-saham-ini",
+     "time": "2026-11-30, 00.37 WIB",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "minyak-november-turun",
+   "time": "30 Nov",
+   "tickers": [
+    "MEDC",
+    "ENRG",
+    "GIAA"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Minyak turun hampir 20% di November",
+   "impact": {
+    "score": -1,
+    "why": "Harga minyak yang jatuh menekan laba produsen minyak dan gas, tetapi meringankan maskapai."
+   },
+   "impacts": {
+    "MEDC": -1,
+    "ENRG": -1,
+    "GIAA": 1
+   },
+   "headline": "Harga minyak turun hampir 20% sepanjang November, OPEC+ belum sepakat produksi 2027",
+   "summary": "Senin 30 November harga minyak Brent sekitar 94,75 sampai 96 dolar AS per barel dan WTI sekitar 83,60 sampai 84,14 dolar AS. Sepanjang November minyak turun sekitar 19% sampai 20%, penurunan bulanan pertama sejak Juni. Kelompok negara produsen minyak OPEC+ dalam rapat 29 November belum menetapkan jatah produksi 2027. Serangan kapal tanker di sekitar Selat Hormuz masih terjadi.",
+   "why_it_matters": "Untuk saham minyak seperti MEDC dan ENRG ini kabar kurang baik. Untuk maskapai seperti GIAA biaya bahan bakar jadi lebih ringan.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Fortune",
+     "title": "Current price of oil as of November 30, 2026",
+     "url": "https://fortune.com/article/price-of-oil-11-30-2026/",
+     "time": "2026-11-30, pagi waktu New York",
+     "primary": false
+    },
+    {
+     "name": "Energy News",
+     "title": "Brent falls to $95.44 ahead of OPEC+ meeting on 2027 output",
+     "url": "https://energynews.pro/en/brent-falls-to-9544-ahead-of-opec-meeting-on-2027-output",
+     "time": "2026-11-30",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "logam-emas-tembaga-rebound",
+   "time": "30 Nov",
+   "tickers": [
+    "AMMN",
+    "MDKA",
+    "ANTM",
+    "BRMS"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Emas dan tembaga masih naik",
+   "impact": {
+    "score": 1,
+    "why": "Harga logam yang pulih membantu saham tambang emas dan tembaga."
+   },
+   "headline": "Emas dan tembaga masih naik Senin, saham AMMN dan MDKA ikut menguat",
+   "summary": "Senin 30 November harga emas dunia naik sekitar 0,7% ke sekitar 3.676 dolar AS per ons, dan tembaga di bursa London naik sekitar 3,3% ke sekitar 12.276 dolar AS per ton. Sumber lain menulis tembaga justru turun ke 12.094 dolar AS, jadi arah tembaga belum pasti. Sepanjang November tembaga turun sekitar 14%. AMMN dan MDKA naik kuat di Bursa Efek Indonesia hari Senin.",
+   "why_it_matters": "Saham emas dan tembaga sedang pulih, tetapi November masih berat untuk logam. Kenaikan bisa berbalik kalau dolar terus menguat.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "ABC News",
+     "title": "Household spending slows as budgets feel pain of five rate rises \u2014 as it happened",
+     "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418",
+     "time": "2026-11-30, sore waktu Sydney",
+     "primary": false
+    },
+    {
+     "name": "Longbridge",
+     "title": "Commodities Slump Across the Board in November",
+     "url": "https://longbridge.com/en/news/307257823",
+     "time": "2026-11-30",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "bursa-asia-30nov",
+   "time": "30 Nov",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Bursa Asia melonjak, Kospi naik 6%",
+   "impact": {
+    "score": 1,
+    "why": "Bursa tetangga naik kuat setelah saham teknologi pulih."
+   },
+   "headline": "Bursa Asia melonjak Senin, Kospi naik 6,21% dan Nikkei tembus 60.000",
+   "summary": "Senin 30 November indeks Kospi Korea Selatan naik 6,21% ke 5.221,17 setelah pemerintah memperbesar dana penyangga pasar saham. Nikkei Jepang naik 2,32% ke 60.070,75. Shanghai naik 1,89% dan Hang Seng naik 0,92%. Data pabrik China (PMI manufaktur) November naik tipis ke 49,4, masih di bawah 50 yang berarti sektor pabrik masih menyusut.",
+   "why_it_matters": "Suasana di Asia membaik. Tetapi China yang masih lemah menahan harga batu bara dan nikel.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "NewsBreak (TradingKey)",
+     "title": "Japan and South Korea Stocks Surge Broadly as Kospi Closes Up Over 6%",
+     "url": "https://www.newsbreak.com/tradingkey-331884976/5037753474323-japan-and-south-korea-stocks-surge-broadly-as-kospi-closes-up-over-6-sk-hynix-jumps-over-11-kioxia-gains-over-12",
+     "time": "2026-11-30",
+     "primary": false
+    },
+    {
+     "name": "Saxo",
+     "title": "Asia Market Quick Take 30 November 2026",
+     "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-30-november-2026-30112026",
+     "time": "2026-11-30",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "inflasi-november-1des",
+   "time": "30 Nov",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Inflasi November diumumkan hari ini",
+   "impact": {
+    "score": 0,
+    "why": "Perkiraan inflasi turun sedikit, belum mengubah arah bunga."
+   },
+   "headline": "Inflasi November diumumkan Selasa pukul 11.00 WIB, diperkirakan turun ke sekitar 3,1%",
+   "summary": "Badan Pusat Statistik mengumumkan inflasi November pada Selasa 1 Desember 2026 sekitar pukul 11.00 WIB. Rata-rata perkiraan ekonom versi CNBC Indonesia adalah naik 0,04% dibanding bulan sebelumnya dan 3,10% dibanding November tahun lalu. Kontan memperkirakan 3,08% dan BCA 3,02%. Oktober lalu inflasi tahunan 3,23%. Data aktivitas pabrik Indonesia (PMI manufaktur) bulan November juga keluar pukul 07.30 WIB; Oktober angkanya 54,0.",
+   "why_it_matters": "Kalau inflasi turun sesuai perkiraan, tekanan untuk menaikkan bunga di dalam negeri sedikit berkurang. Hasil yang jauh di atas perkiraan bisa menekan saham bank dan properti.",
+   "status": "confirmed",
+   "event_date": "2026-12-01",
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Inflasi November Diramal Melandai Jadi 3,08%, Tertahan Penurunan Harga Pangan",
+     "url": "https://nasional.kontan.co.id/news/inflasi-november-diramal-melandai-jadi-308-tertahan-penurunan-harga-pangan",
+     "time": "2026-11-30, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "CNBC Indonesia",
+     "title": "Selamat Datang Desember! 11 Kabar Genting Sudah Menanti RI Hari Ini",
+     "url": "https://www.cnbcindonesia.com/research/20261130152059-128-789769/selamat-datang-desember-11-kabar-genting-sudah-menanti-ri-hari-ini",
+     "time": "2026-11-30, 15.20 WIB",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "ENRG-naik-tanpa-berita",
+   "time": "30 Nov",
+   "tickers": [
+    "ENRG"
+   ],
+   "category": "issue",
+   "scope": "company",
+   "short": "Naik 22% tanpa berita",
+   "impact": {
+    "score": -1,
+    "why": "Kenaikan tajam tanpa berita perusahaan rawan peringatan bursa dan berbalik turun."
+   },
+   "headline": "ENRG naik 22% dalam sehari tanpa berita perusahaan",
+   "summary": "Saham ENRG (Energi Mega Persada) ditutup naik 22,22% ke Rp715 pada Senin 30 November, hari ketiga naik berturut-turut. Satu sumber lain menulis penutupan Rp730, jadi angka penutupan perlu dicek. Sumber yang sama menyebut Trimegah Sekuritas menjual sekitar 502 juta saham ENRG di harga Rp555 pada 25 November, tetapi ini belum dikonfirmasi media utama. Perusahaan belum memberi penjelasan, dan harga minyak justru turun sepanjang November.",
+   "why_it_matters": "Jangan mengejar. Saham yang naik tajam tanpa berita sering masuk daftar UMA (peringatan bursa karena gerak harga tidak wajar) lalu berbalik turun.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "IHSG Menguat 1,05% ke 5.394 pada Senin (30/11)",
+     "url": "https://investasi.kontan.co.id/news/ihsg-menguat-105-ke-5394-pada-senin-3011-mdka-wifi-pwon-top-gainers-lq45",
+     "time": "2026-11-30, 16.08 WIB",
+     "primary": false
+    },
+    {
+     "name": "Journalarta",
+     "title": "Saham ENRG ditutup Rp730, naik 24,79% pada 30 November",
+     "url": "https://journalarta.com/news/2026/11/30/saham-enrg-ditutup-di-rp730-kenaikan-harian-terbesar-sejak-agustus/",
+     "time": "2026-11-30",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "KRAS-laba-9m26",
+   "time": "30 Nov",
+   "tickers": [
+    "KRAS"
+   ],
+   "category": "news",
+   "scope": "company",
+   "short": "Laba sembilan bulan naik 246%",
+   "impact": {
+    "score": 2,
+    "why": "Laba kuartal ketiga melonjak, tetapi harga sudah naik 25% dalam sehari."
+   },
+   "headline": "Krakatau Steel untung 83,1 juta dolar AS dalam sembilan bulan, naik 246%",
+   "summary": "KRAS (Krakatau Steel) membukukan laba bersih 83,1 juta dolar AS, sekitar Rp1,53 triliun, pada sembilan bulan pertama 2026. Angka ini naik 246% dibanding 24,04 juta dolar AS pada periode yang sama 2025. Pendapatan naik 30% ke 919,8 juta dolar AS dan penjualan baja naik 18% ke 877.700 ton. Laba enam bulan pertama baru 6,3 juta dolar AS, jadi hampir seluruh laba datang dari kuartal ketiga. Laporan resminya belum dibaca, jadi belum jelas apakah ada keuntungan sekali saja di dalamnya.",
+   "why_it_matters": "Kabar ini kuat, tetapi harga sudah naik 25,48% ke Rp197 hari Senin. Lebih aman menunggu harga tenang dan laporan resmi dicek.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Krakatau Steel (KRAS) Cetak Laba Bersih US$ 83,1 Juta per Kuartal III-2026",
+     "url": "https://investasi.kontan.co.id/news/krakatau-steel-kras-cetak-laba-bersih-us-831-juta-per-kuartal-iii-2026",
+     "time": "2026-11-28, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "Liputan6",
+     "title": "Krakatau Steel Kantongi Laba US$ 83,1 Juta",
+     "url": "https://www.liputan6.com/bisnis/read/8344197/krakatau-steel-kantongi-laba-us-831-juta",
+     "time": "2026-11-28",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "analis-pilihan-1des",
+   "time": "30 Nov",
+   "tickers": [
+    "AMMN",
+    "BMRI",
+    "ADRO",
+    "ANTM"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Pilihan analis: AMMN, BMRI, ADRO",
+   "impact": {
+    "score": 0,
+    "why": "Rekomendasi analis hanya pendapat, bukan kabar perusahaan."
+   },
+   "headline": "Analis perkirakan IHSG Selasa bergerak campur dengan kecenderungan naik",
+   "summary": "Untuk Selasa 1 Desember, Kiwoom Sekuritas memperkirakan IHSG bergerak di antara 5.330 dan 5.480, campur dengan kecenderungan naik. Analis lain melihat IHSG rawan turun jangka pendek dengan batas bawah 5.302 dan batas atas 5.455. Kiwoom memilih AMMN (batas bawah 3.380, batas atas 3.800), BMRI (3.970 dan 4.370), dan ADRO dengan strategi beli kalau menembus 2.560. Mirae Asset menyarankan tambah ANTM dengan target pertama Rp2.730. Analis juga mencatat volume transaksi mulai turun.",
+   "why_it_matters": "Batas bawah sekitar 5.300 dan batas atas sekitar 5.450 sampai 5.480 adalah area yang dipantau banyak pelaku pasar hari ini.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "IHSG Menguat 1,05%, Simak Prediksi dan Rekomendasi Saham untuk Selasa (1/12)",
+     "url": "https://investasi.kontan.co.id/news/ihsg-menguat-105-simak-prediksi-dan-rekomendasi-saham-untuk-selasa-112",
+     "time": "2026-11-30, malam",
+     "primary": false
+    },
+    {
+     "name": "Bisnis.com",
+     "title": "Kode Keras Saham Tambang ANTM & AMMN Cs Hadapi Harga Komoditas 2027",
+     "url": "https://market.bisnis.com/read/20261130/189/2025610/kode-keras-saham-tambang-antm-ammn-cs-hadapi-harga-komoditas-2027",
+     "time": "2026-11-30",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "ASGR-dividen",
+   "time": "30 Nov",
+   "tickers": [
+    "ASGR"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Ex date dividen Rp297 hari ini",
+   "impact": {
+    "score": 2,
+    "why": "Imbal hasil dividen sekitar 11,5%, tetapi harga turun sebesar dividen hari ini."
+   },
+   "headline": "Hari ini ex date dividen ASGR Rp297 per saham",
+   "summary": "Selasa 1 Desember 2026 adalah ex date (hari pertama saham diperdagangkan tanpa hak dividen) dividen Astra Graphia sebesar Rp297 per saham. Imbal hasilnya sekitar 11,5%. Harga biasanya turun sekitar Rp297 hari ini. Dividen dibayar 11 Desember.",
+   "why_it_matters": "Pembeli mulai hari ini tidak mendapat dividen. Penurunan harga hari ini bukan berita buruk.",
+   "status": "confirmed",
+   "event_date": "2026-12-01",
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Cum Date Mulai Hari Ini! 5 Saham Bagi Dividen Desember 2026, Yield ASGR & AADI 11%",
+     "url": "https://investasi.kontan.co.id/news/cum-date-mulai-hari-ini-5-saham-bagi-dividen-desember-2026-yield-asgr-aadi-11",
+     "time": "2026-11-30 07.29 WIB",
+     "primary": false
+    },
+    {
+     "name": "CNBC Indonesia",
+     "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
+     "url": "https://cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
+     "time": "2026-11-30 08.25 WIB",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "wallstreet-30nov",
+   "time": "05.00 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Wall Street naik, saham teknologi pulih",
+   "impact": {
+    "score": 1,
+    "why": "Suasana pasar dunia membaik setelah November yang berat."
+   },
+   "headline": "Wall Street naik di hari terakhir November, saham teknologi dan AI pulih",
+   "summary": "Senin 30 November waktu Amerika, indeks S&P 500 naik 0,65% ke 7.344,73, Nasdaq naik 1,45%, dan Dow Jones naik tipis sekitar 0,1%. Saham Alphabet naik 7,35%. Meski begitu, sepanjang November S&P 500 turun sekitar 3,1% dan Nasdaq turun hampir 4%, November terburuk sejak 2008. Pasar hampir pasti memperkirakan bank sentral Amerika menaikkan bunga 0,25 poin persen pada 9 Desember.",
+   "why_it_matters": "Pasar dunia yang membaik membantu IHSG, tetapi bunga Amerika yang naik dan dolar yang kuat tetap menekan rupiah.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Motley Fool",
+     "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
+     "time": "2026-11-30, sore waktu New York",
+     "primary": false
+    },
+    {
+     "name": "Yahoo Finance",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
+     "time": "2026-11-30, waktu New York",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
+   "id": "dolar-bunga-AS-30nov",
+   "time": "05.00 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Dolar dan bunga Amerika naik lagi",
+   "impact": {
+    "score": -1,
+    "why": "Dolar yang menguat menambah tekanan pada rupiah yang sudah di rekor terlemah."
+   },
+   "headline": "Dolar AS dan bunga obligasi Amerika naik, kenaikan bunga The Fed Desember hampir pasti",
+   "summary": "Indeks dolar AS naik sekitar 0,4% ke sekitar 104,44 pada Senin 30 November waktu Amerika. Bunga obligasi pemerintah Amerika 10 tahun naik ke sekitar 4,93% sampai 4,98%. Pelaku pasar memberi peluang lebih dari 90% bahwa bank sentral Amerika menaikkan bunga pada 9 Desember. Data lapangan kerja Amerika keluar Jumat 4 Desember, dengan perkiraan sekitar 90 ribu pekerjaan baru.",
+   "why_it_matters": "Rupiah ditutup Senin di Rp18.394 per dolar, rekor terlemah. Dolar yang terus kuat bisa membuat asing menahan pembelian saham Indonesia.",
+   "status": "confirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "investingLive",
+     "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
+     "time": "2026-11-30, sore waktu New York",
+     "primary": false
+    },
+    {
+     "name": "Babypips",
+     "title": "Financial & Forex Market Recap: Nov. 30, 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30",
+     "time": "2026-11-30",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-01"
+  },
+  {
    "id": "KOTA-rights-issue",
    "time": "18.45 WIB",
    "tickers": [
@@ -596,277 +1106,6 @@
    "date": "2026-11-30"
   },
   {
-   "id": "ARA-26nov",
-   "time": "16.34 WIB",
-   "tickers": [
-    "TOBA",
-    "SAPX",
-    "IDEA",
-    "SPRE",
-    "MANG",
-    "BTEK"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Naik ke ARA tanpa berita",
-   "impact": {
-    "score": -1,
-    "why": "ARA tanpa berita perusahaan sering diikuti peringatan bursa atau penurunan."
-   },
-   "headline": "Enam saham naik ke batas atas harian tanpa berita perusahaan",
-   "summary": "Enam saham naik ke batas atas harian (ARA) pada Kamis 26 November 2026: TOBA naik 24,85% ke Rp412, SAPX naik 24,8% ke Rp312, IDEA naik 9,68% ke Rp476, SPRE naik 9,72% ke Rp79, MANG naik 10% ke Rp66, dan BTEK naik 10% ke Rp11. Tidak ditemukan pengumuman perusahaan yang menjelaskan kenaikan ini. Saham seperti ini bisa terkena UMA (peringatan bursa karena gerak harga tidak wajar).",
-   "why_it_matters": "Jangan mengejar saham yang naik ke ARA tanpa berita. Risikonya besar untuk pemula.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investor Daily",
-     "title": "IHSG Naik, 6 Saham Mentok ARA",
-     "url": "https://investor.id/market/463471/ihsg-naik-6-saham-mentok-ara",
-     "time": "2026-11-26 16.34 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "BRPT-naik-tanpa-berita-26nov",
-   "time": "16.14 WIB",
-   "tickers": [
-    "BRPT"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Naik 15% tanpa berita",
-   "impact": {
-    "score": 0,
-    "why": "Kenaikan tanpa berita, sementara tekanan jual dana indeks MSCI masih menunggu 30 November."
-   },
-   "headline": "BRPT melonjak 14,96% ke Rp730 tanpa berita yang jelas",
-   "summary": "BRPT naik 14,96% ke Rp730 pada Kamis 26 November 2026, setelah turun 6,85% dan 6,62% pada Selasa dan Rabu. Di sesi pertama BRPT termasuk saham yang paling banyak dibeli asing, sekitar Rp58,9 miliar. Tidak ditemukan pengumuman perusahaan yang menjelaskan kenaikan ini. BRPT tetap keluar dari indeks utama MSCI pada penutupan Senin 30 November.",
-   "why_it_matters": "Saham yang naik tajam tanpa berita mudah berbalik. Dana indeks masih harus menjual BRPT sampai 30 November.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Ditutup Menguat ke 5.242,2 Hari Ini (26/11), Top Gainers LQ45: BRPT, AADI, ADRO",
-     "url": "https://investasi.kontan.co.id/news/ihsg-ditutup-menguat-ke-52422-hari-ini-2611-top-gainers-lq45-brpt-aadi-adro",
-     "time": "2026-11-26 16.14 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "HSG Rebound 1,01% ke 5.250 pada Pembukaan Kamis (26/11), BRPT Melonjak 11%",
-     "url": "https://investasi.kontan.co.id/news/hsg-rebound-101-ke-5250-pada-pembukaan-kamis-2611-brpt-melonjak-11",
-     "time": "2026-11-26 09.20 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "ISAT-turun-lagi-26nov",
-   "time": "16.14 WIB",
-   "tickers": [
-    "ISAT"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Turun 6% lagi tanpa berita",
-   "impact": {
-    "score": -1,
-    "why": "Gerak naik turun tajam tanpa berita menunjukkan harga tidak stabil."
-   },
-   "headline": "ISAT turun lagi 6,05%, saham LQ45 paling turun",
-   "summary": "ISAT turun 6,05% pada Kamis 26 November 2026 dan menjadi saham LQ45 yang paling turun. Hari Rabu ISAT sudah turun 6,95%, setelah naik 11,03% pada Selasa. Tidak ditemukan pengumuman perusahaan yang menjelaskan gerak ini.",
-   "why_it_matters": "Kenaikan hari Selasa sudah habis. Saham besar pun bisa bergerak liar tanpa berita.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Ditutup Menguat ke 5.242,2 Hari Ini (26/11), Top Gainers LQ45: BRPT, AADI, ADRO",
-     "url": "https://investasi.kontan.co.id/news/ihsg-ditutup-menguat-ke-52422-hari-ini-2611-top-gainers-lq45-brpt-aadi-adro",
-     "time": "2026-11-26 16.14 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "BUMI-laba-9bulan-2026",
-   "time": "14.52 WIB",
-   "tickers": [
-    "BUMI"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "Laba sembilan bulan naik 405%",
-   "impact": {
-    "score": 3,
-    "why": "Laba kuartal ketiga melonjak, sehingga laba setahun ke depan bisa naik jauh lebih dari 10%."
-   },
-   "headline": "Laba BUMI sembilan bulan 2026 naik 405% ke 148,5 juta dolar AS",
-   "summary": "Bumi Resources mencatat laba bersih 148,5 juta dolar AS pada sembilan bulan pertama 2026, naik 405% dari 29,4 juta dolar AS pada periode yang sama 2025. Pendapatan naik 38,8% ke 1,44 miliar dolar AS. Di kuartal ketiga saja laba 89,6 juta dolar AS, dan produksi batu bara sembilan bulan naik 11% ke 60,8 juta ton. Saham naik sekitar 3% sampai 4% ke Rp131 sampai Rp132. Tanggal laporan resminya belum pasti.",
-   "why_it_matters": "Laba yang melonjak bisa menopang harga. Tetapi aturan 70% hasil tambang untuk negara belum tertulis, jadi risiko kebijakan masih ada.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investor Daily",
-     "title": "Saham BUMI Dapat Suntikan Tenaga, Sekuat Apa Melaju?",
-     "url": "https://investor.id/market/463461/saham-bumi-dapat-suntikan-tenaga-sekuat-apa-melaju",
-     "time": "2026-11-26 14.52 WIB",
-     "primary": false
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "Bumi Resources (BUMI) Kerek Produksi Batu Bara 11% jadi 60,8 Juta Ton",
-     "url": "https://market.bisnis.com/read/20261126/192/2024641/bumi-resources-bumi-kerek-produksi-batu-bara-11-jadi-608-juta-ton",
-     "time": "2026-11-26",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "BTPN-go-private",
-   "time": "13.42 WIB",
-   "tickers": [
-    "BTPN"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rencana keluar dari bursa",
-   "impact": {
-    "score": 1,
-    "why": "Harga beli untuk pemegang saham publik belum diumumkan, dan saham sedang dihentikan."
-   },
-   "headline": "SMBC Indonesia (BTPN) berencana keluar dari bursa",
-   "summary": "Bank SMBC Indonesia berencana go private (menjadi perusahaan tertutup) dan keluar dari Bursa Efek Indonesia. Rencana ini sudah disampaikan ke OJK dan BEI pada 19 November 2026. Pengumuman rapat pemegang saham dijadwalkan Senin 30 November. Harga pembelian saham publik belum ada, dan perdagangan saham dihentikan sejak 23 November di Rp2.340.",
-   "why_it_matters": "Saham ini tidak bisa dibeli atau dijual selama dihentikan. Pemegang saham menunggu harga penawaran yang akan diumumkan.",
-   "status": "official",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "SMBC Indonesia Berencana Delisting dari BEI, Ini Alasannya",
-     "url": "https://investasi.kontan.co.id/news/smbc-indonesia-berencana-delisting-dari-bei-ini-alasannya",
-     "time": "2026-11-26 13.42 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "MSCI-standalone-tetap-26nov",
-   "time": "13.20 WIB",
-   "tickers": [
-    "BRPT",
-    "BRMS"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Usulan MSCI soal Indonesia tidak berubah",
-   "impact": {
-    "score": -1,
-    "why": "Risiko Indonesia diturunkan statusnya oleh MSCI tetap membayangi arus dana asing."
-   },
-   "headline": "Usulan MSCI menjadikan Indonesia pasar terpisah tetap berlaku",
-   "summary": "Menurut Beritasatu, usulan MSCI memindahkan Indonesia menjadi pasar terpisah (standalone) tidak berubah, setelah Presiden berbicara dengan pimpinan MSCI. Pernyataan resmi MSCI yang baru tidak ditemukan. Keputusan akhir paling lambat 30 Juni 2027. Perubahan indeks MSCI November tetap dijalankan pada penutupan Senin 30 November 2026, termasuk keluarnya BRPT dan BRMS dari indeks utama.",
-   "why_it_matters": "Saham yang keluar dari indeks MSCI masih bisa ditekan dana indeks sampai 30 November. Jangan terburu-buru membeli saham itu.",
-   "status": "unconfirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Beritasatu",
-     "title": "Rupiah Tembus Rp 18.400, Sentimen MSCI Kembali Hantam Pasar",
-     "url": "https://www.beritasatu.com/ekonomi/3043988/rupiah-tembus-rp-18400-sentimen-msci-kembali-hantam-pasar",
-     "time": "2026-11-26 13.20 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Terungkap! Ini Bocoran Isi Telepon Prabowo dengan Bos MSCI",
-     "url": "https://www.cnbcindonesia.com/market/20261126122728-17-788664/terungkap-ini-bocoran-isi-telepon-prabowo-dengan-bos-msci",
-     "time": "2026-11-26 12.27 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "BRIS-rights-issue-6-8-miliar",
-   "time": "12.03 WIB",
-   "tickers": [
-    "BRIS"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rights issue 6,8 miliar saham",
-   "impact": {
-    "score": -3,
-    "why": "Porsi pemegang saham yang tidak menebus bisa mengecil sampai 12,85%, lebih dari 10%."
-   },
-   "headline": "BRIS siapkan rights issue paling banyak 6,8 miliar saham",
-   "summary": "Bank Syariah Indonesia mengumumkan rencana rights issue (penawaran saham baru kepada pemegang saham lama) paling banyak 6,8 miliar saham. Pemegang saham yang tidak menebus haknya bisa terdilusi (porsinya mengecil) sampai 12,85%. Harga dan rasio belum ditentukan, dan tidak ada pembeli siaga. Jadwal sementara: perdagangan hak 18 sampai 24 Februari 2027.",
-   "why_it_matters": "Dananya untuk memperkuat modal, tetapi jadwalnya jauh di luar masa simpan swing. BRIS juga akan keluar dari indeks FTSE mulai 21 Desember.",
-   "status": "official",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "BSI (BRIS) Rights Issue Maksimal 6,8 Miliar Saham, Siap Perkuat Modal",
-     "url": "https://keuangan.kontan.co.id/news/bsi-bris-rights-issue-maksimal-68-miliar-saham-siap-perkuat-modal",
-     "time": "2026-11-26 12.03 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
-   "id": "BBCA-dividen-interim-cum-27nov",
-   "time": "10.52 WIB",
-   "tickers": [
-    "BBCA",
-    "PSGO"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Cum date dividen Jumat 27 November",
-   "impact": {
-    "score": 1,
-    "impacts": {
-     "BBCA": 1,
-     "PSGO": 1
-    },
-    "why": "Dividen kecil dibanding harga saham, dan harga turun sebesar dividen pada ex date."
-   },
-   "headline": "Jumat 27 November hari terakhir beli untuk dividen BBCA dan PSGO",
-   "summary": "BBCA membagi dividen interim Rp35 per saham dan PSGO Rp6 per saham. Jumat 27 November 2026 adalah cum date (hari terakhir beli supaya dapat dividen). Senin 30 November ex date, dan harga biasanya turun sekitar sebesar dividen. BBCA dibayar 16 Desember dan PSGO 18 Desember.",
-   "why_it_matters": "Dividen ini kecil dibanding harga saham, jadi bukan alasan untuk membeli. Asing tetap terus menumpuk BBCA.",
-   "status": "confirmed",
-   "event_date": "2026-11-27",
-   "sources": [
-    {
-     "name": "EmitenNews",
-     "title": "11 Saham Ini Masuk Radar Pengin Bagi Dividen, Cum Date Pekan Depan!",
-     "url": "https://emitennews.com/news/11-saham-ini-masuk-radar-pengin-bagi-dividen-cum-date-pekan-depan",
-     "time": "2026-11-22 10.52 WIB",
-     "primary": false
-    },
-    {
-     "name": "Investor Daily",
-     "title": "Agenda Aksi Korporasi Hari Ini, Ada Cum Date Dividen hingga RUPS",
-     "url": "https://investor.id/market/463263/agenda-aksi-korporasi-hari-ini-ada-cuma-date-dividen-hingga-rups",
-     "time": "2026-11-25 09.29 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
    "id": "TENDER-TRUK-TGUK",
    "time": "09.29 WIB",
    "tickers": [
@@ -945,42 +1184,6 @@
    "date": "2026-11-26"
   },
   {
-   "id": "KOTA-rupslb-rights-issue",
-   "time": "06.47 WIB",
-   "tickers": [
-    "KOTA"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "RUPS rights issue Jumat 27 November",
-   "impact": {
-    "score": -3,
-    "why": "Rights issue sampai 100 miliar saham bisa mendilusi pemegang saham lama sekitar 90%."
-   },
-   "headline": "KOTA gelar rapat rights issue jumbo Jumat 27 November",
-   "summary": "DMS Propertindo dijadwalkan menggelar RUPS luar biasa (rapat pemegang saham untuk keputusan besar) pada Jumat 27 November 2026, menurut berita sebelumnya. Agendanya rights issue paling banyak 100 miliar saham baru untuk membeli dua perusahaan pemilik tanah senilai Rp4,4 triliun. Pemegang saham yang tidak menebus bisa terdilusi sampai sekitar 90%. Harga dan rasio belum ditentukan.",
-   "why_it_matters": "Kenaikan harga KOTA belakangan ini bertolak belakang dengan risiko dilusi yang sangat besar. Jangan ikut membeli.",
-   "status": "confirmed",
-   "event_date": "2026-11-27",
-   "sources": [
-    {
-     "name": "Kontan Insight",
-     "title": "Sinyal Rebound di Tengah Aksi Korporasi Jumbo, Saham KOTA Berpeluang Lanjut Menguat?",
-     "url": "https://insight.kontan.co.id/news/sinyal-rebound-di-tengah-aksi-korporasi-jumbo-saham-kota-berpeluang-lanjut-menguat",
-     "time": "2026-11-26 06.47 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "KOTA Rights Issue 100 Miliar Saham, Siapkan Rp4,4 Triliun Akuisisi 2 Perusahaan",
-     "url": "https://katadata.co.id/finansial/korporasi/6b063a5bcc33a/kota-rights-issue-100-miliar-saham-siapkan-rp4-4-triliun-akuisisi-2-perusahaan",
-     "time": "2026-11-25 08.31 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-26"
-  },
-  {
    "id": "AS-PCE-oktober",
    "time": "06.25 WIB",
    "tickers": [],
@@ -1038,42 +1241,6 @@
      "title": "IPO, Bumi Atsiri Prima (BUAT) Tawarkan Saham Rp 135 - Rp 190 per Saham",
      "url": "https://www.cnbcindonesia.com/market/20261123143442-17-787639/ipo-bumi-atsiri-prima--buat--tawarkan-saham-rp-135--rp-190-per-saham",
      "time": "2026-11-23 14.38 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-25"
-  },
-  {
-   "id": "BRPT-laba-9bulan-turun",
-   "time": "13.10 WIB",
-   "tickers": [
-    "BRPT"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "Laba sembilan bulan anjlok 60,7%",
-   "impact": {
-    "score": -2,
-    "why": "Laba turun jauh lebih dari 10%, tetapi angkanya kemungkinan sudah lama terbit dan harga sudah turun."
-   },
-   "headline": "Laba BRPT sembilan bulan pertama 2026 turun 60,7%, saham turun dua hari berturut-turut",
-   "summary": "Barito Pacific (BRPT) mencatat pendapatan sembilan bulan pertama 2026 sebesar 8,69 miliar dolar AS, naik 56,27% dari 5,56 miliar dolar AS setahun sebelumnya. Tetapi laba bersih hanya 228,54 juta dolar AS, turun 60,74% dibanding periode yang sama 2025. Saham BRPT turun 6,85% ke Rp680 pada Selasa dan 6,62% ke Rp635 pada Rabu, dan dijual asing kedua hari. BRPT juga dikeluarkan dari indeks utama MSCI pada penutupan Senin 30 November.",
-   "why_it_matters": "Lonjakan 16,80% hari Senin sudah hampir habis. Dengan laba turun dan dana indeks yang harus menjual sampai 30 November, jangan membeli BRPT dulu.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Katadata Databoks",
-     "title": "Laba Emiten Prajogo Pangestu (BRPT) Anjlok 60,7% per Kuartal III 2026",
-     "url": "https://databoks.katadata.co.id/pasar/statistik/6b0632d3971f0/laba-emiten-prajogo-pangestu-brpt-anjlok-607-per-kuartal-iii-2026",
-     "time": "2026-11-25 13.10 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "IHSG Turun 0,84%, CUAN, ISAT hingga BRMS Masuk Top Loser",
-     "url": "https://katadata.co.id/finansial/bursa/6b06ab80bb4b4/ihsg-turun-0-84-cuan-isat-hingga-brms-masuk-top-loser",
-     "time": "2026-11-25 16.33 WIB",
      "primary": false
     }
    ],
@@ -1163,49 +1330,6 @@
    "date": "2026-11-23"
   },
   {
-   "id": "BTPN-go-private",
-   "time": "10.03 WIB",
-   "tickers": [
-    "BTPN"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Mau go private, saham dihentikan sementara",
-   "impact": {
-    "score": 1,
-    "why": "Go private biasanya disertai pembelian saham publik di harga pasar atau lebih, tetapi harganya belum diumumkan."
-   },
-   "headline": "SMBC Indonesia (BTPN) berencana keluar dari bursa, perdagangan sahamnya dihentikan sejak 23 November",
-   "summary": "Bank SMBC Indonesia (BTPN) mengumumkan pada 20 November rencana go private (menjadi perusahaan tertutup) dan keluar dari bursa secara sukarela (delisting). BEI menghentikan sementara perdagangan saham BTPN di semua pasar sejak awal Senin 23 November sampai ada pengumuman lagi. Harga terakhirnya Rp2.340. Sumitomo Mitsui Banking Corporation memegang 91,05% saham, dan pemegang saham publik sangat sedikit. Pengumuman rapat pemegang saham luar biasa (RUPSLB) untuk rencana ini dijadwalkan 30 November, dan biasanya harga pembelian saham publik ikut diumumkan.",
-   "why_it_matters": "Saham ini tidak bisa diperdagangkan sekarang. Kalau Anda memegangnya, tunggu harga penawaran yang diumumkan.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Infobank News",
-     "title": "SMBC Indonesia (BTPN) Berencana Go Private, Bakal Delisting dari Bursa?",
-     "url": "https://infobanknews.com/smbc-indonesia-btpn-berencana-go-private-bakal-delisting-dari-bursa",
-     "time": "2026-11-23 10.03 WIB",
-     "primary": false
-    },
-    {
-     "name": "SWA",
-     "title": "BEI Suspensi Saham Bank SMBC (BTPN), Imbas Rencana Delisting dan Go Private",
-     "url": "https://swa.co.id/read/479950/bei-suspensi-saham-bank-smbc-btpn-imbas-rencana-delisting-dan-go-private",
-     "time": "2026-11-23 13.02 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "BEI Suspensi Saham BTPN, SMBC Indonesia Berencana Go Private",
-     "url": "https://investasi.kontan.co.id/news/bei-suspensi-saham-btpn-smbc-indonesia-berencana-go-private",
-     "time": "2026-11-23 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-23"
-  },
-  {
    "id": "CDIA-buyback-rp1t",
    "time": "10.01 WIB",
    "tickers": [
@@ -1283,63 +1407,6 @@
     }
    ],
    "date": "2026-11-18"
-  },
-  {
-   "id": "BRPT-MSCI-tekanan-16nov",
-   "time": "16.11 WIB",
-   "tickers": [
-    "BRPT",
-    "WIFI",
-    "BRMS"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Turun hampir batas bawah jelang MSCI",
-   "impact": {
-    "score": -1,
-    "why": "Dana indeks MSCI masih menjual sampai 30 November; penurunan sebagian sudah terjadi."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "WIFI": -1,
-    "BRMS": -1
-   },
-   "headline": "BRPT dan BRMS masih dijual asing menjelang keluar dari indeks MSCI 30 November",
-   "summary": "Senin 16 November BRPT turun 6,83% dan WIFI turun 6,78%, hampir batas turun harian 7%. Sepanjang hari asing menjual BRPT Rp86,9 miliar dan BRMS Rp74,7 miliar. Perubahan indeks MSCI dijalankan pada penutupan Senin 30 November. Ajaib Sekuritas memperkirakan dana keluar dari BRPT sekitar Rp700 miliar dan dari BRMS sekitar Rp280 miliar. Selasa 17 November BRPT turun lagi 5,33%, saham LQ45 yang paling turun, dan di sesi pertama asing menjual BRPT Rp23,21 miliar, BRMS Rp27,50 miliar, dan WIFI Rp12,97 miliar.",
-   "why_it_matters": "Jangan menangkap saham ini sebelum 30 November.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Turun Disertai Net Sell Asing, Bertahan di Atas 5.300 Hari Ini (16/11)",
-     "url": "https://pusatdata.kontan.co.id/news/ihsg-turun-disertai-net-sell-asing-bertahan-di-atas-5300-hari-ini-1611",
-     "time": "2026-11-16 18:23 WIB",
-     "primary": false
-    },
-    {
-     "name": "Suara",
-     "title": "Outflow MSCI Tembus Rp980 Miliar, Saham BRPT dan BRMS Terguncang Akhir November",
-     "url": "https://www.suara.com/bisnis/2026/11/12/201859/outflow-msci-tembus-rp980-miliar-saham-brpt-dan-brms-terguncang-akhir-nov",
-     "time": "2026-11-12 20:18 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "IHSG Terkoreksi 0,30% ke 5.304 pada Selasa (17/11), BRPT, ESSA, AMMN Top Losers LQ45",
-     "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-030-ke-5304-pada-selasa-1711-brpt-essa-ammn-top-losers-lq45",
-     "time": "2026-11-17 16:11 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Dana Asing Keluar Rp 45 M di Sesi I, 10 Saham Ini Banyak Dilepas",
-     "url": "https://www.cnbcindonesia.com/market/20261117131706-17-785935/dana-asing-keluar-rp-45-m-di-sesi-i-10-saham-ini-banyak-dilepas",
-     "time": "2026-11-17 13:21 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-17"
   },
   {
    "id": "ANDA-IPO-2026",
@@ -1434,49 +1501,6 @@
    "date": "2026-11-16"
   },
   {
-   "id": "BRPT-MSCI-tekanan-16nov",
-   "time": "16.09 WIB",
-   "tickers": [
-    "BRPT",
-    "WIFI",
-    "BRMS"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Turun hampir batas bawah jelang MSCI",
-   "impact": {
-    "score": -1,
-    "why": "Dana indeks MSCI masih menjual sampai 30 November; penurunan sebagian sudah terjadi."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "WIFI": -1,
-    "BRMS": -1
-   },
-   "headline": "BRPT dan WIFI turun hampir 7% menjelang keluar dari indeks MSCI 30 November",
-   "summary": "Senin 16 November BRPT turun 6,83% dan WIFI turun 6,78%, hampir batas turun harian 7%. Asing menjual BRPT Rp78,87 miliar dan BRMS Rp80,11 miliar di sesi pertama. Perubahan indeks MSCI dijalankan pada penutupan Senin 30 November. Ajaib Sekuritas memperkirakan dana keluar dari BRPT sekitar Rp700 miliar dan dari BRMS sekitar Rp280 miliar.",
-   "why_it_matters": "Pantulan naik Jumat langsung hilang. Jangan menangkap saham ini sebelum 30 November.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Melemah 0,44% ke 5.320 pada Senin (16/11/2026), DEWA, BRPT, WIFI Top Losers LQ45",
-     "url": "https://investasi.kontan.co.id/news/ihsg-melemah-044-ke-5320-pada-senin-16112026-dewa-brpt-wifi-top-losers-lq45",
-     "time": "2026-11-16 16:09 WIB",
-     "primary": false
-    },
-    {
-     "name": "Suara",
-     "title": "Outflow MSCI Tembus Rp980 Miliar, Saham BRPT dan BRMS Terguncang Akhir November",
-     "url": "https://www.suara.com/bisnis/2026/11/12/201859/outflow-msci-tembus-rp980-miliar-saham-brpt-dan-brms-terguncang-akhir-nov",
-     "time": "2026-11-12 20:18 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-16"
-  },
-  {
    "id": "TGUK-tender-offer-wajib",
    "time": "15.42 WIB",
    "tickers": [
@@ -1540,150 +1564,6 @@
    "date": "2026-11-16"
   },
   {
-   "id": "jual-asing-msci-12nov",
-   "time": "21.48 WIB",
-   "tickers": [
-    "GOTO",
-    "BRMS",
-    "TINS",
-    "RAJA",
-    "BRPT"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing jual GOTO, BRMS, RAJA, BRPT",
-   "impact": {
-    "score": -1,
-    "why": "Saham yang keluar dari indeks MSCI terus dijual asing dan biasanya tertekan sampai 30 November."
-   },
-   "impacts": {
-    "GOTO": -1,
-    "BRMS": -1,
-    "TINS": -1,
-    "RAJA": -1,
-    "BRPT": -1
-   },
-   "headline": "Asing paling banyak menjual GOTO, BRMS, TINS, RAJA, dan BRPT Kamis",
-   "summary": "Di pasar reguler Kamis 12 November, asing paling banyak menjual GOTO Rp80 miliar, BRMS Rp54 miliar, TINS Rp53 miliar, RAJA Rp52 miliar, dan BRPT Rp39 miliar. BRMS, RAJA, dan BRPT termasuk saham yang dikeluarkan dari indeks MSCI. Perubahan indeks itu dijalankan pada penutupan Senin 30 November.",
-   "why_it_matters": "Jangan menangkap saham yang dikeluarkan dari MSCI sebelum 30 November, karena dana indeks biasanya terus menjual sampai tanggal itu.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Suara",
-     "title": "Ditinggal GOTO, Saham BBRI dan BBCA Diserbu Asing hingga Ratusan Miliar!",
-     "url": "https://www.suara.com/bisnis/2026/11/12/214828/ditinggal-goto-saham-bbri-dan-bbca-diserbu-asing-hingga-ratusan-miliar",
-     "time": "2026-11-12 21:48 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-13"
-  },
-  {
-   "id": "MSCI-review-november-2026",
-   "time": "16.17 WIB",
-   "tickers": [
-    "BRPT",
-    "BRMS",
-    "RAJA",
-    "CTRA",
-    "JSMR",
-    "AVIA",
-    "MTEL",
-    "EMTK",
-    "WIFI"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "MSCI keluarkan BRPT dan BRMS",
-   "impact": {
-    "score": -1,
-    "why": "Dana indeks masih akan menjual sampai 30 November, tetapi sebagian besar saham ini hanya turun sedikit hari pertama, jadi sebagian kabar sudah masuk harga."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "BRMS": -1,
-    "RAJA": -1,
-    "CTRA": -1,
-    "JSMR": -1,
-    "AVIA": -1,
-    "MTEL": -1,
-    "EMTK": -1,
-    "WIFI": -1
-   },
-   "headline": "MSCI mengeluarkan BRPT dan BRMS dari indeks utamanya, dan tujuh saham lain dari indeks saham kecil",
-   "summary": "Hasil penilaian ulang MSCI keluar Kamis 12 November dini hari WIB. BRPT dan BRMS dikeluarkan dari MSCI Global Standard (indeks saham besar yang diikuti banyak dana asing); BRMS turun ke indeks saham kecil, sedangkan BRPT keluar dari keduanya. AVIA, CTRA, MTEL, EMTK, JSMR, RAJA, dan WIFI dikeluarkan dari indeks saham kecil. Perubahan dijalankan pada penutupan Senin 30 November dan berlaku 1 Desember 2026. Selama 10 sampai 12 November asing menjual bersih BRPT sekitar Rp140,4 miliar dan BRMS Rp60,6 miliar. Pada Jumat 13 November BRPT kembali dijual asing Rp52,05 miliar di sesi pertama, tetapi BRMS justru dibeli asing Rp14,83 miliar; BRPT, BRMS, dan WIFI ikut naik bersama pasar, dan WIFI naik 19,59% ke Rp885.",
-   "why_it_matters": "Tekanan jual dana indeks belum selesai sampai 30 November. Pantulan naik seperti WIFI Jumat bisa cepat hilang, jadi jangan dikejar.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Cek Kinerja 9 Saham Terdampak Rebalancing MSCI Sesi 1 Kamis (12/11), Mayoritas Turun",
-     "url": "https://investasi.kontan.co.id/news/cek-kinerja-9-saham-terdampak-rebalancing-msci-sesi-1-kamis-1211-mayoritas-turun",
-     "time": "2026-11-12 11:46 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "IHSG Melonjak 2,66%, Saham Grup Bakrie VKTR, BNBR hingga ELTY Masuk Top Gainers",
-     "url": "https://katadata.co.id/finansial/bursa/6af589073ad9b/ihsg-melonjak-2-66-saham-grup-bakrie-vktr-bnbr-hingga-elty-masuk-top-gainers",
-     "time": "2026-11-12 16:38 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Dana Asing Masuk Rp 83,6 M di Sesi I, Asing Borong 10 Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261112125718-17-784624/dana-asing-masuk-rp-836-m-di-sesi-i-asing-borong-10-saham-ini",
-     "time": "2026-11-12 13:01 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "Hasil Review MSCI: Saham BRPT, BRMS Dicoret dari MSCI Global Standard Index",
-     "url": "https://investasi.kontan.co.id/news/hasil-review-msci-saham-brpt-brms-dicoret-dari-msci-global-standard-index",
-     "time": "2026-11-12 05:34 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Hasil Rebalancing MSCI November 2026: 9 Saham Ditendang, BRPT-RAJA",
-     "url": "https://www.cnbcindonesia.com/research/20261112054342-128-784462/hasil-rebalancing-msci-november-2026-9-saham-ditendang-brpt-raja",
-     "time": "2026-11-12 05:56 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "MSCI Keluarkan BRPT dan BRMS dari Indeks Global, Depak 7 Saham dari Small Cap",
-     "url": "https://katadata.co.id/finansial/bursa/6af4ed8e37df4/msci-keluarkan-brpt-dan-brms-dari-indeks-global-depak-7-saham-dari-small-cap",
-     "time": "2026-11-12 pagi",
-     "primary": false
-    },
-    {
-     "name": "Bloomberg Technoz",
-     "title": "Gelagat Investor Asing di Saham BRPT & BRMS Jelang Review MSCI",
-     "url": "https://www.bloombergtechnoz.com/detail-news/127399/gelagat-investor-asing-di-saham-brpt-brms-jelang-review-msci",
-     "time": "2026-11-11 13:57 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Dana Asing Lari dari Bursa RI Rp 235,8 M di Sesi I, Lepas 10 Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261113122106-17-784969/dana-asing-lari-dari-bursa-ri-rp-2358-m-di-sesi-i-lepas-10-saham-ini",
-     "time": "2026-11-13 12:35 WIB",
-     "primary": false
-    },
-    {
-     "name": "Bareksa",
-     "title": "Pra-Pasca MSCI, Asing Serok BBRI-BBCA dan Jual BRPT-BRMS",
-     "url": "https://www.bareksa.com/berita/saham/2026-11-13/pra-pasca-msci-asing-serok-bbri-bbca-dan-jual-brpt-brms",
-     "time": "2026-11-13 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-13"
-  },
-  {
    "id": "fed-desember-pasti-naik",
    "time": "05.16 WIB",
    "tickers": [],
@@ -1723,96 +1603,6 @@
     }
    ],
    "date": "2026-11-13"
-  },
-  {
-   "id": "MSCI-review-november-2026",
-   "time": "16.38 WIB",
-   "tickers": [
-    "BRPT",
-    "BRMS",
-    "RAJA",
-    "CTRA",
-    "JSMR",
-    "AVIA",
-    "MTEL",
-    "EMTK",
-    "WIFI"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "MSCI keluarkan BRPT dan BRMS",
-   "impact": {
-    "score": -1,
-    "why": "Dana indeks masih akan menjual sampai 30 November, tetapi sebagian besar saham ini hanya turun sedikit hari pertama, jadi sebagian kabar sudah masuk harga."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "BRMS": -1,
-    "RAJA": -1,
-    "CTRA": -1,
-    "JSMR": -1,
-    "AVIA": -1,
-    "MTEL": -1,
-    "EMTK": -1,
-    "WIFI": -1
-   },
-   "headline": "MSCI mengeluarkan BRPT dan BRMS dari indeks utamanya, dan tujuh saham lain dari indeks saham kecil",
-   "summary": "Hasil penilaian ulang MSCI keluar Kamis 12 November dini hari WIB. BRPT dan BRMS dikeluarkan dari MSCI Global Standard (indeks saham besar yang diikuti banyak dana asing); BRMS turun ke indeks saham kecil, sedangkan BRPT keluar dari keduanya. AVIA, CTRA, MTEL, EMTK, JSMR, RAJA, dan WIFI dikeluarkan dari indeks saham kecil, dan tidak ada saham Indonesia yang masuk indeks utama. Perubahan dijalankan pada penutupan Senin 30 November dan berlaku 1 Desember 2026. Sebelum pengumuman, KISI Sekuritas memperkirakan dana keluar 50 sampai 90 juta dolar AS dari BRMS dan 40 sampai 70 juta dolar AS dari BRPT. Pada hari pertama setelah pengumuman, Kamis 12 November, pukul 10.30 WIB BRPT turun 3,27% ke Rp740, BRMS turun 2,68% ke Rp290, MTEL turun 4,29%, sedangkan RAJA naik 0,96% dan CTRA naik 0,40%. WIFI paling tertekan: ditutup turun 5,13% ke Rp740 setelah sempat menyentuh batas turun harian di Rp730. Di sesi pertama asing menjual BRMS Rp45,80 miliar dan RAJA Rp32,55 miliar.",
-   "why_it_matters": "IHSG naik 2,66%, tetapi saham-saham ini tidak ikut naik. Itu tanda tekanan jual dana indeks masih ada. Tunggu sampai setelah 30 November sebelum membeli.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Cek Kinerja 9 Saham Terdampak Rebalancing MSCI Sesi 1 Kamis (12/11), Mayoritas Turun",
-     "url": "https://investasi.kontan.co.id/news/cek-kinerja-9-saham-terdampak-rebalancing-msci-sesi-1-kamis-1211-mayoritas-turun",
-     "time": "2026-11-12 11:46 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "IHSG Melonjak 2,66%, Saham Grup Bakrie VKTR, BNBR hingga ELTY Masuk Top Gainers",
-     "url": "https://katadata.co.id/finansial/bursa/6af589073ad9b/ihsg-melonjak-2-66-saham-grup-bakrie-vktr-bnbr-hingga-elty-masuk-top-gainers",
-     "time": "2026-11-12 16:38 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Dana Asing Masuk Rp 83,6 M di Sesi I, Asing Borong 10 Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261112125718-17-784624/dana-asing-masuk-rp-836-m-di-sesi-i-asing-borong-10-saham-ini",
-     "time": "2026-11-12 13:01 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "Hasil Review MSCI: Saham BRPT, BRMS Dicoret dari MSCI Global Standard Index",
-     "url": "https://investasi.kontan.co.id/news/hasil-review-msci-saham-brpt-brms-dicoret-dari-msci-global-standard-index",
-     "time": "2026-11-12 05:34 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Hasil Rebalancing MSCI November 2026: 9 Saham Ditendang, BRPT-RAJA",
-     "url": "https://www.cnbcindonesia.com/research/20261112054342-128-784462/hasil-rebalancing-msci-november-2026-9-saham-ditendang-brpt-raja",
-     "time": "2026-11-12 05:56 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "MSCI Keluarkan BRPT dan BRMS dari Indeks Global, Depak 7 Saham dari Small Cap",
-     "url": "https://katadata.co.id/finansial/bursa/6af4ed8e37df4/msci-keluarkan-brpt-dan-brms-dari-indeks-global-depak-7-saham-dari-small-cap",
-     "time": "2026-11-12 pagi",
-     "primary": false
-    },
-    {
-     "name": "Bloomberg Technoz",
-     "title": "Gelagat Investor Asing di Saham BRPT & BRMS Jelang Review MSCI",
-     "url": "https://www.bloombergtechnoz.com/detail-news/127399/gelagat-investor-asing-di-saham-brpt-brms-jelang-review-msci",
-     "time": "2026-11-11 13:57 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-12"
   },
   {
    "id": "GIAA-rights-issue-rupslb-6nov",
@@ -1936,75 +1726,6 @@
      "title": "The Stock Market Today, November 10, 2026, Closed Lower on the Day BLS Data Show Core Prices Rising Again",
      "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-10-2026",
      "time": "2026-11-11 pagi WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-11"
-  },
-  {
-   "id": "MSCI-review-november-2026",
-   "time": "05.34 WIB",
-   "tickers": [
-    "BRPT",
-    "BRMS",
-    "RAJA",
-    "CTRA",
-    "JSMR",
-    "AVIA",
-    "MTEL",
-    "EMTK",
-    "WIFI"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "MSCI keluarkan BRPT dan BRMS",
-   "impact": {
-    "score": -2,
-    "why": "Dana yang mengikuti indeks MSCI biasanya menjual saham yang dikeluarkan sampai tanggal berlaku 30 November."
-   },
-   "impacts": {
-    "BRPT": -2,
-    "BRMS": -2,
-    "RAJA": -1,
-    "CTRA": -1,
-    "JSMR": -1,
-    "AVIA": -1,
-    "MTEL": -1,
-    "EMTK": -1,
-    "WIFI": -1
-   },
-   "headline": "MSCI mengeluarkan BRPT dan BRMS dari indeks utamanya, dan tujuh saham lain dari indeks saham kecil",
-   "summary": "Hasil penilaian ulang MSCI keluar Kamis 12 November dini hari WIB. BRPT dan BRMS dikeluarkan dari MSCI Global Standard (indeks saham besar yang diikuti banyak dana asing); BRMS turun ke indeks saham kecil, sedangkan BRPT keluar dari keduanya. AVIA, CTRA, MTEL, EMTK, JSMR, RAJA, dan WIFI dikeluarkan dari indeks saham kecil, dan tidak ada saham Indonesia yang masuk indeks utama. Perubahan dijalankan pada penutupan Senin 30 November dan berlaku 1 Desember 2026. Sebelum pengumuman, KISI Sekuritas memperkirakan dana keluar 50 sampai 90 juta dolar AS dari BRMS dan 40 sampai 70 juta dolar AS dari BRPT.",
-   "why_it_matters": "BRPT sudah turun 6,71% ke Rp765 Rabu, tetapi dana indeks biasanya baru menjual mendekati 30 November. Jangan membeli saham-saham ini hanya karena terlihat murah sebelum tanggal itu.",
-   "status": "confirmed",
-   "event_date": "2026-11-30",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Hasil Review MSCI: Saham BRPT, BRMS Dicoret dari MSCI Global Standard Index",
-     "url": "https://investasi.kontan.co.id/news/hasil-review-msci-saham-brpt-brms-dicoret-dari-msci-global-standard-index",
-     "time": "2026-11-12 05:34 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Hasil Rebalancing MSCI November 2026: 9 Saham Ditendang, BRPT-RAJA",
-     "url": "https://www.cnbcindonesia.com/research/20261112054342-128-784462/hasil-rebalancing-msci-november-2026-9-saham-ditendang-brpt-raja",
-     "time": "2026-11-12 05:56 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "MSCI Keluarkan BRPT dan BRMS dari Indeks Global, Depak 7 Saham dari Small Cap",
-     "url": "https://katadata.co.id/finansial/bursa/6af4ed8e37df4/msci-keluarkan-brpt-dan-brms-dari-indeks-global-depak-7-saham-dari-small-cap",
-     "time": "2026-11-12 pagi",
-     "primary": false
-    },
-    {
-     "name": "Bloomberg Technoz",
-     "title": "Gelagat Investor Asing di Saham BRPT & BRMS Jelang Review MSCI",
-     "url": "https://www.bloombergtechnoz.com/detail-news/127399/gelagat-investor-asing-di-saham-brpt-brms-jelang-review-msci",
-     "time": "2026-11-11 13:57 WIB",
      "primary": false
     }
    ],
@@ -2492,6 +2213,7 @@
  "names": {
   "AADI": "Adaro Andalan Indonesia",
   "AALI": "Astra Agro Lestari",
+  "ADRO": "Alamtri Resources Indonesia",
   "AMMN": "Amman Mineral Internasional",
   "ANTM": "ANTAM (Persero)",
   "ARCI": "Archi Indonesia",
@@ -2500,6 +2222,7 @@
   "BAIK": "Bersama Mencapai Puncak",
   "BAJA": "Saranacentral Bajatama",
   "BBCA": "Bank Central Asia",
+  "BBNI": "Bank Negara Indonesia (Persero)",
   "BBRI": "Bank Rakyat Indonesia (Persero)",
   "BFIN": "BFI Finance Indonesia",
   "BMAS": "Bank Kasikorn Indonesia",
@@ -2508,9 +2231,7 @@
   "BRIS": "Bank Syariah Indonesia (Persero)",
   "BRMS": "Bumi Resources Minerals",
   "BRPT": "Barito Pacific",
-  "BTEK": "Bumi Teknokultura Unggul",
   "BTPN": "Bank SMBC Indonesia",
-  "BUMI": "Bumi Resources",
   "CBRE": "Cakra Buana Resources Energi",
   "CDIA": "Chandra Daya Investasi",
   "CLEO": "Sariguna Primatirta",
@@ -2521,45 +2242,37 @@
   "ENRG": "Energi Mega Persada",
   "GIAA": "Garuda Indonesia (Persero)",
   "GMFI": "Garuda Maintenance Facility Aero Asia",
-  "GOTO": "GoTo Gojek Tokopedia",
   "ICBP": "Indofood CBP Sukses Makmur",
-  "IDEA": "Idea Indonesia Akademi",
   "IMAS": "Indomobil Sukses Internasional",
   "INDF": "Indofood Sukses Makmur",
-  "ISAT": "Indosat",
   "ITMG": "Indo Tambangraya Megah",
   "JSMR": "Jasa Marga",
   "KLBF": "Kalbe Farma",
   "KONI": "Perdana Bangun Pusaka",
   "KOTA": "DMS Propertindo",
   "KRAS": "Krakatau Steel (Persero)",
-  "MANG": "Manggung Polahraya",
   "MAPI": "Mitra Adiperkasa",
   "MAYA": "Bank Mayapada Internasional",
   "MDKA": "Merdeka Copper Gold",
+  "MEDC": "Medco Energi Internasional",
   "MLBI": "Multi Bintang Indonesia",
   "MTEL": "Dayamitra Telekomunikasi",
   "NFCX": "NFC Indonesia",
   "PKPK": "Paragon Karya Perkasa",
   "PRDA": "Prodia Widyahusada",
-  "PSGO": "Palma Serasih",
   "RAJA": "Rukun Raharja",
   "RANC": "Supra Boga Lestari",
   "SAME": "Sarana Meditama Metropolitan",
-  "SAPX": "Satria Antaran Prima",
   "SMRA": "Summarecon Agung",
-  "SPRE": "Soraya Berjaya Indonesia",
   "SSIA": "Surya Semesta Internusa",
   "SSMS": "Sawit Sumbermas Sarana",
   "STAA": "Sumber Tani Agung Resources",
   "TBIG": "Tower Bersama Infrastructure",
   "TFCO": "Tifico Fiber Indonesia",
   "TGUK": "Platinum Wahab Nusantara",
-  "TINS": "TIMAH (Persero)",
   "TKIM": "Pabrik Kertas Tjiwi Kimia",
   "TLKM": "Telkom Indonesia (Persero)",
   "TMAS": "Temas",
-  "TOBA": "TBS Energi Utama",
   "TOWR": "Sarana Menara Nusantara",
   "TPIA": "Chandra Asri Pacific",
   "TRIS": "Trisula International",
