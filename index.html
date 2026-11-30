@@ -1208,7 +1208,8 @@ function tmApply(e, anim) {
       anim && tmFlow(node(e.frm), e.to, col);
       break;
     case "end":
-      s.ended = true; s.failed = /gagal/i.test(e.text);
+      // ops/events.py ends a stopped run with "Run berhenti: <why>"; older recordings may say "gagal".
+      s.ended = true; s.failed = tm.data?.status === "failed" || /gagal|berhenti/i.test(e.text);
       anim && tmFlow("head", "report", col);
       break;
   }
@@ -1427,7 +1428,7 @@ function ornaments() {
 ornaments();
 
 // GitHub Pages lets browsers keep the page for 10 minutes: if a newer page is out, load it (once per version).
-const PAGE_VERSION = "6732edaa3782";
+const PAGE_VERSION = "d3743b609e63";
 async function checkPage() {
   try {
     const v = (await (await fetch("data/page.json", { cache: "no-store" })).json()).version;
