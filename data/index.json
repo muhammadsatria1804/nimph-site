@@ -5,6 +5,10 @@
    "premarket": {
     "file": "data/2026-12-01-premarket.md",
     "demo": false
+   },
+   "plan": {
+    "file": "data/2026-12-01-plan.md",
+    "demo": false
    }
   }
  },
