@@ -1251,7 +1251,7 @@ const TM_STAGES = [
 const TM_STAGE_OF = { scout: 0, tape: 1, fundamentals: 1, catalyst: 1, bull: 2, bear: 2, risk: 3, pm: 4 };
 const TM_NODES = {
   schedule: { nm: "Jadwal", rl: "membangunkan desk sesuai jadwal" },
-  head: { nm: "Desk head", rl: "Claude utama: menjalankan siklus, membagi tugas, menulis laporan", md: "Opus" },
+  head: { nm: "Desk head", rl: "Claude utama: menjalankan siklus, membagi tugas, menulis laporan", md: "Sonnet" },
   scout: { nm: "Scout", rl: "mencari 3 saham teratas", md: "Haiku" },
   tape: { nm: "Tape", rl: "grafik dan arus dana", md: "Haiku" },
   fundamentals: { nm: "Fundamentals", rl: "laporan keuangan", md: "Sonnet" },
@@ -2191,7 +2191,7 @@ function ornaments() {
 ornaments();
 
 // GitHub Pages lets browsers keep the page for 10 minutes: if a newer page is out, load it (once per version).
-const PAGE_VERSION = "b1133b2a8caf";
+const PAGE_VERSION = "41c0479f6c8f";
 async function checkPage() {
   try {
     const v = (await (await fetch("data/page.json", { cache: "no-store" })).json()).version;
