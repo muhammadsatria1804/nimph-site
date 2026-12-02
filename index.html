@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>*{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="description" content="Riset saham BEI harian oleh tim agent AI: berita, rencana pagi, rating saham, dan rapor ketepatan yang jujur. Hanya simulasi, bukan ajakan beli atau jual."><meta property="og:type" content="website"><meta property="og:site_name" content="Stock Nimphy"><meta property="og:title" content="Stock Nimphy: riset saham BEI harian oleh tim AI"><meta property="og:description" content="Riset saham BEI harian oleh tim agent AI: berita, rencana pagi, rating saham, dan rapor ketepatan yang jujur. Hanya simulasi, bukan ajakan beli atau jual."><meta property="og:url" content="https://muhammadsatria1804.github.io/nimph-site/"><meta name="twitter:card" content="summary"><meta name="theme-color" content="#0b6e5b"><style>*{box-sizing:border-box}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style></head><body>
 <title>Stock Nimphy</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -362,17 +362,237 @@ a.brand:hover .brand-sp .sp { animation: sp-jump .5s steps(3) 1; }
 @media (prefers-reduced-motion: reduce) {
   .tm-node.working, .tm-node.tool.tooling, .dots i, .tm-status.live::before, .bub, .tm-feed li, .sp, .sp g { animation: none !important; }
 }
+/* ---- Navigation, tools, mobile tab bar, buttons shared by every page ---- */
+.mast { align-items: center; }
+.views a { display: inline-flex; align-items: center; gap: 6px; }
+.views a .ico, .tabbar .ico { width: 16px; height: 16px; flex: none; }
+.tools { display: flex; gap: 6px; align-items: center; }
+.ib { display: inline-flex; align-items: center; gap: 6px; font: 600 12.5px/1 var(--display); color: var(--muted); background: var(--bg); border: 1px solid var(--rule); border-radius: 8px; padding: 7px 10px; cursor: pointer; }
+.ib:hover { color: var(--ink); border-color: var(--muted); }
+.ib kbd { font: 600 10.5px/1 var(--mono); border: 1px solid var(--rule); border-radius: 4px; padding: 2px 5px; background: var(--paper); }
+.ib .ico { width: 15px; height: 15px; }
+.tabbar { display: none; }
+@media (max-width: 760px) {
+  .mast .views { display: none; }
+  .ib span, .ib kbd { display: none; }
+  .tabbar { display: grid; grid-template-columns: repeat(6, 1fr); position: fixed; inset: auto 0 0; z-index: 6; background: var(--paper); border-top: 1px solid var(--rule); padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px)); }
+  .tabbar a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 6px 0 4px; font: 600 10.5px/1 var(--display); color: var(--muted); text-decoration: none; border-radius: 8px; position: relative; }
+  .tabbar a .ico { width: 20px; height: 20px; }
+  .tabbar a[aria-current="page"] { color: var(--accent); background: var(--accent-soft); }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
+}
+.dot-new { width: 7px; height: 7px; border-radius: 50%; background: var(--down); display: inline-block; flex: none; }
+.tabbar a .dot-new { position: absolute; top: 4px; right: calc(50% - 16px); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; font: 700 14px/1 var(--display); padding: 11px 16px; border-radius: 9px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); text-decoration: none; cursor: pointer; transition: transform .12s, background .2s, border-color .2s; }
+.btn:hover { border-color: var(--accent); color: var(--accent); }
+.btn:active { transform: translateY(1px); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+:root[data-theme="dark"] .btn.primary { color: #0f1513; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .btn.primary { color: #0f1513; } }
+.btn.primary:hover { filter: brightness(1.08); color: #fff; }
+.btn.sm { font-size: 12.5px; padding: 7px 11px; border-radius: 7px; }
+.btn .ico { width: 16px; height: 16px; }
+.btn.sm .ico { width: 14px; height: 14px; }
+.ctas { display: flex; flex-wrap: wrap; gap: 8px; }
+.star { all: unset; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 7px; color: var(--muted); }
+.star:hover { background: var(--bg); color: var(--warn); }
+.star[aria-pressed="true"] { color: var(--warn); }
+.star .ico { width: 18px; height: 18px; }
+.star[aria-pressed="true"] .ico path { fill: currentColor; }
+.star:focus-visible { outline: 2px solid var(--accent); }
+.toast { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 20px); background: var(--ink); color: var(--paper); font: 600 13px/1.3 var(--display); padding: 10px 14px; border-radius: 9px; opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; z-index: 20; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+main > section:not([hidden]) { animation: view-in .28s ease-out; }
+@keyframes view-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.skel { background: linear-gradient(90deg, var(--rule) 0, color-mix(in srgb, var(--rule) 40%, var(--paper)) 50%, var(--rule) 100%) 0 0 / 200% 100%; border-radius: 6px; animation: skel 1.3s linear infinite; min-height: 14px; }
+@keyframes skel { to { background-position: -200% 0; } }
+a.tkl { color: inherit; text-decoration: underline dotted color-mix(in srgb, var(--accent) 70%, transparent); text-underline-offset: 3px; font-weight: 600; }
+a.tkl:hover { color: var(--accent); }
+a.tkl.starred { background: color-mix(in srgb, var(--warn) 16%, transparent); border-radius: 3px; padding: 0 2px; }
+.co.starred { box-shadow: 0 0 0 2px color-mix(in srgb, var(--warn) 55%, transparent); }
+.co-t a { color: inherit; text-decoration: none; }
+.co-t a:hover { color: var(--accent); }
+.disc { font-size: 12px; color: var(--muted); margin: 10px 0 0; }
+.sec-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 10px; }
+.sec-h h2 { font: 700 17px/1.25 var(--display); margin: 0; }
+.sec-h a { font: 600 13px/1 var(--display); color: var(--accent); text-decoration: none; white-space: nowrap; }
+.sec-h a:hover { text-decoration: underline; }
+.panel { background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 16px; min-width: 0; }
+.panel + .panel { margin-top: 14px; }
+.lead { color: var(--muted); max-width: 70ch; margin: 0 0 14px; }
+
+/* ---- Beranda ---- */
+.hero { background: linear-gradient(135deg, var(--accent-soft), var(--paper) 70%); border: 1px solid var(--rule); border-radius: 14px; padding: 20px; margin-bottom: 14px; position: relative; overflow: hidden; }
+.hero .greet { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font: 600 12px/1 var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.status { display: inline-flex; align-items: center; gap: 6px; padding: 5px 9px; border-radius: 99px; background: var(--paper); border: 1px solid var(--rule); color: var(--ink); text-transform: none; letter-spacing: 0; font: 600 12px/1 var(--display); text-decoration: none; }
+.status::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--muted); }
+.status.open::before { background: var(--up); box-shadow: 0 0 0 3px color-mix(in srgb, var(--up) 25%, transparent); }
+.status.live { color: var(--down); border-color: color-mix(in srgb, var(--down) 40%, var(--rule)); }
+.status.live::before { background: var(--down); animation: tm-blink 1.2s infinite; }
+.hero h1 { font: 800 clamp(22px, 3.6vw, 32px)/1.2 var(--display); letter-spacing: -.015em; margin: 14px 0 8px; max-width: 30ch; text-wrap: balance; }
+.hero p { margin: 0 0 16px; color: var(--muted); max-width: 62ch; }
+.hero .sp-hero { position: absolute; right: 18px; bottom: 12px; display: flex; gap: 4px; opacity: .9; }
+.hero .sp-hero .sp { width: 40px; height: 30px; animation: sp-bob 1.1s steps(2) infinite; }
+.hero .sp-hero .sp:nth-child(2) { animation-delay: .3s; } .hero .sp-hero .sp:nth-child(3) { animation-delay: .6s; }
+@media (max-width: 760px) { .hero .sp-hero { display: none; } }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; margin-bottom: 14px; }
+.kpi { display: block; background: var(--paper); border: 1px solid var(--rule); border-radius: 12px; padding: 14px 16px; color: inherit; text-decoration: none; transition: border-color .2s, transform .15s; }
+a.kpi:hover { border-color: var(--accent); transform: translateY(-1px); }
+.kpi .k { font: 600 11px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.kpi .v { font: 800 28px/1.1 var(--display); margin: 6px 0 4px; font-variant-numeric: tabular-nums; }
+.kpi .v small { font: 600 13px var(--display); color: var(--muted); margin-left: 4px; }
+.kpi .s { font-size: 12.5px; color: var(--muted); line-height: 1.45; }
+.kpi .more { display: inline-block; margin-top: 6px; font: 600 12px/1 var(--display); color: var(--accent); }
+.up { color: var(--up); } .down { color: var(--down); }
+.home-grid { display: grid; gap: 14px; }
+@media (min-width: 980px) { .home-grid { grid-template-columns: minmax(0, 1fr) 360px; align-items: start; } }
+.brief { font-size: 14.5px; }
+.brief h1 { font-size: 18px; margin: 0 0 6px; }
+.brief h3 { font: 700 14px/1.3 var(--display); margin: 16px 0 4px; }
+.brief p, .brief li { max-width: 68ch; }
+.brief ul, .brief ol { padding-left: 1.2em; margin: 4px 0; }
+.brief.clip { max-height: 360px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 75%, transparent); mask-image: linear-gradient(#000 75%, transparent); }
+.badge { font: 700 10px/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; padding: 4px 6px; border-radius: 4px; background: var(--down); color: #fff; }
+.mini-list { list-style: none; margin: 0; padding: 0; }
+.mini-list li { border-top: 1px solid var(--rule); }
+.mini-list li:first-child { border-top: 0; }
+.mini-list a, .mini-list button.nl { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 10px; padding: 10px 2px; color: inherit; text-decoration: none; }
+.mini-list a:hover .nt { color: var(--accent); }
+.mini-list .tk { font: 700 13px/1 var(--mono); }
+.mini-list svg.ico { width: 16px; height: 16px; color: var(--muted); }
+.empty-cta { text-align: center; padding: 14px 6px; color: var(--muted); font-size: 13.5px; }
+.empty-cta .ico { width: 26px; height: 26px; color: var(--warn); display: block; margin: 0 auto 6px; }
+.tiles .tile { text-decoration: none; }
+.tile .star { position: absolute; top: 6px; right: 6px; width: 26px; height: 26px; }
+.tile .chg { font: 600 11px/1 var(--mono); }
+
+/* ---- Saham ---- */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 12px; }
+.filters input[type=search] { flex: 1 1 220px; font: 500 15px/1 var(--body); padding: 10px 12px; border-radius: 9px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); }
+.chip { font: 600 12.5px/1 var(--display); padding: 8px 11px; border-radius: 99px; border: 1px solid var(--rule); background: var(--paper); color: var(--muted); cursor: pointer; }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.stocks { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 10px; }
+.stock { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 10px; background: var(--paper); border: 1px solid var(--rule); border-left: 4px solid var(--rc, var(--rule)); border-radius: 10px; padding: 12px 12px 12px 14px; color: inherit; text-decoration: none; cursor: pointer; transition: border-color .2s, transform .15s; }
+.stock:hover { transform: translateY(-1px); border-color: var(--accent); }
+.stock .tk { font: 800 18px/1.1 var(--display); }
+.stock .nm { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stock .rt { grid-column: 2; grid-row: 1 / span 2; text-align: right; font: 800 26px/1 var(--display); color: var(--rc, var(--ink)); }
+.stock .rt small { display: block; font: 600 10.5px/1.3 var(--mono); color: var(--muted); text-transform: uppercase; }
+.stock .ln { grid-column: 1 / -1; font: 500 11.5px/1.4 var(--mono); color: var(--muted); margin-top: 6px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.stock .star { position: absolute; right: 6px; bottom: 6px; }
+[data-r="4"], [data-r="5"] { --rc: var(--up); }
+[data-r="3"] { --rc: var(--ink); }
+[data-r="1"], [data-r="2"] { --rc: var(--down); }
+.res { font: 700 11px/1 var(--mono); padding: 3px 6px; border-radius: 4px; white-space: nowrap; }
+.res.ok { color: var(--up); background: color-mix(in srgb, var(--up) 13%, transparent); }
+.res.no { color: var(--down); background: color-mix(in srgb, var(--down) 12%, transparent); }
+.res.wait { color: var(--muted); background: var(--bg); border: 1px solid var(--rule); }
+.sd-head { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: center; margin-bottom: 14px; }
+.sd-head h1 { font: 800 clamp(28px, 5vw, 40px)/1 var(--display); margin: 0; letter-spacing: -.01em; }
+.sd-head .nm { color: var(--muted); font-size: 15px; }
+.sd-head .ctas { margin-left: auto; }
+.sd-now { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: center; }
+.sd-now .big { font: 800 56px/1 var(--display); color: var(--rc); text-align: center; min-width: 88px; }
+.sd-now .big small { display: block; font: 600 12px/1.3 var(--mono); color: var(--muted); text-transform: uppercase; margin-top: 4px; }
+.sd-grid { display: grid; gap: 14px; margin-top: 14px; }
+@media (min-width: 980px) { .sd-grid { grid-template-columns: minmax(0, 1fr) 360px; align-items: start; } }
+.views-l { display: flex; gap: 4px; flex-wrap: wrap; }
+.views-l span { font: 600 10.5px/1 var(--mono); padding: 3px 5px; border-radius: 3px; background: var(--bg); border: 1px solid var(--rule); }
+
+/* ---- Rapor and charts ---- */
+.chart { position: relative; }
+.chart svg { display: block; width: 100%; overflow: visible; }
+.chart .grid line { stroke: var(--rule); stroke-width: 1; }
+.chart .axis text, .chart text.lab { font: 500 11px var(--mono); fill: var(--muted); }
+.chart text.dl { font: 700 12px var(--display); fill: var(--ink); }
+.chart .tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--paper); font: 500 12px/1.45 var(--body); padding: 8px 10px; border-radius: 8px; white-space: nowrap; opacity: 0; transform: translate(-50%, -100%); transition: opacity .12s; z-index: 2; }
+.chart .tip.show { opacity: .96; }
+.chart .tip b { font-family: var(--display); }
+.chart .sw { display: inline-block; width: 14px; height: 0; border-top: 2px solid; vertical-align: middle; margin-right: 6px; }
+.chart .sw.dash { border-top-style: dashed; }
+.legend-row { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); margin: 0 0 8px; }
+.tabular { font-variant-numeric: tabular-nums; }
+.calls td .tk a { color: inherit; font-weight: 700; }
+.vtl { list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 2px solid var(--rule); }
+.vtl li { position: relative; padding: 4px 0 10px 10px; font-size: 13.5px; }
+.vtl li::before { content: ""; position: absolute; left: -20px; top: 9px; width: 10px; height: 10px; border-radius: 50%; background: var(--paper); border: 2px solid var(--accent); }
+.vtl li:last-child::before { background: var(--accent); }
+.vtl b { font: 700 13.5px var(--display); margin-right: 6px; }
+.rap-grid { display: grid; gap: 14px; }
+@media (min-width: 980px) { .rap-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; } .rap-grid .wide { grid-column: 1 / -1; } }
+
+/* ---- Search, report footer, Tentang ---- */
+.sd { border: none; border-radius: 14px; padding: 0; width: min(560px, calc(100vw - 24px)); margin-top: 10vh; background: var(--paper); color: var(--ink); box-shadow: 0 24px 70px rgba(0,0,0,.35); }
+.sd::backdrop { background: rgba(10, 12, 16, .45); }
+.sd input { width: 100%; border: 0; border-bottom: 1px solid var(--rule); background: transparent; color: var(--ink); font: 500 17px/1 var(--body); padding: 18px 18px; outline: none; }
+.sd ul { list-style: none; margin: 0; padding: 6px; max-height: 50vh; overflow-y: auto; }
+.sd li a { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 10px; align-items: center; padding: 10px 12px; border-radius: 8px; color: inherit; text-decoration: none; }
+.sd li a[aria-selected="true"], .sd li a:hover { background: var(--accent-soft); }
+.sd li .tk { font: 700 14px var(--mono); }
+.sd li .nm { font-size: 13.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sd .hint2 { font-size: 12px; color: var(--muted); padding: 8px 18px 12px; border-top: 1px solid var(--rule); }
+.rep-foot { margin-top: 18px; display: grid; gap: 12px; }
+.rep-foot .nextnav { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.rep-foot .nextnav a { display: block; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; padding: 12px 14px; color: inherit; text-decoration: none; }
+.rep-foot .nextnav a:hover { border-color: var(--accent); }
+.rep-foot .nextnav small { display: block; font: 600 11px/1.3 var(--mono); text-transform: uppercase; color: var(--muted); }
+.rep-foot .nextnav b { font: 700 15px var(--display); }
+.rep-foot .nextnav .nx { text-align: right; grid-column: 2; }
+.tk-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.tk-chips a { font: 700 12.5px/1 var(--mono); padding: 7px 9px; border-radius: 7px; background: var(--paper); border: 1px solid var(--rule); color: var(--ink); text-decoration: none; }
+.tk-chips a:hover { border-color: var(--accent); color: var(--accent); }
+.about { max-width: 760px; }
+.about h1 { font: 800 clamp(26px, 4vw, 34px)/1.15 var(--display); margin: 0 0 10px; }
+.about h2 { font: 700 19px/1.3 var(--display); margin: 28px 0 8px; }
+.about p, .about li { line-height: 1.7; }
+.crew { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 10px; margin: 10px 0; }
+.crew > div { display: flex; gap: 10px; align-items: center; background: var(--paper); border: 1px solid var(--rule); border-radius: 10px; padding: 10px 12px; }
+.crew b { font: 700 14px var(--display); display: block; }
+.crew small { color: var(--muted); font-size: 12.5px; line-height: 1.4; display: block; }
+.rscale { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.rscale div { text-align: center; border-radius: 8px; padding: 10px 4px; background: var(--paper); border: 1px solid var(--rule); border-top: 4px solid var(--rc); }
+.rscale b { display: block; font: 800 22px var(--display); color: var(--rc); }
+.rscale small { font-size: 12px; color: var(--muted); }
+.warnbox { background: color-mix(in srgb, var(--warn) 10%, var(--paper)); border: 1px solid color-mix(in srgb, var(--warn) 35%, var(--rule)); border-radius: 10px; padding: 12px 14px; font-size: 13.5px; }
+footer { padding-top: 6px; }
+footer .flinks { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-bottom: 8px; }
+footer .flinks a { color: var(--accent); font-weight: 600; text-decoration: none; }
+@media (prefers-reduced-motion: reduce) { main > section, .hero .sp-hero .sp, .skel { animation: none !important; } }
 </style>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 19h16M6 15l4-5 4 3 5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2zM17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-team" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 20a6 6 0 0 1 12 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="6" cy="12" r="3" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="19" r="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 9.5c.3 2 2.3 4.2 4.5 4.8l1.2-1.2 1.8.9" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="m3 11 18-8-7 18-3-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+</svg>
 <header>
   <div class="wrap">
     <div class="mast">
-      <a class="brand" href="#news"><span class="brand-sp" id="brandSp" aria-hidden="true"></span>Stock <span>Nimphy</span></a>
-      <nav class="views" aria-label="Pages">
-        <a href="#news" id="v-news">Berita</a>
-        <a href="#daily" id="v-daily">Harian</a>
-        <a href="#team" id="v-team">Tim</a>
+      <a class="brand" href="#home"><span class="brand-sp" id="brandSp" aria-hidden="true"></span>Stock <span>Nimphy</span></a>
+      <nav class="views" aria-label="Menu">
+        <a href="#home" id="v-home"><svg class="ico"><use href="#i-home"/></svg>Beranda</a>
+        <a href="#daily" id="v-daily"><svg class="ico"><use href="#i-doc"/></svg>Laporan</a>
+        <a href="#saham" id="v-saham"><svg class="ico"><use href="#i-chart"/></svg>Saham</a>
+        <a href="#news" id="v-news"><svg class="ico"><use href="#i-news"/></svg>Berita</a>
+        <a href="#rapor" id="v-rapor"><svg class="ico"><use href="#i-award"/></svg>Rapor</a>
+        <a href="#team" id="v-team"><svg class="ico"><use href="#i-team"/></svg>Tim</a>
       </nav>
+      <div class="tools">
+        <button class="ib" id="searchBtn" type="button" aria-label="Cari saham" title="Cari saham (tekan /)"><svg class="ico"><use href="#i-search"/></svg><span>Cari saham</span><kbd>/</kbd></button>
+        <button class="ib" id="themeBtn" type="button" aria-label="Ganti tema terang atau gelap" title="Tema"><svg class="ico"><use href="#i-theme"/></svg></button>
+      </div>
     </div>
     <div id="dailyNav" hidden>
       <div class="days" id="days" aria-label="Trading days"></div>
@@ -383,6 +603,10 @@ a.brand:hover .brand-sp .sp { animation: sp-jump .5s steps(3) 1; }
 </header>
 
 <main class="wrap">
+  <section id="homeView" hidden></section>
+  <section id="sahamView" hidden></section>
+  <section id="raporView" hidden></section>
+  <section id="aboutView" hidden></section>
   <section id="dailyView" hidden>
     <div class="meta" id="meta"></div>
     <article id="doc"><p class="empty">Memuat laporan terbaru...</p></article>
@@ -411,10 +635,16 @@ a.brand:hover .brand-sp .sp { animation: sp-jump .5s steps(3) 1; }
     <div id="upcoming"></div>
     <div id="feed"><p class="empty">Memuat berita...</p></div>
   </section>
+  <dialog id="searchDlg" class="sd" aria-label="Cari saham"><input id="searchIn" type="search" placeholder="Ketik kode atau nama saham, misalnya BBRI" autocomplete="off" spellcheck="false"><ul id="searchOut" role="listbox"></ul><div class="hint2">Enter untuk membuka, Esc untuk menutup. Tekan / dari halaman mana pun untuk mencari.</div></dialog>
   <dialog id="newsDlg" class="nd" aria-label="Detail berita"><button class="nd-x" onclick="this.closest('dialog').close()" aria-label="Tutup">Tutup</button><div class="nd-body"></div></dialog>
 </main>
 <div class="parade" id="parade" aria-hidden="true"></div>
-<footer class="wrap">Berita diambil dari keterbukaan informasi BEI, regulator, dan media terpercaya di Indonesia maupun luar negeri. Setiap berita mencantumkan sumbernya. Semua transaksi di sini hanya simulasi (paper): tidak ada broker yang terhubung dan tidak ada order sungguhan. Diperbarui setiap kali shift selesai.</footer>
+<footer class="wrap"><div class="flinks"><a href="#tentang">Tentang Stock Nimphy</a><a href="#rapor">Rapor ketepatan</a><a href="#team">Cara tim bekerja</a></div>
+<p><strong>Bukan ajakan membeli atau menjual saham.</strong> Stock Nimphy adalah riset otomatis oleh tim agent AI dan bisa salah. Semua transaksi di sini hanya simulasi (paper): tidak ada broker yang terhubung dan tidak ada order sungguhan. Keputusan investasi sepenuhnya tanggung jawab kamu.</p>
+<p>Berita diambil dari keterbukaan informasi BEI, regulator, dan media terpercaya di Indonesia maupun luar negeri. Setiap berita mencantumkan sumbernya. Diperbarui setiap kali shift selesai.</p></footer>
+<nav class="tabbar" aria-label="Menu bawah"><a href="#home" id="t-home"><svg class="ico"><use href="#i-home"/></svg>Beranda</a><a href="#daily" id="t-daily"><svg class="ico"><use href="#i-doc"/></svg>Laporan</a><a href="#saham" id="t-saham"><svg class="ico"><use href="#i-chart"/></svg>Saham</a><a href="#news" id="t-news"><svg class="ico"><use href="#i-news"/></svg>Berita</a><a href="#rapor" id="t-rapor"><svg class="ico"><use href="#i-award"/></svg>Rapor</a><a href="#team" id="t-team"><svg class="ico"><use href="#i-team"/></svg>Tim</a></nav>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js"></script>
@@ -465,6 +695,7 @@ function renderNav() {
     b.role = "tab";
     b.textContent = label;
     if (!day.shifts[k]) b.classList.add("none");
+    else if (seen.size && !seen.has(`${day.date}-${k}`) && index.indexOf(day) < 3 && k !== cur.shift) b.insertAdjacentHTML("beforeend", ` <span class="dot-new" title="Belum dibaca"></span>`);
     b.setAttribute("aria-selected", k === cur.shift);
     b.onclick = () => go(cur.date, k);
     tabs.appendChild(b);
@@ -660,7 +891,11 @@ function picks({ nodes }) {
       row("Alasan", cell(c.th));
       watch.filter(li => li.textContent.trim().startsWith(tick + ":")).forEach(li => row(/pantau|watch/i.test(li.parentElement.previousElementSibling?.textContent || "") ? "Yang dipantau" : "Penjelasan", li));
       row("Sumber", cell(c.s));
-      panel.append(h, dl);
+      const cta = document.createElement("div");
+      cta.className = "ctas";
+      cta.style.marginTop = "12px";
+      cta.innerHTML = `<a class="btn primary sm" href="#saham-${esc(tick)}">${ico("chart")}Riwayat ${esc(tick)}</a>${starBtn(tick)}`;
+      panel.append(h, dl, cta);
       panel.hidden = false;
     });
     grid.appendChild(b);
@@ -729,6 +964,23 @@ async function renderDoc() {
     doc.innerHTML = DOMPurify.sanitize(marked.parse(md));
     decorate(doc);
     layout(doc, cur.shift === "plan");
+    await loadDesk();
+    linkTickers(doc);
+    if (s.brief && cur.shift !== "plan") {
+      try {
+        const bmd = await (await fetch(s.brief, { cache: "no-store" })).text();
+        const sec = document.createElement("details");
+        sec.className = "card read";
+        sec.open = true;
+        sec.innerHTML = `<summary><span class="ct">Ringkasan singkat</span><span class="hint">Versi pendek laporan ini</span></summary><div class="card-body brief"></div>`;
+        sec.querySelector(".brief").innerHTML = DOMPurify.sanitize(marked.parse(bmd.replace(/^#[^\n]*\n/, "")));
+        decorate(sec); linkTickers(sec);
+        const main = doc.querySelector(".main"), h1 = main.querySelector("h1");
+        h1 ? h1.after(sec) : main.prepend(sec);
+      } catch (e) { /* the full report is enough */ }
+    }
+    reportFoot(doc);
+    markSeen(`${cur.date}-${cur.shift}`);
     setHeaderOffset();
     const meta = document.getElementById("meta");
     const btn = document.createElement("button");
@@ -747,6 +999,24 @@ async function renderDoc() {
   }
 }
 
+// The end of a report points onward: the next and previous report, its stocks, and sharing.
+function reportFoot(doc) {
+  const flat = [];
+  for (const day of [...index].reverse()) for (const [k] of SHIFTS) if (day.shifts[k]) flat.push([day.date, k]);
+  const i = flat.findIndex(([d, k]) => d === cur.date && k === cur.shift);
+  const lab = ([d, k]) => `${shiftLabel(k)}, ${fmtDay(d).long} ${fmtDay(d).label}`;
+  const prev = flat[i - 1], next = flat[i + 1];
+  const tks = Object.entries(desk?.mentions || {}).filter(([, v]) => v.some(([d, k]) => d === cur.date && k === cur.shift)).map(([t]) => t).sort();
+  const f = fmtDay(cur.date), title = `${shiftLabel(cur.shift)} ${f.long} ${f.label}`;
+  const box = document.createElement("div");
+  box.className = "rep-foot";
+  box.innerHTML = `<div class="panel"><div class="sec-h"><h2>Bagikan laporan ini</h2></div><div class="ctas">${shareBtns("Stock Nimphy: " + title, `${cur.date}-${cur.shift}`, `Stock Nimphy, ${title}`)}</div></div>` +
+    (tks.length ? `<div class="panel"><div class="sec-h"><h2>Saham di laporan ini</h2><a href="#saham">Semua saham</a></div><div class="tk-chips">${tks.slice(0, 30).map(t => `<a href="#saham-${t}"${stars.has(t) ? ' style="border-color:var(--warn)"' : ""}>${t}</a>`).join("")}</div></div>` : "") +
+    `<nav class="nextnav" aria-label="Laporan lain">${prev ? `<a href="#${prev[0]}-${prev[1]}"><small>Sebelumnya</small><b>${lab(prev)}</b></a>` : "<span></span>"}` +
+    `${next ? `<a class="nx" href="#${next[0]}-${next[1]}"><small>Selanjutnya</small><b>${lab(next)}</b></a>` : `<a class="nx" href="#home"><small>Sudah yang terbaru</small><b>Kembali ke Beranda</b></a>`}</nav>`;
+  (doc.querySelector(".main") || doc).appendChild(box);
+}
+
 const CATS = [
   ["all", "Semua"],
   ["corporate-action", "Aksi Korporasi"],
@@ -763,18 +1033,24 @@ function esc(v) {
 function safeUrl(u) { return /^https?:\/\//i.test(u || "") ? u : null; }
 function todayWib() { return new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10); }
 
+const VIEWS = { home: "homeView", daily: "dailyView", saham: "sahamView", news: "newsView", rapor: "raporView", team: "teamView", about: "aboutView" };
+let curView = null;
 function setView(v) {
   document.getElementById("dailyNav").hidden = v !== "daily";
-  document.getElementById("dailyView").hidden = v !== "daily";
   document.getElementById("newsNav").hidden = v !== "news";
-  document.getElementById("newsView").hidden = v !== "news";
-  document.getElementById("teamView").hidden = v !== "team";
+  for (const [k, id] of Object.entries(VIEWS)) document.getElementById(id).hidden = k !== v;
   document.body.classList.toggle("team-wide", v === "team");
   if (v !== "team") { tmPause(); clearInterval(tm.poll); }
-  for (const k of ["news", "daily", "team"]) {
-    const a = document.getElementById("v-" + k);
+  for (const k of Object.keys(VIEWS)) for (const pre of ["v-", "t-"]) {
+    const a = document.getElementById(pre + k);
+    if (!a) continue;
     if (k === v) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
   }
+  if (curView !== v) scrollTo({ top: 0 });
+  curView = v;
+  const titles = { home: "", daily: "Laporan", saham: "Saham", news: "Berita", rapor: "Rapor", team: "Tim", about: "Tentang" };
+  document.title = (titles[v] ? titles[v] + " · " : "") + "Stock Nimphy";
+  setHeaderOffset();
 }
 
 function go(date, shift) {
@@ -844,7 +1120,7 @@ function renderUpcoming() {
     }
     if (e.detail) body += (body ? " " : "") + e.detail;
     return `<div class="ev"><div class="evd"><small>${f.dow}</small><b>${f.day}</b><span>${f.mon}</span></div>` +
-      `<div><div class="evt"><span class="tick">${esc(tick)}</span>${esc(type)}</div>` +
+      `<div><div class="evt">${tick === e.ticker ? `<a class="tick" href="#saham-${esc(tick)}" style="color:inherit;text-decoration:none">${esc(tick)}</a>` : `<span class="tick">${esc(tick)}</span>`}${esc(type)}</div>` +
       (body ? `<p>${esc(body)}</p>` : "") +
       (e.verified === false ? `<span class="unv">Belum dipastikan</span>` : "") + `</div></div>`;
   }).join("") + `</div>`;
@@ -918,9 +1194,9 @@ function renderFeed() {
                  good: (a, b) => b.net - a.net || b.peak - a.peak, bad: (a, b) => a.net - b.net || b.peak - a.peak };
     rows.sort((a, b) => by[newsSort](a, b) || a.t.localeCompare(b.t));
     html += `<div class="dayhead">${f.long}, ${f.label}${day === todayWib() ? " (hari ini)" : ""}</div><div class="cos">` +
-      rows.map(r => { const many = r.t.includes(" "); return `<div class="co ${tone(r.net)}${many ? " many" : ""}"><div class="co-h">` +
+      rows.map(r => { const many = r.t.includes(" "); return `<div class="co ${tone(r.net)}${many ? " many" : ""}${!many && stars.has(r.t) ? " starred" : ""}"><div class="co-h">` +
         (many ? `<span class="co-t">${r.t.split(" ").length} perusahaan</span><span class="co-n">${esc(r.t.split(" ").join(", "))}</span>`
-          : `<span class="co-t">${esc(r.t)}</span><span class="co-n">${esc(names[r.t] || "")}</span>`) + `${impBadge(r.net, true)}</div>` +
+          : `<span class="co-t"><a href="#saham-${esc(r.t)}" title="Halaman saham ${esc(r.t)}">${esc(r.t)}</a></span><span class="co-n">${esc(names[r.t] || "")}</span>${starBtn(r.t)}`) + `${impBadge(r.net, true)}</div>` +
         `<ul class="co-l">${r.its.map(it => newsLine(it, many ? null : r.t)).join("")}</ul></div>`; }).join("") +
       (market.length ? `<div class="co mk"><div class="co-h"><span class="co-t">Pasar dan sektor</span>` +
         `<span class="co-n">Berita yang menyangkut banyak saham sekaligus</span></div><ul class="co-l">${market.map(it => newsLine(it)).join("")}</ul></div>` : "") +
@@ -956,13 +1232,9 @@ function openNews(it) {
 async function showNews(filter) {
   setView("news");
   newsFilter = CATS.some(c => c[0] === filter) ? filter : "all";
-  if (!news) {
-    try {
-      news = await (await fetch("data/news.json", { cache: "no-store" })).json();
-    } catch (e) {
-      document.getElementById("feed").innerHTML = `<p class="empty">Berita gagal dimuat. Muat ulang halaman untuk mencoba lagi.</p>`;
-      return;
-    }
+  if (!news && !(await loadNews())) {
+    document.getElementById("feed").innerHTML = `<p class="empty">Berita gagal dimuat. Muat ulang halaman untuk mencoba lagi.</p>`;
+    return;
   }
   renderNewsNav();
   renderUpcoming();
@@ -1401,7 +1673,493 @@ async function showTeam(key) {
   });
 }
 
-// #news, #news-<category>, #daily, #<date>-<section>, #team, #team-<date>-<shift>; no hash opens the news.
+// ---- Shared: desk data, stars, sharing, seen reports, ticker links ----
+const SITE = location.origin + location.pathname;
+const ico = (id, cls = "ico") => `<svg class="${cls}" aria-hidden="true"><use href="#i-${id}"/></svg>`;
+let desk = null, deskP = null, newsP = null;
+function loadDesk() {
+  return deskP ??= fetch("data/desk.json", { cache: "no-store" }).then(r => r.json()).then(d => (desk = d))
+    .catch(() => (desk = { ledger: [], score: {}, book: {}, strategy: {}, ihsg: [], mentions: {}, names: {} }));
+}
+function loadNews() {
+  return newsP ??= fetch("data/news.json", { cache: "no-store" }).then(r => r.json()).then(d => (news = d))
+    .catch(() => { newsP = null; return null; });
+}
+const store = {
+  get(k, d) { try { return JSON.parse(localStorage.getItem("nimphy." + k)) ?? d; } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem("nimphy." + k, JSON.stringify(v)); } catch (e) { /* private mode */ } },
+};
+const stars = new Set(store.get("stars", []));
+function starBtn(t) {
+  const on = stars.has(t);
+  return `<button class="star" type="button" data-star="${esc(t)}" aria-pressed="${on}" title="${on ? "Berhenti memantau" : "Pantau saham ini"}" aria-label="${on ? "Berhenti memantau" : "Pantau"} ${esc(t)}">${ico("star")}</button>`;
+}
+function toggleStar(t) {
+  stars.has(t) ? stars.delete(t) : stars.add(t);
+  store.set("stars", [...stars]);
+  document.querySelectorAll(`[data-star="${t}"]`).forEach(b => {
+    const on = stars.has(t);
+    b.setAttribute("aria-pressed", on);
+    b.title = on ? "Berhenti memantau" : "Pantau saham ini";
+  });
+  toast(stars.has(t) ? `${t} dipantau. Kamu bisa melihatnya di Beranda.` : `${t} tidak dipantau lagi.`);
+  if (curView === "home") renderHome();
+}
+let toastT;
+function toast(msg) {
+  const t = $t("toast");
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(toastT);
+  toastT = setTimeout(() => t.classList.remove("show"), 2600);
+}
+function shareBtns(title, hash, text) {
+  const d = `data-title="${esc(title)}" data-hash="${esc(hash)}" data-text="${esc(text || "")}"`;
+  return `<button class="btn sm" type="button" data-share="wa" ${d}>${ico("wa")}WhatsApp</button>` +
+    `<button class="btn sm" type="button" data-share="copy" ${d}>${ico("link")}Salin tautan</button>` +
+    (navigator.share ? `<button class="btn sm" type="button" data-share="native" ${d}>${ico("share")}Bagikan</button>` : "");
+}
+async function doShare(b) {
+  const url = SITE + "#" + b.dataset.hash, title = b.dataset.title, text = b.dataset.text || title;
+  if (b.dataset.share === "wa") window.open("https://wa.me/?text=" + encodeURIComponent(`${text}\n${url}`), "_blank", "noopener");
+  else if (b.dataset.share === "native") { try { await navigator.share({ title, text, url }); } catch (e) { /* cancelled */ } }
+  else { try { await navigator.clipboard.writeText(url); toast("Tautan disalin."); } catch (e) { prompt("Salin tautan ini:", url); } }
+}
+document.addEventListener("click", e => {
+  const st = e.target.closest("[data-star]");
+  if (st) { e.preventDefault(); e.stopPropagation(); toggleStar(st.dataset.star); return; }
+  const sh = e.target.closest("[data-share]");
+  if (sh) { e.preventDefault(); doShare(sh); return; }
+  const go = e.target.closest("[data-href]");
+  if (go && !e.target.closest("a, button:not([data-href])")) location.hash = go.dataset.href;
+});
+
+// Reports the reader has opened, so new ones get a dot.
+const seen = new Set(store.get("seen", []));
+function markSeen(key) { if (!seen.has(key)) { seen.add(key); store.set("seen", [...seen].slice(-200)); updateDots(); } }
+function unseen() {
+  const out = [];
+  for (const day of index.slice(0, 3)) for (const k of Object.keys(day.shifts)) if (!day.shifts[k].demo && !seen.has(`${day.date}-${k}`)) out.push(`${day.date}-${k}`);
+  return out;
+}
+function updateDots() {
+  // First visit: nothing counts as new until the reader has opened something.
+  const n = seen.size ? unseen().length : 0;
+  for (const id of ["v-daily", "t-daily"]) {
+    const a = $t(id);
+    a.querySelector(".dot-new")?.remove();
+    if (n) a.insertAdjacentHTML("beforeend", `<span class="dot-new" title="${n} laporan baru"></span>`);
+  }
+}
+
+const shiftLabel = k => SHIFTS.find(x => x[0] === k)?.[1] || k;
+const nameOf = t => desk?.names?.[t] || news?.names?.[t] || "";
+const fmtPct = (v, d = 2) => v == null || v === "" || isNaN(v) ? "–" : `${+v > 0 ? "+" : ""}${(+v).toFixed(d).replace(".", ",")}%`;
+const fmtNum = v => v == null || v === "" ? "–" : Number(v).toLocaleString("id-ID");
+const cls = v => +v > 0 ? "up" : +v < 0 ? "down" : "";
+function resBadge(hit) { return hit === "Y" ? `<span class="res ok">Benar</span>` : hit === "N" ? `<span class="res no">Salah</span>` : `<span class="res wait">Belum dinilai</span>`; }
+
+// Every known ticker in a report becomes a link to its stock page.
+function linkTickers(root) {
+  if (!desk) return;
+  const known = desk.mentions || {};
+  const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: n => n.parentElement.closest("a, th, code, h1, button, .tile, .tkl") ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const nodes = [];
+  for (let n; (n = walk.nextNode());) if (/\b[A-Z]{4}\b/.test(n.nodeValue)) nodes.push(n);
+  for (const n of nodes) {
+    const parts = n.nodeValue.split(/\b([A-Z]{4})\b/);
+    if (!parts.some((p, i) => i % 2 && known[p])) continue;
+    const frag = document.createDocumentFragment();
+    parts.forEach((p, i) => {
+      if (i % 2 && known[p]) {
+        const a = document.createElement("a");
+        a.href = "#saham-" + p; a.className = "tkl" + (stars.has(p) ? " starred" : ""); a.textContent = p;
+        const r = latestCall(p);
+        a.title = (nameOf(p) || p) + (r ? `, rating terakhir ${r.rating}` : "");
+        frag.appendChild(a);
+      } else if (p) frag.appendChild(document.createTextNode(p));
+    });
+    n.replaceWith(frag);
+  }
+}
+function callsOf(t) { return (desk?.ledger || []).filter(r => r.ticker === t).sort((a, b) => b.date.localeCompare(a.date)); }
+function latestCall(t) { return callsOf(t)[0]; }
+
+// ---- Market clock (WIB) and what comes next ----
+function wibNow() { const d = new Date(Date.now() + 7 * 3600e3); return { date: d.toISOString().slice(0, 10), dow: d.getUTCDay(), min: d.getUTCHours() * 60 + d.getUTCMinutes(), h: d.getUTCHours() }; }
+function marketState() {
+  const n = wibNow(), fri = n.dow === 5;
+  if (n.dow === 0 || n.dow === 6) return { cls: "", text: "Bursa libur akhir pekan" };
+  const t = n.min, s1 = 9 * 60, e1 = fri ? 11 * 60 + 30 : 12 * 60, s2 = fri ? 14 * 60 : 13 * 60 + 30, e2 = 16 * 60;
+  if (t < s1) return { cls: "", text: "Pra-buka, bursa buka 09.00" };
+  if (t < e1) return { cls: "open", text: "Bursa buka, sesi 1" };
+  if (t < s2) return { cls: "", text: "Istirahat siang" };
+  if (t < e2) return { cls: "open", text: "Bursa buka, sesi 2" };
+  return { cls: "", text: "Bursa sudah tutup" };
+}
+function nextShift() {
+  const n = wibNow();
+  if (n.dow === 0 || n.dow === 6) return null;
+  const today = index.find(d => d.date === n.date)?.shifts || {};
+  const at = { premarket: [6 * 60 + 15, "06.15"], plan: [8 * 60, "08.00"], evening: [17 * 60, "17.00"] };
+  // The next shift that has not run and is not overdue: an overdue one is either running (the live badge says so) or missed.
+  const order = ["premarket", "plan", "evening"];
+  for (let i = 0; i < order.length; i++) {
+    const k = order[i];
+    if (today[k] || order.slice(i + 1).some(x => today[x])) continue;
+    if (n.min <= at[k][0] + 45) return { k, when: at[k][1] };
+  }
+  return null;
+}
+function greet() { const h = wibNow().h; return h < 11 ? "Selamat pagi" : h < 15 ? "Selamat siang" : h < 19 ? "Selamat sore" : "Selamat malam"; }
+
+// ---- Beranda ----
+function latestReport() {
+  for (const day of index) for (const k of ["evening", "plan", "premarket", "weekly"]) {
+    const s = day.shifts[k];
+    if (s && !s.demo) return { date: day.date, shift: k, ...s };
+  }
+  return null;
+}
+function conclusion(md) {
+  const m = md.match(/\*\*Kesimpulan:?\*\*:?\s*([^\n]+)/i);
+  if (m) return m[1].trim();
+  const p = md.split("\n").map(l => l.trim()).find(l => l && !/^[#*\-|>]/.test(l) && l.length > 40);
+  return p || "";
+}
+const stripMd = t => t.replace(/[*_`#]/g, "").replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+
+async function renderHome() {
+  setView("home");
+  const box = $t("homeView");
+  if (!box.dataset.ready) box.innerHTML = `<div class="hero"><div class="skel" style="width:40%"></div><div class="skel" style="height:34px;margin:16px 0;width:80%"></div><div class="skel" style="width:60%"></div></div><div class="kpis">${'<div class="kpi"><div class="skel"></div><div class="skel" style="height:30px;margin-top:10px"></div></div>'.repeat(4)}</div>`;
+  await Promise.all([loadDesk(), loadNews(), tm.runs ? null : tmLoad("data/events/index.json").then(r => (tm.runs = r)).catch(() => (tm.runs = []))]);
+  if (curView !== "home") return;
+  const last = latestReport();
+  let brief = "", head = "";
+  if (last) {
+    try { brief = await (await fetch(last.brief || last.file, { cache: "no-store" })).text(); } catch (e) { brief = ""; }
+    head = stripMd(conclusion(brief));
+  }
+  const m = marketState(), nx = nextShift(), live = (tm.runs || []).find(r => r.status === "running");
+  const book = desk.book?.marked || {}, sc = desk.score?.all || {};
+  const f = last ? fmtDay(last.date) : null;
+  const lastKey = last ? `${last.date}-${last.shift}` : "";
+  const isNew = last && seen.size && !seen.has(lastKey);
+  // Hero: the day in one sentence, and where to go from here.
+  let html = `<div class="hero"><div class="greet">${greet()}<span class="status ${m.cls}">${m.text}</span>` +
+    (live ? `<a class="status live" href="#team-${live.date}-${live.shift}">Tim sedang bekerja, tonton sekarang</a>` : "") +
+    (nx ? `<span class="status">${shiftLabel(nx.k)} siap sekitar ${nx.when}</span>` : "") + `</div>` +
+    `<h1>${esc(head || "Riset saham BEI harian oleh tim agent AI")}</h1>` +
+    `<p>${last ? `Dari ${shiftLabel(last.shift)} ${f.long}, ${f.label}. ` : ""}Tim AI membaca berita dan laporan keuangan, berdebat, lalu memberi rating 1 sampai 5. Semua transaksi hanya simulasi.</p>` +
+    `<div class="ctas">${last ? `<a class="btn primary" href="#${lastKey}">${ico("doc")}Baca laporan terbaru${isNew ? ` <span class="badge">Baru</span>` : ""}</a>` : ""}` +
+    `<a class="btn" href="#${live ? `team-${live.date}-${live.shift}` : "team"}">${ico("play")}${live ? "Tonton tim bekerja" : "Lihat cara tim bekerja"}</a>` +
+    `<button class="btn" type="button" onclick="openSearch()">${ico("search")}Cari saham</button></div>` +
+    `<div class="sp-hero" aria-hidden="true">${tmSprite("bull")}${tmSprite("head")}${tmSprite("bear")}</div></div>`;
+  // KPIs: the honest numbers, each one a door to the Rapor.
+  const ret = book.return_pct, bench = book.benchmark_return_pct;
+  html += `<div class="kpis">
+    <a class="kpi" href="#rapor"><div class="k">Portofolio paper</div><div class="v ${cls(ret)}">${fmtPct(ret)}</div><div class="s">IHSG ${fmtPct(bench)} sejak ${dayText(desk.book?.inception) || "awal"}. ${desk.book?.positions?.length ? desk.book.positions.length + " posisi terbuka." : "Saat ini seluruhnya tunai."}</div><span class="more">Lihat rapor</span></a>
+    <a class="kpi" href="#rapor"><div class="k">Tepat besoknya</div><div class="v">${sc.d1?.hit_pct ?? "–"}%<small>dari ${sc.d1?.n ?? 0} prediksi</small></div><div class="s">Seberapa sering rating terbukti satu hari bursa kemudian.</div><span class="more">Lihat rapor</span></a>
+    <a class="kpi" href="#rapor"><div class="k">Tepat dalam 10 hari</div><div class="v">${sc.d10?.hit_pct ?? "–"}%<small>dari ${sc.d10?.n ?? 0} prediksi</small></div><div class="s">Ukuran utama desk. Masih di bawah target, dan kami tampilkan apa adanya.</div><span class="more">Lihat rapor</span></a>
+    <a class="kpi" href="#tentang"><div class="k">Strategi</div><div class="v">v${esc(desk.strategy?.version || "–")}</div><div class="s">${desk.strategy?.changes?.length || 0} kali diperbaiki dari kesalahan sendiri sejak awal.</div><span class="more">Cara kerja tim</span></a>
+  </div>`;
+  // Left column: today's ratings and the latest brief. Right: watched stocks, top news, dates.
+  const lastDate = (desk.ledger || []).reduce((a, r) => r.date > a ? r.date : a, "");
+  const latest = (desk.ledger || []).filter(r => r.date === lastDate);
+  const tiles = latest.map(r => `<div class="tile" data-r="${r.rating}" data-href="saham-${esc(r.ticker)}" role="link" tabindex="0">${starBtn(r.ticker)}` +
+    `<span class="tk">${esc(r.ticker)}</span><span class="fl">${r.flags ? (/EARN/.test(r.flags) ? "Laba berubah" : /CORP/.test(r.flags) ? "Aksi korporasi" : "Ada catatan") : ""}</span>` +
+    `<span class="rt">${esc(r.rating)}<small>dari 5</small></span><span class="lb">${RATING[r.rating] || ""}, Rp${fmtNum(r.ref_price)}</span></div>`).join("");
+  let left = `<div class="panel"><div class="sec-h"><h2>Rating terbaru${lastDate ? `, ${fmtDay(lastDate).long} ${fmtDay(lastDate).label}` : ""}</h2><a href="#saham">Semua saham</a></div>` +
+    (tiles ? `<div class="tiles">${tiles}</div><p class="disc">Rating 5 beli kuat, 4 beli, 3 tahan, 2 kurangi, 1 jual, untuk 10 hari bursa ke depan dibanding IHSG. Ketuk saham untuk riwayat dan alasannya. Bukan ajakan beli atau jual.</p>`
+      : `<div class="empty-cta">Belum ada rating.</div>`) + `</div>`;
+  if (brief) {
+    left += `<div class="panel"><div class="sec-h"><h2>Ringkasan ${shiftLabel(last.shift)}${isNew ? ` <span class="badge">Baru</span>` : ""}</h2><a href="#${lastKey}">Baca lengkap</a></div>` +
+      `<div class="brief clip" id="homeBrief"></div><div class="ctas" style="margin-top:10px"><a class="btn primary sm" href="#${lastKey}">${ico("arrow")}Baca laporan lengkap</a>${shareBtns(`Stock Nimphy: ${shiftLabel(last.shift)} ${f.label}`, lastKey, `${shiftLabel(last.shift)} ${f.long} ${f.label}: ${head}`)}</div></div>`;
+  }
+  // Watched stocks
+  const watched = [...stars];
+  let right = `<div class="panel"><div class="sec-h"><h2>Saham yang kamu pantau</h2>${watched.length ? `<a href="#saham-watch">Kelola</a>` : ""}</div>` +
+    (watched.length ? `<ul class="mini-list">${watched.map(t => { const r = latestCall(t); return `<li><a href="#saham-${esc(t)}"><span class="tk">${esc(t)}</span><span class="nt">${esc(nameOf(t) || "")}</span>` +
+      (r ? `<span class="res wait" data-r="${r.rating}" style="color:var(--rc)">Rating ${esc(r.rating)}</span>` : `<span class="res wait">Belum dirating</span>`) + `</a></li>`; }).join("")}</ul>`
+      : `<div class="empty-cta">${ico("star")}Ketuk bintang di saham mana pun untuk memantaunya. Daftarnya tersimpan di perangkat ini, tanpa perlu akun.<div class="ctas" style="justify-content:center;margin-top:10px"><a class="btn sm" href="#saham">Pilih saham</a></div></div>`) + `</div>`;
+  // Top news of the latest day with news
+  if (news?.items?.length) {
+    newsShown = [];
+    const day = news.items[0].date;
+    const top = news.items.filter(i => i.date === day).sort((a, b) => Math.abs(impactOf(b).score) - Math.abs(impactOf(a).score)).slice(0, 5);
+    right += `<div class="panel"><div class="sec-h"><h2>Berita terpenting</h2><a href="#news">Semua berita</a></div><ul class="mini-list">` +
+      top.map(it => { newsShown.push(it); return `<li><button class="nl" data-n="${newsShown.length - 1}" style="all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:10px 2px;cursor:pointer">${impBadge(impactOf(it).score)}<span class="nt">${esc(it.short || it.headline)}</span></button></li>`; }).join("") + `</ul></div>`;
+    const today = todayWib();
+    const evs = (news.calendar?.events || []).map(e => ({ ...e, when: e.date || e.cum || e.ex || e.pay })).filter(e => e.when && e.when >= today).sort((a, b) => a.when.localeCompare(b.when)).slice(0, 4);
+    if (evs.length) right += `<div class="panel"><div class="sec-h"><h2>Jadwal penting</h2><a href="#news-corporate-action">Semua jadwal</a></div><ul class="mini-list">` +
+      evs.map(e => { const fd = fmtDay(e.when), t = !e.ticker || e.ticker.startsWith("*") ? "" : e.ticker;
+        return `<li><a href="${t ? "#saham-" + esc(t) : "#news-corporate-action"}"><span class="tk">${fd.day} ${fd.mon}</span><span class="nt">${t ? esc(t) + ": " : ""}${esc(EVENT[e.type] || String(e.type || "Acara").replace(/_/g, " "))}</span><span></span></a></li>`; }).join("") + `</ul></div>`;
+  }
+  right += `<div class="panel"><div class="sec-h"><h2>Baru di sini?</h2></div><p style="margin:0 0 10px;font-size:14px">Kenali tim agent AI di balik Stock Nimphy, cara mereka memberi rating, dan kenapa semuanya masih simulasi.</p><a class="btn sm" href="#tentang">${ico("arrow")}Tentang Stock Nimphy</a></div>`;
+  html += `<div class="home-grid"><div>${left}</div><div>${right}</div></div>`;
+  box.innerHTML = html;
+  box.dataset.ready = 1;
+  if (brief) {
+    const b = $t("homeBrief");
+    b.innerHTML = DOMPurify.sanitize(marked.parse(brief.replace(/^#[^\n]*\n/, "")));
+    decorate(b);
+    linkTickers(b);
+  }
+  box.querySelectorAll(".nl").forEach(b => b.onclick = () => openNews(newsShown[+b.dataset.n]));
+  box.querySelectorAll(".tile[data-href]").forEach(t => t.onkeydown = e => { if (e.key === "Enter") location.hash = t.dataset.href; });
+}
+
+// ---- Saham: every rated stock, and one page per stock ----
+let sahamFilter = "all", sahamQuery = "";
+async function renderSaham(key) {
+  setView("saham");
+  await Promise.all([loadDesk(), loadNews()]);
+  if (curView !== "saham") return;
+  if (key && key !== "watch") return renderStock(key.toUpperCase());
+  if (key === "watch") sahamFilter = "watch";
+  const box = $t("sahamView");
+  const by = {};
+  for (const r of desk.ledger) if (!by[r.ticker] || r.date > by[r.ticker].date) by[r.ticker] = r;
+  for (const t of stars) by[t] ??= { ticker: t };
+  const counts = t => callsOf(t).length;
+  box.innerHTML = `<div class="sec-h"><h2 style="font-size:22px">Saham</h2></div><p class="lead">Setiap saham yang pernah diberi rating oleh desk, dengan rating terakhir dan hasilnya. Ketuk bintang untuk memantau, ketuk kartu untuk riwayat lengkap.</p>` +
+    `<div class="filters"><input type="search" id="sahamQ" placeholder="Cari kode atau nama" value="${esc(sahamQuery)}" aria-label="Cari saham">` +
+    [["all", "Semua"], ["watch", "Dipantau"], ["buy", "Rating 4 sampai 5"], ["hold", "Rating 3"], ["sell", "Rating 1 sampai 2"]].map(([k, l]) => `<button class="chip" type="button" data-f="${k}" aria-pressed="${k === sahamFilter}">${l}</button>`).join("") + `</div><div class="stocks" id="stockList"></div>`;
+  const draw = () => {
+    const q = sahamQuery.trim().toUpperCase();
+    const rows = Object.values(by).filter(r => {
+      const rt = +r.rating;
+      if (sahamFilter === "watch" && !stars.has(r.ticker)) return false;
+      if (sahamFilter === "buy" && !(rt >= 4)) return false;
+      if (sahamFilter === "hold" && rt !== 3) return false;
+      if (sahamFilter === "sell" && !(rt && rt <= 2)) return false;
+      return !q || r.ticker.includes(q) || nameOf(r.ticker).toUpperCase().includes(q);
+    }).sort((a, b) => (stars.has(b.ticker) - stars.has(a.ticker)) || (b.date || "").localeCompare(a.date || "") || a.ticker.localeCompare(b.ticker));
+    $t("stockList").innerHTML = rows.map(r => `<div class="stock" data-r="${r.rating || ""}" data-href="saham-${esc(r.ticker)}" role="link" tabindex="0">` +
+      `<div class="tk">${esc(r.ticker)}</div><div class="rt">${r.rating ? esc(r.rating) : "–"}<small>${RATING[r.rating] || "belum dirating"}</small></div><div class="nm">${esc(nameOf(r.ticker) || " ")}</div>` +
+      `<div class="ln">${r.date ? `<span>${fmtDay(r.date).label}, Rp${fmtNum(r.ref_price)}</span>${resBadge(r.hit || r.d2_hit || r.d1_hit)}<span>${counts(r.ticker)} kali dirating</span>` : "<span>Dipantau</span>"}</div>${starBtn(r.ticker)}</div>`).join("") ||
+      `<div class="empty-cta">${sahamFilter === "watch" ? "Belum ada saham yang dipantau. Ketuk bintang di kartu saham untuk menambahkannya." : "Tidak ada saham yang cocok."}</div>`;
+    $t("stockList").querySelectorAll(".stock").forEach(t => t.onkeydown = e => { if (e.key === "Enter") location.hash = t.dataset.href; });
+  };
+  $t("sahamQ").oninput = e => { sahamQuery = e.target.value; draw(); };
+  box.querySelectorAll(".chip").forEach(b => b.onclick = () => { sahamFilter = b.dataset.f; box.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x === b)); draw(); });
+  draw();
+}
+
+const VIEW_NAME = { tape: "Tape", fundamentals: "Fundamentals", catalyst: "Catalyst", scout: "Scout", debate: "Debat" };
+function viewsChips(v) {
+  if (!v) return "";
+  return `<span class="views-l">${v.split(";").map(x => { const [k, d] = x.split(":"); const w = k === "debate" ? (d === "bull" ? "bull menang" : d === "bear" ? "bear menang" : d) : (d === "+" ? "naik" : d === "-" ? "turun" : "netral");
+    return `<span title="${esc(VIEW_NAME[k] || k)}">${esc(VIEW_NAME[k] || k)}: ${esc(w)}</span>`; }).join("")}</span>`;
+}
+async function renderStock(t) {
+  const box = $t("sahamView"), calls = callsOf(t), r = calls[0], name = nameOf(t);
+  document.title = `${t} · Stock Nimphy`;
+  const ment = (desk.mentions[t] || []).filter(([d, k]) => index.some(x => x.date === d && x.shifts[k]));
+  const items = (news?.items || []).filter(i => (i.tickers || []).includes(t));
+  const evs = (news?.calendar?.events || []).filter(e => e.ticker === t).map(e => ({ ...e, when: e.date || e.cum || e.ex || e.pay })).filter(e => e.when >= todayWib());
+  const run = r && (tm.runs || []).find(x => x.date === r.date && x.shift === "plan");
+  let html = `<div class="sd-head"><a class="btn sm" href="#saham">Semua saham</a><h1>${esc(t)}</h1><span class="nm">${esc(name)}</span><div class="ctas">${starBtn(t)}${shareBtns(`${t} di Stock Nimphy`, "saham-" + t, r ? `${t}: rating ${r.rating} (${RATING[r.rating]}) dari tim AI Stock Nimphy, ${fmtDay(r.date).label}` : `${t} di Stock Nimphy`)}</div></div>`;
+  if (r) {
+    const f = fmtDay(r.date);
+    html += `<div class="panel" data-r="${r.rating}"><div class="sd-now"><div class="big">${esc(r.rating)}<small>${RATING[r.rating]}</small></div><div>` +
+      `<div style="font:700 16px/1.4 var(--display)">Rating terakhir: ${esc(r.rating)} dari 5, ${f.long} ${f.label}</div>` +
+      `<div style="color:var(--muted);font-size:14px">Harga acuan Rp${fmtNum(r.ref_price)} (penutupan ${dayText(r.ref_date)}). Dinilai setelah 1, 2, dan 10 hari bursa dibanding IHSG.</div>` +
+      `<div style="margin-top:8px">${viewsChips(r.views)}</div>` +
+      `<div class="ctas" style="margin-top:12px">${index.some(x => x.date === r.date && x.shifts.plan) ? `<a class="btn primary sm" href="#${r.date}-plan">${ico("doc")}Baca alasannya di laporan</a>` : ""}` +
+      `${run ? `<a class="btn sm" href="#team-${r.date}-plan">${ico("play")}Lihat cara tim memutuskan</a>` : ""}</div></div></div>` +
+      `<p class="disc">Bukan ajakan beli atau jual. Rating adalah perkiraan tim AI dan bisa salah; lihat rapor untuk seberapa sering benar.</p></div>`;
+  } else {
+    html += `<div class="panel"><div class="empty-cta">Desk belum pernah memberi rating untuk ${esc(t)}. ${ment.length ? "Saham ini pernah dibahas di laporan di bawah." : ""} Pantau dengan bintang agar mudah ditemukan saat muncul lagi.</div></div>`;
+  }
+  let left = "";
+  if (calls.length) {
+    left += `<div class="panel"><div class="sec-h"><h2>Riwayat rating</h2><a href="#rapor">Cara menilai</a></div><div class="tbl"><table class="tabular"><thead><tr><th>Tanggal</th><th>Rating</th><th>Harga acuan</th><th>Besoknya</th><th>2 hari</th><th>10 hari</th></tr></thead><tbody>` +
+      calls.map(c => { const h = (ret, al, hit) => ret === "" ? `<span class="res wait">Menunggu</span>` : `<span class="${cls(ret)}">${fmtPct(ret)}</span> ${resBadge(hit)}<br><small style="color:var(--muted)">vs IHSG ${fmtPct(al)}</small>`;
+        return `<tr><td><a href="#${c.date}-plan">${fmtDay(c.date).label}</a></td><td data-r="${c.rating}" style="color:var(--rc);font-weight:800">${esc(c.rating)} <small style="color:var(--muted);font-weight:500">${RATING[c.rating]}</small></td><td>Rp${fmtNum(c.ref_price)}</td><td>${h(c.d1_return, c.d1_alpha, c.d1_hit)}</td><td>${h(c.d2_return, c.d2_alpha, c.d2_hit)}</td><td>${h(c.settled_return, c.alpha, c.hit)}</td></tr>`; }).join("") +
+      `</tbody></table></div></div>`;
+  }
+  if (ment.length) {
+    left += `<div class="panel"><div class="sec-h"><h2>Dibahas di laporan</h2><span style="color:var(--muted);font-size:13px">${ment.length} laporan</span></div><ul class="mini-list">` +
+      ment.slice(0, 12).map(([d, k]) => `<li><a href="#${d}-${k}"><span class="tk">${fmtDay(d).label}</span><span class="nt">${shiftLabel(k)}, ${fmtDay(d).long}</span>${ico("arrow")}</a></li>`).join("") + `</ul></div>`;
+  }
+  let right = "";
+  newsShown = [];
+  right += `<div class="panel"><div class="sec-h"><h2>Berita terbaru</h2><a href="#news">Semua berita</a></div>` + (items.length ? `<ul class="mini-list">` +
+    items.slice(0, 8).map(it => { newsShown.push(it); return `<li><button class="nl" data-n="${newsShown.length - 1}" style="all:unset;box-sizing:border-box;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:10px 2px;cursor:pointer">${impBadge(scoreFor(it, t))}<span class="nt">${esc(it.short || it.headline)}<br><small style="color:var(--muted);font:500 11px var(--mono)">${fmtDay(it.date).label}</small></span></button></li>`; }).join("") + `</ul>`
+    : `<div class="empty-cta">Tidak ada berita ${esc(t)} dalam beberapa hari terakhir.</div>`) + `</div>`;
+  if (evs.length) right += `<div class="panel"><div class="sec-h"><h2>Jadwal penting</h2></div><ul class="mini-list">${evs.map(e => `<li><a href="#news-corporate-action"><span class="tk">${fmtDay(e.when).label}</span><span class="nt">${esc(EVENT[e.type] || e.type)}${e.amount_rp ? `, Rp${esc(e.amount_rp)} per saham` : ""}</span><span></span></a></li>`).join("")}</ul></div>`;
+  html += `<div class="sd-grid"><div>${left || ""}</div><div>${right}</div></div>`;
+  box.innerHTML = html;
+  box.querySelectorAll(".nl").forEach(b => b.onclick = () => openNews(newsShown[+b.dataset.n]));
+}
+
+// ---- Rapor: how often the desk is right, honestly ----
+function lineChart(el, series, opt = {}) {
+  const W = Math.max(280, el.clientWidth), H = opt.h || 240, P = { l: 44, r: 92, t: 14, b: 26 };
+  const all = series.flatMap(s => s.pts);
+  if (!all.length) { el.innerHTML = `<div class="empty-cta">Belum ada data.</div>`; return; }
+  const xs = [...new Set(all.map(p => p[0]))].sort();
+  const ys = all.map(p => p[1]);
+  let lo = Math.min(0, ...ys), hi = Math.max(0, ...ys);
+  const pad = (hi - lo || 1) * .15; lo -= pad; hi += pad;
+  const X = d => P.l + (xs.indexOf(d) / Math.max(1, xs.length - 1)) * (W - P.l - P.r);
+  const Y = v => P.t + (hi - v) / (hi - lo) * (H - P.t - P.b);
+  const step = (hi - lo) / 4, ticks = [0, 1, 2, 3, 4].map(i => lo + step * i);
+  let svg = `<svg viewBox="0 0 ${W} ${H}" height="${H}" role="img" aria-label="${esc(opt.label || "")}"><g class="grid">` +
+    ticks.map(v => `<line x1="${P.l}" x2="${W - P.r}" y1="${Y(v)}" y2="${Y(v)}"/>`).join("") + `</g><g class="axis">` +
+    ticks.map(v => `<text x="${P.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v.toFixed(1).replace(".", ",")}%</text>`).join("") +
+    [xs[0], xs[Math.floor(xs.length / 2)], xs[xs.length - 1]].map((d, i) => `<text x="${X(d)}" y="${H - 6}" text-anchor="${["start", "middle", "end"][i]}">${fmtDay(d).label}</text>`).join("") + `</g>` +
+    `<line x1="${P.l}" x2="${W - P.r}" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--muted)" stroke-width="1"/>`;
+  for (const s of series) {
+    svg += `<path d="${s.pts.map((p, i) => `${i ? "L" : "M"}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join("")}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" ${s.dash ? 'stroke-dasharray="6 4"' : ""}/>`;
+    const e = s.pts[s.pts.length - 1];
+    svg += `<circle cx="${X(e[0])}" cy="${Y(e[1])}" r="4" fill="${s.color}" stroke="var(--paper)" stroke-width="2"/><text class="dl" x="${X(e[0]) + 8}" y="${Y(e[1]) + 4 + (s.nudge || 0)}">${esc(s.name)} ${fmtPct(e[1], 1)}</text>`;
+  }
+  svg += `<line class="xh" y1="${P.t}" y2="${H - P.b}" stroke="var(--muted)" stroke-dasharray="3 3" opacity="0"/><rect x="${P.l}" y="0" width="${W - P.l - P.r}" height="${H}" fill="transparent"/></svg><div class="tip"></div>`;
+  el.innerHTML = svg;
+  const tip = el.querySelector(".tip"), xh = el.querySelector(".xh"), rect = el.querySelector("rect");
+  rect.onpointermove = ev => {
+    const bx = ev.offsetX * (W / el.querySelector("svg").clientWidth);
+    const i = Math.round((bx - P.l) / (W - P.l - P.r) * (xs.length - 1)), d = xs[Math.max(0, Math.min(xs.length - 1, i))];
+    xh.setAttribute("x1", X(d)); xh.setAttribute("x2", X(d)); xh.setAttribute("opacity", 1);
+    tip.innerHTML = `<b>${fmtDay(d).long} ${fmtDay(d).label}</b><br>` + series.map(s => { const p = s.pts.find(q => q[0] === d); return p ? `<span class="sw${s.dash ? " dash" : ""}" style="border-color:${s.color}"></span>${esc(s.name)} ${fmtPct(p[1])}` : ""; }).filter(Boolean).join("<br>");
+    tip.style.left = (X(d) / W * 100) + "%"; tip.style.top = P.t + "px"; tip.classList.add("show");
+  };
+  rect.onpointerleave = () => { tip.classList.remove("show"); xh.setAttribute("opacity", 0); };
+}
+function barChart(el, rows) {
+  // rows: [{name, pct, n}] -> horizontal bars with a 50% reference line.
+  el.innerHTML = `<div style="display:grid;gap:10px">` + rows.map(r => `<div title="${esc(r.name)}: ${r.pct}% benar dari ${r.n}" style="display:grid;grid-template-columns:110px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:13px">` +
+    `<span style="font-weight:600">${esc(r.name)}</span><span style="position:relative;height:14px;background:var(--bg);border-radius:0 4px 4px 0">` +
+    `<span style="position:absolute;inset:0 auto 0 0;width:${r.pct}%;background:var(--accent);border-radius:0 4px 4px 0"></span>` +
+    `<span style="position:absolute;left:50%;top:-4px;bottom:-4px;border-left:1.5px dashed var(--muted)"></span></span>` +
+    `<span class="tabular" style="text-align:right"><b>${r.pct}%</b> <small style="color:var(--muted)">dari ${r.n}</small></span></div>`).join("") +
+    `</div><p class="disc">Garis putus-putus = 50%, sama dengan menebak lempar koin.</p>`;
+}
+let raporHz = "d10", raporFilter = "all";
+async function renderRapor() {
+  setView("rapor");
+  await loadDesk();
+  if (curView !== "rapor") return;
+  const box = $t("raporView"), sc = desk.score || {}, book = desk.book || {}, all = sc.all || {};
+  const H = { d1: "Besoknya", d2: "2 hari bursa", d10: "10 hari bursa" };
+  let html = `<div class="sec-h"><h2 style="font-size:22px">Rapor</h2></div><p class="lead">Setiap rating dicatat lalu dinilai otomatis 1, 2, dan 10 hari bursa kemudian, dibanding IHSG. Rating 4 sampai 5 benar kalau saham mengalahkan IHSG, rating 1 sampai 2 benar kalau kalah dari IHSG, rating 3 benar kalau selisihnya dengan IHSG kurang dari 2%. Yang salah tidak kami sembunyikan: dari situ tim belajar.</p>`;
+  html += `<div class="kpis">` + ["d1", "d2", "d10"].map(k => `<div class="kpi"><div class="k">Tepat, ${H[k]}</div><div class="v">${all[k]?.hit_pct ?? "–"}%<small>dari ${all[k]?.n ?? 0}</small></div><div class="s">Rata-rata selisih dengan IHSG ${fmtPct(all[k]?.avg_alpha)} per prediksi.</div></div>`).join("") +
+    `<div class="kpi"><div class="k">Portofolio paper</div><div class="v ${cls(book.marked?.return_pct)}">${fmtPct(book.marked?.return_pct)}</div><div class="s">IHSG ${fmtPct(book.marked?.benchmark_return_pct)}. Modal simulasi Rp${fmtNum(book.start_equity)}.</div></div></div>`;
+  html += `<div class="rap-grid"><div class="panel wide"><div class="sec-h"><h2>Portofolio paper dibanding IHSG</h2><span style="color:var(--muted);font-size:13px">sejak ${dayText(book.inception)}</span></div>` +
+    `<div class="legend-row"><span><span class="sw" style="border-top:2px solid var(--accent);display:inline-block;width:14px;vertical-align:middle;margin-right:6px"></span>Portofolio paper</span><span><span style="border-top:2px dashed #3b6fb6;display:inline-block;width:14px;vertical-align:middle;margin-right:6px"></span>IHSG</span></div>` +
+    `<div class="chart" id="bookChart"></div><p class="disc" id="bookNote"></p></div>`;
+  const av = sc.by_analyst_view || {};
+  html += `<div class="panel"><div class="sec-h"><h2>Analis mana yang paling sering benar</h2></div><div class="filters">` +
+    ["d1", "d2", "d10"].map(k => `<button class="chip" type="button" data-hz="${k}" aria-pressed="${k === raporHz}">${H[k]}</button>`).join("") + `</div><div id="viewChart"></div></div>`;
+  const br = sc.by_rating || {};
+  html += `<div class="panel"><div class="sec-h"><h2>Ketepatan per jenis rating</h2></div><div class="tbl"><table class="tabular"><thead><tr><th>Rating</th>${["d1", "d2", "d10"].map(k => `<th>${H[k]}</th>`).join("")}</tr></thead><tbody>` +
+    [["buy (4-5)", "Beli (4 sampai 5)"], ["hold (3)", "Tahan (3)"], ["sell (1-2)", "Kurangi atau jual (1 sampai 2)"]].map(([k, l]) => `<tr><td>${l}</td>${["d1", "d2", "d10"].map(h => `<td>${br[k]?.[h] ? `${br[k][h].hit_pct}% <small style="color:var(--muted)">dari ${br[k][h].n}</small>` : "–"}</td>`).join("")}</tr>`).join("") +
+    `</tbody></table></div><p class="disc">Sampel masih kecil, jadi angka ini bisa berubah banyak.</p></div>`;
+  html += `<div class="panel wide"><div class="sec-h"><h2>Semua prediksi</h2><span style="color:var(--muted);font-size:13px">${desk.ledger.length} rating</span></div><div class="filters">` +
+    [["all", "Semua"], ["Y", "Benar"], ["N", "Salah"], ["", "Belum dinilai"]].map(([k, l]) => `<button class="chip" type="button" data-rf="${k}" aria-pressed="${k === raporFilter}">${l}</button>`).join("") + `</div><div id="callTable"></div></div>`;
+  html += `<div class="panel wide"><div class="sec-h"><h2>Strategi yang terus diperbaiki</h2><span style="color:var(--muted);font-size:13px">sekarang v${esc(desk.strategy?.version || "–")}</span></div><p style="margin:0 0 12px;font-size:14px;color:var(--muted)">Setiap kali pola kesalahan yang sama muncul berulang, tim mengubah aturannya. Ketuk tanggal untuk membaca laporan hari itu.</p><ol class="vtl">` +
+    (desk.strategy?.changes || []).map(c => `<li><b>${esc(c.version)}</b>${index.some(x => x.date === c.date) ? `<a href="#${c.date}-plan">${fmtDay(c.date).long} ${fmtDay(c.date).label}</a>` : `${fmtDay(c.date).long} ${fmtDay(c.date).label}`}</li>`).join("") + `</ol></div></div>`;
+  html += `<div class="ctas" style="margin-top:14px">${shareBtns("Rapor Stock Nimphy", "rapor", `Rapor ketepatan tim AI Stock Nimphy: ${all.d10?.hit_pct ?? "–"}% tepat dalam 10 hari bursa`)}</div>`;
+  box.innerHTML = html;
+  // Book vs IHSG, both as % since inception. The book has no daily history, only its marks; while it has never traded it is 0%.
+  const ih = desk.ihsg || [], base = book.benchmark?.inception_close || ih[0]?.[1];
+  const ihPts = ih.map(([d, c]) => [d, (c / base - 1) * 100]);
+  const traded = (book.positions || []).length || (book.closed || []).length;
+  const series = [{ name: "IHSG", color: "#3b6fb6", dash: true, pts: ihPts }];
+  if (!traded && ihPts.length) series.unshift({ name: "Portofolio", color: "var(--accent)", pts: ihPts.map(([d]) => [d, 0]), nudge: ihPts[ihPts.length - 1][1] > 0 ? 8 : -8 });
+  const drawBook = () => lineChart($t("bookChart"), series, { label: "Portofolio paper dibanding IHSG, persen sejak awal" });
+  drawBook();
+  $t("bookNote").textContent = traded ? "Grafik menampilkan IHSG; hasil portofolio terbaru ada di kotak di atas." :
+    "Portofolio belum pernah bertransaksi: belum ada saham yang lolos semua syarat risiko, jadi seluruh modal masih tunai dan hasilnya 0%.";
+  addEventListener("resize", () => { if (curView === "rapor") drawBook(); });
+  const drawViews = () => barChart($t("viewChart"), Object.entries(av).map(([k, v]) => ({ name: VIEW_NAME[k] || k, pct: v[raporHz]?.right_pct ?? 0, n: v[raporHz]?.n ?? 0 })).sort((a, b) => b.pct - a.pct));
+  drawViews();
+  box.querySelectorAll("[data-hz]").forEach(b => b.onclick = () => { raporHz = b.dataset.hz; box.querySelectorAll("[data-hz]").forEach(x => x.setAttribute("aria-pressed", x === b)); drawViews(); });
+  const drawCalls = () => {
+    const rows = desk.ledger.filter(r => raporFilter === "all" || r.hit === raporFilter).sort((a, b) => b.date.localeCompare(a.date) || a.ticker.localeCompare(b.ticker));
+    $t("callTable").innerHTML = `<div class="tbl"><table class="tabular calls"><thead><tr><th>Tanggal</th><th>Saham</th><th>Rating</th><th>Harga acuan</th><th>10 hari</th><th>IHSG</th><th>Selisih</th><th>Hasil</th></tr></thead><tbody>` +
+      rows.map(r => `<tr><td><a href="#${r.date}-plan">${fmtDay(r.date).label}</a></td><td class="tk"><a href="#saham-${esc(r.ticker)}">${esc(r.ticker)}</a></td><td data-r="${r.rating}" style="color:var(--rc);font-weight:800">${esc(r.rating)}</td><td>Rp${fmtNum(r.ref_price)}</td>` +
+        `<td class="${cls(r.settled_return)}">${fmtPct(r.settled_return)}</td><td>${fmtPct(r.bench_return)}</td><td class="${cls(r.alpha)}">${fmtPct(r.alpha)}</td><td>${resBadge(r.hit)}</td></tr>`).join("") +
+      `</tbody></table></div>` + (rows.length ? "" : `<div class="empty-cta">Tidak ada.</div>`);
+  };
+  drawCalls();
+  box.querySelectorAll("[data-rf]").forEach(b => b.onclick = () => { raporFilter = b.dataset.rf; box.querySelectorAll("[data-rf]").forEach(x => x.setAttribute("aria-pressed", x === b)); drawCalls(); });
+}
+
+// ---- Tentang ----
+function renderAbout() {
+  setView("about");
+  const box = $t("aboutView");
+  const crew = [["head", "Desk head", "Menjalankan siklus, membagi tugas, menulis laporan."], ["scout", "Scout", "Mencari 3 saham yang paling banyak dibicarakan."],
+    ["tape", "Tape", "Membaca grafik harga dan arus dana asing."], ["fundamentals", "Fundamentals", "Membaca laporan keuangan."], ["catalyst", "Catalyst", "Mencari cerita di balik berita dan pengumuman BEI."],
+    ["bull", "Bull", "Membela: alasan untuk membeli."], ["bear", "Bear", "Menyerang: alasan untuk menolak."], ["risk", "Risk", "Menghitung batas rugi, target, dan jumlah lot."], ["pm", "PM", "Memutuskan rating dan tiket."]];
+  box.innerHTML = `<div class="about"><h1>Riset saham BEI setiap hari, oleh tim agent AI</h1>
+  <p class="lead" style="font-size:17px">Stock Nimphy adalah meja riset saham yang dijalankan oleh beberapa agent AI. Setiap hari bursa mereka membaca berita dan pengumuman BEI, berdebat, lalu memberi rating untuk beberapa saham. Hasilnya dicatat dan dinilai secara terbuka.</p>
+  <div class="ctas"><a class="btn primary" href="#home">${ico("home")}Lihat hari ini</a><a class="btn" href="#team">${ico("play")}Tonton tim bekerja</a><a class="btn" href="#rapor">${ico("award")}Lihat rapor</a></div>
+  <h2>Timnya</h2><div class="crew">${crew.map(([id, n, d]) => `<div>${tmSprite(id)}<div><b>${n}</b><small>${d}</small></div></div>`).join("")}</div>
+  <h2>Jadwal setiap hari bursa</h2><ul><li><b>Laporan Pagi</b>, sekitar 06.15 WIB: berita semalam, pasar luar negeri, dan pengumuman BEI.</li><li><b>Plan for Today</b>, sekitar 08.00 WIB: tim memilih saham, berdebat, dan memberi rating.</li><li><b>Post-market</b>, sekitar 17.00 WIB: apa yang terjadi hari ini dan apa yang perlu dipantau besok.</li><li><b>Mingguan</b>, setiap Sabtu: rangkuman minggu dan usulan perbaikan strategi.</li></ul>
+  <h2>Arti rating</h2><div class="rscale">${[5, 4, 3, 2, 1].map(n => `<div data-r="${n}"><b>${n}</b><small>${RATING[n]}</small></div>`).join("")}</div>
+  <p>Rating adalah perkiraan gerak saham dibanding IHSG dalam 10 hari bursa ke depan. Saham dengan rating 4 atau 5 baru boleh dibeli di portofolio simulasi kalau lolos semua syarat risiko, termasuk potensi untung minimal 2 kali risikonya.</p>
+  <h2>Kenapa kamu bisa percaya (atau tidak)</h2><p>Setiap rating dinilai otomatis 1, 2, dan 10 hari kemudian, dan hasilnya kami tampilkan apa adanya di <a href="#rapor">Rapor</a>, termasuk yang salah. Dari kesalahan itu tim mengubah aturannya sendiri; strategi sekarang sudah versi ${esc(desk?.strategy?.version || "terbaru")}.</p>
+  <div class="warnbox"><b>Bukan ajakan membeli atau menjual saham.</b> Stock Nimphy adalah riset otomatis oleh AI dan bisa salah. Semua transaksi hanya simulasi (paper) dengan modal simulasi Rp150 juta: tidak ada broker yang terhubung dan tidak ada uang sungguhan. Keputusan investasi sepenuhnya tanggung jawab kamu.</div>
+  <h2>Ikuti terus</h2><p>Tekan bintang di saham yang ingin kamu pantau, bagikan laporan ke teman lewat WhatsApp, atau simpan halaman ini. Notifikasi lewat Telegram menyusul.</p>
+  <div class="ctas">${shareBtns("Stock Nimphy", "home", "Stock Nimphy: riset saham BEI harian oleh tim agent AI")}</div></div>`;
+  loadDesk();
+}
+
+// ---- Search ----
+function openSearch() {
+  const d = $t("searchDlg"), inp = $t("searchIn");
+  loadDesk().then(() => drawSearch());
+  inp.value = "";
+  d.showModal();
+  inp.focus();
+}
+let searchSel = 0;
+function drawSearch() {
+  const q = $t("searchIn").value.trim().toUpperCase(), names = desk?.names || {};
+  const rated = new Set((desk?.ledger || []).map(r => r.ticker));
+  let list = Object.keys(names);
+  for (const t of rated) if (!names[t]) list.push(t);
+  list = q ? list.filter(t => t.startsWith(q) || names[t]?.toUpperCase().includes(q))
+    .sort((a, b) => (b.startsWith(q) - a.startsWith(q)) || (rated.has(b) - rated.has(a)) || a.localeCompare(b))
+    : [...stars, ...[...rated].filter(t => !stars.has(t))];
+  list = list.slice(0, 12);
+  searchSel = Math.min(searchSel, Math.max(0, list.length - 1));
+  $t("searchOut").innerHTML = list.map((t, i) => { const r = latestCall(t);
+    return `<li><a href="#saham-${esc(t)}" role="option" aria-selected="${i === searchSel}"><span class="tk">${esc(t)}</span><span class="nm">${esc(names[t] || "")}</span>${r ? `<span class="res wait" data-r="${r.rating}" style="color:var(--rc)">Rating ${esc(r.rating)}</span>` : stars.has(t) ? ico("star") : "<span></span>"}</a></li>`; }).join("") ||
+    `<li style="padding:14px;color:var(--muted);font-size:14px">Tidak ada saham yang cocok dengan "${esc(q)}".</li>`;
+}
+$t("searchIn").addEventListener("input", () => { searchSel = 0; drawSearch(); });
+$t("searchIn").addEventListener("keydown", e => {
+  const items = [...$t("searchOut").querySelectorAll("a")];
+  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); searchSel = (searchSel + (e.key === "ArrowDown" ? 1 : items.length - 1)) % Math.max(1, items.length); drawSearch(); }
+  if (e.key === "Enter" && items[searchSel]) { e.preventDefault(); location.hash = items[searchSel].getAttribute("href").slice(1); $t("searchDlg").close(); }
+});
+$t("searchOut").addEventListener("click", e => { if (e.target.closest("a")) $t("searchDlg").close(); });
+$t("searchDlg").addEventListener("click", e => { if (e.target === $t("searchDlg")) $t("searchDlg").close(); });
+$t("searchBtn").onclick = openSearch;
+document.addEventListener("keydown", e => {
+  if (e.target.closest("input, textarea, select, [contenteditable]")) return;
+  if (e.key === "/" || ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === "k")) { e.preventDefault(); openSearch(); }
+});
+
+// ---- Theme: auto, light, dark ----
+function applyTheme(t) { if (t === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = t; }
+applyTheme(store.get("theme", "auto"));
+$t("themeBtn").onclick = () => {
+  const dark = document.documentElement.dataset.theme === "dark" || (!document.documentElement.dataset.theme && matchMedia("(prefers-color-scheme: dark)").matches);
+  const t = dark ? "light" : "dark";
+  store.set("theme", t); applyTheme(t);
+  toast(t === "dark" ? "Tema gelap." : "Tema terang.");
+};
+
+// #home, #daily, #<date>-<section>, #saham, #saham-<TICKER>, #news, #news-<category>, #rapor, #tentang, #team, #team-<date>-<shift>.
+// No hash opens the Beranda.
 function route() {
   const h = location.hash.slice(1);
   const tmm = h.match(/^team(?:-(.+))?$/);
@@ -1409,8 +2167,13 @@ function route() {
   const d = h.match(/^(\d{4}-\d{2}-\d{2})-(\w+)$/);
   if (d) return go(d[1], d[2]);
   if (h === "daily") return go(null, null);
-  const n = h.match(/^news-([\w-]+)$/);
-  showNews(n ? n[1] : "all");
+  const sm = h.match(/^saham(?:-([\w]+))?$/);
+  if (sm) return renderSaham(sm[1]);
+  if (h === "rapor") return renderRapor();
+  if (h === "tentang") return renderAbout();
+  const n = h.match(/^news(?:-([\w-]+))?$/);
+  if (n) return showNews(n[1] || "all");
+  renderHome();
 }
 
 // Ornaments: the head character in the masthead, a walking line of the team above the footer, and the same
@@ -1428,7 +2191,7 @@ function ornaments() {
 ornaments();
 
 // GitHub Pages lets browsers keep the page for 10 minutes: if a newer page is out, load it (once per version).
-const PAGE_VERSION = "d3743b609e63";
+const PAGE_VERSION = "b1133b2a8caf";
 async function checkPage() {
   try {
     const v = (await (await fetch("data/page.json", { cache: "no-store" })).json()).version;
@@ -1445,6 +2208,7 @@ window.addEventListener("hashchange", route);
 fetch("data/index.json", { cache: "no-store" }).then(r => r.json()).then(data => {
   index = data;
   route();
+  updateDots();
 }).catch(() => {
   route();
 });

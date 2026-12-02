@@ -4,11 +4,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-12-02-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-12-02-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-12-02-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-12-02-premarket.brief.md"
    }
   }
  },
@@ -17,15 +19,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-12-01-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-12-01-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-12-01-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-12-01-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-12-01-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-12-01-plan.brief.md"
    }
   }
  },
@@ -34,11 +39,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-30-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-30-evening.brief.md"
    },
    "plan": {
     "file": "data/2026-11-30-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-30-plan.brief.md"
    }
   }
  },
@@ -47,7 +54,8 @@
   "shifts": {
    "weekly": {
     "file": "data/2026-11-28-weekly.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-28-weekly.brief.md"
    }
   }
  },
@@ -56,7 +64,8 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-26-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-26-evening.brief.md"
    }
   }
  },
@@ -65,7 +74,8 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-25-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-25-evening.brief.md"
    }
   }
  },
@@ -74,7 +84,8 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-23-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-23-evening.brief.md"
    }
   }
  },
@@ -83,7 +94,8 @@
   "shifts": {
    "weekly": {
     "file": "data/2026-11-21-weekly.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-21-weekly.brief.md"
    }
   }
  },
@@ -92,11 +104,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-19-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-19-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-19-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-19-premarket.brief.md"
    }
   }
  },
@@ -105,11 +119,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-18-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-18-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-18-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-18-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-18-plan.md",
@@ -122,11 +138,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-17-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-17-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-17-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-17-premarket.brief.md"
    }
   }
  },
@@ -135,11 +153,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-16-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-16-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-16-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-16-premarket.brief.md"
    }
   }
  },
@@ -148,7 +168,8 @@
   "shifts": {
    "weekly": {
     "file": "data/2026-11-14-weekly.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-14-weekly.brief.md"
    }
   }
  },
@@ -157,15 +178,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-13-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-13-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-13-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-13-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-13-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-13-plan.brief.md"
    }
   }
  },
@@ -174,15 +198,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-12-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-12-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-12-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-12-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-12-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-12-plan.brief.md"
    }
   }
  },
@@ -191,11 +218,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-11-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-11-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-11-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-11-premarket.brief.md"
    }
   }
  },
@@ -204,15 +233,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-10-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-10-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-10-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-10-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-10-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-10-plan.brief.md"
    }
   }
  },
@@ -221,11 +253,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-09-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-09-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-09-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-09-premarket.brief.md"
    }
   }
  },
@@ -234,7 +268,8 @@
   "shifts": {
    "weekly": {
     "file": "data/2026-11-07-weekly.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-07-weekly.brief.md"
    }
   }
  },
@@ -243,7 +278,8 @@
   "shifts": {
    "premarket": {
     "file": "data/2026-11-06-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-06-premarket.brief.md"
    }
   }
  },
@@ -252,15 +288,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-05-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-05-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-05-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-05-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-05-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-05-plan.brief.md"
    }
   }
  },
@@ -269,15 +308,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-04-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-04-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-04-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-04-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-04-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-04-plan.brief.md"
    }
   }
  },
@@ -286,11 +328,13 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-03-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-03-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-03-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-03-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-03-plan.md",
@@ -303,15 +347,18 @@
   "shifts": {
    "evening": {
     "file": "data/2026-11-02-evening.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-02-evening.brief.md"
    },
    "premarket": {
     "file": "data/2026-11-02-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-02-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-11-02-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-11-02-plan.brief.md"
    }
   }
  },
@@ -320,7 +367,8 @@
   "shifts": {
    "weekly": {
     "file": "data/2026-10-31-weekly.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-10-31-weekly.brief.md"
    }
   }
  },
@@ -329,11 +377,13 @@
   "shifts": {
    "premarket": {
     "file": "data/2026-10-30-premarket.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-10-30-premarket.brief.md"
    },
    "plan": {
     "file": "data/2026-10-30-plan.md",
-    "demo": false
+    "demo": false,
+    "brief": "data/2026-10-30-plan.brief.md"
    }
   }
  },
