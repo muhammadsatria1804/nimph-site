@@ -2040,6 +2040,22 @@ function barChart(el, rows) {
     `</div><p class="disc">Garis putus-putus = 50%, sama dengan menebak lempar koin.</p>`;
 }
 let raporHz = "d10", raporFilter = "all";
+// Why codes (tools/ledger.py WHY) in plain words.
+const WHY_ID = {
+  "THESIS": ["Alasan kami terbukti", "Argumen call itu sendiri yang terjadi"],
+  "FLOW": ["Arus dana asing", "Asing membeli atau menjual bersih"],
+  "INDEX-EVENT": ["Perubahan indeks", "Masuk atau keluar indeks seperti MSCI"],
+  "MARKET": ["Ikut pasar", "Seluruh pasar bergerak"],
+  "SECTOR": ["Gerak sektor", "Sektor atau komoditas seperti batu bara, emas, minyak, bank"],
+  "MACRO": ["Kebijakan dan ekonomi", "Suku bunga BI, aturan, pernyataan pemerintah, data"],
+  "EARNINGS": ["Laporan keuangan", "Laba dan kualitasnya"],
+  "CORP-ACTION": ["Aksi korporasi", "Buyback, dividen, rights issue, tender"],
+  "TECHNICAL": ["Grafik", "Tren, level, rentang harga"],
+  "NO-NEWS-SPIKE": ["Lonjakan tanpa berita", "Naik atau turun batas harian tanpa alasan"],
+  "TICK-NOISE": ["Terlalu bergejolak", "Satu fraksi harga atau gerak harian lebih besar dari batas rating"],
+  "NEWS-MISSED": ["Berita terlewat", "Berita yang tidak kami lihat"],
+  "UNDER-CONVICTION": ["Ragu memberi rating tegas", "Semua analis searah tapi rating tetap 3"],
+};
 async function renderRapor() {
   setView("rapor");
   await loadDesk();
@@ -2052,6 +2068,25 @@ async function renderRapor() {
   html += `<div class="rap-grid"><div class="panel wide"><div class="sec-h"><h2>Portofolio paper dibanding IHSG</h2><span style="color:var(--muted);font-size:13px">sejak ${dayText(book.inception)}</span></div>` +
     `<div class="legend-row"><span><span class="sw" style="border-top:2px solid var(--accent);display:inline-block;width:14px;vertical-align:middle;margin-right:6px"></span>Portofolio paper</span><span><span style="border-top:2px dashed #3b6fb6;display:inline-block;width:14px;vertical-align:middle;margin-right:6px"></span>IHSG</span></div>` +
     `<div class="chart" id="bookChart"></div><p class="disc" id="bookNote"></p></div>`;
+  // What the desk learned: the weekly write-up, then the causes behind right and wrong calls, then the shadow book.
+  if (desk.insights) html += `<div class="panel wide"><div class="sec-h"><h2>Apa yang kami pelajari</h2><span style="color:var(--muted);font-size:13px">diperbarui setiap Sabtu</span></div><div class="brief clip" id="insightsMd"></div><button class="btn sm" type="button" id="insightsMore" style="margin-top:10px">Baca selengkapnya</button></div>`;
+  const bw = Object.entries(sc.by_why || {}).map(([k, v]) => ({ k, ...v, n: v.hit + v.miss })).sort((a, b) => b.n - a.n);
+  if (bw.length) {
+    const max = Math.max(...bw.map(x => x.n));
+    html += `<div class="panel"><div class="sec-h"><h2>Kenapa call kami benar atau salah</h2></div><p style="margin:0 0 10px;font-size:13.5px;color:var(--muted)">Setiap penilaian diberi penyebab. Panjang batang = berapa kali penyebab itu muncul.</p>` +
+      `<div class="legend-row"><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--up);margin-right:6px;vertical-align:middle"></span>Benar</span><span><span style="display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--down);margin-right:6px;vertical-align:middle"></span>Salah</span></div><div style="display:grid;gap:9px">` +
+      bw.map(x => `<div title="${esc(WHY_ID[x.k]?.[1] || x.k)}" style="display:grid;grid-template-columns:150px minmax(0,1fr) 70px;gap:10px;align-items:center;font-size:13px"><span style="font-weight:600">${esc(WHY_ID[x.k]?.[0] || x.k)}</span>` +
+        `<span style="display:flex;gap:2px;height:14px"><span style="width:${x.hit / max * 100}%;background:var(--up);border-radius:3px 0 0 3px"></span><span style="width:${x.miss / max * 100}%;background:var(--down);border-radius:0 3px 3px 0"></span></span>` +
+        `<span class="tabular" style="text-align:right">${x.hit} <small style="color:var(--muted)">/</small> ${x.miss}</span></div>`).join("") + `</div></div>`;
+  }
+  const sh = desk.shadow?.summary;
+  if (sh?.all) {
+    const G = [["buy (4-5)", "Rating 4 sampai 5"], ["hold (3)", "Rating 3"], ["sell (1-2)", "Rating 1 sampai 2"]];
+    html += `<div class="panel"><div class="sec-h"><h2>Kalau semua rating dibeli</h2></div><p style="margin:0 0 10px;font-size:13.5px;color:var(--muted)">Portofolio bayangan: setiap saham yang dirating dibeli di harga pembukaan berikutnya, batas rugi 1,5 kali gerak harian rata-rata, target 3 kali, dijual paling lambat 10 hari bursa. Rating yang baik membuat rating 4 sampai 5 untung lebih banyak daripada rating 1 sampai 2.</p>` +
+      `<div class="tbl"><table class="tabular"><thead><tr><th>Kelompok</th><th>Transaksi</th><th>Untung</th><th>Rata-rata hasil</th><th>Kena target, batas rugi, waktu</th></tr></thead><tbody>` +
+      G.filter(([k]) => sh[k]).map(([k, l]) => { const x = sh[k]; return `<tr><td>${l}</td><td>${x.n}</td><td>${x.win_pct}%</td><td class="${cls(x.avg_return_pct)}">${fmtPct(x.avg_return_pct)}</td><td>${x.exits.target}, ${x.exits.stop}, ${x.exits.time}</td></tr>`; }).join("") +
+      `</tbody></table></div><p class="disc">Simulasi dengan aturan tetap, setelah biaya transaksi. Bukan strategi yang dijalankan.</p></div>`;
+  }
   const av = sc.by_analyst_view || {};
   html += `<div class="panel"><div class="sec-h"><h2>Analis mana yang paling sering benar</h2></div><div class="filters">` +
     ["d1", "d2", "d10"].map(k => `<button class="chip" type="button" data-hz="${k}" aria-pressed="${k === raporHz}">${H[k]}</button>`).join("") + `</div><div id="viewChart"></div></div>`;
@@ -2066,6 +2101,12 @@ async function renderRapor() {
   html += `<div class="ctas" style="margin-top:14px">${shareBtns("Rapor Stock Nimphy", "rapor", `Rapor ketepatan tim AI Stock Nimphy: ${all.d10?.hit_pct ?? "–"}% tepat dalam 10 hari bursa`)}</div>`;
   box.innerHTML = html;
   // Book vs IHSG, both as % since inception. The book has no daily history, only its marks; while it has never traded it is 0%.
+  if (desk.insights) {
+    const im = $t("insightsMd");
+    im.innerHTML = DOMPurify.sanitize(marked.parse(desk.insights.replace(/^#[^\n]*\n/, "")));
+    decorate(im); linkTickers(im);
+    $t("insightsMore").onclick = e => { im.classList.toggle("clip"); e.target.textContent = im.classList.contains("clip") ? "Baca selengkapnya" : "Tutup"; };
+  }
   const ih = desk.ihsg || [], base = book.benchmark?.inception_close || ih[0]?.[1];
   const ihPts = ih.map(([d, c]) => [d, (c / base - 1) * 100]);
   const traded = (book.positions || []).length || (book.closed || []).length;
@@ -2191,7 +2232,7 @@ function ornaments() {
 ornaments();
 
 // GitHub Pages lets browsers keep the page for 10 minutes: if a newer page is out, load it (once per version).
-const PAGE_VERSION = "41c0479f6c8f";
+const PAGE_VERSION = "a8237acb45aa";
 async function checkPage() {
   try {
     const v = (await (await fetch("data/page.json", { cache: "no-store" })).json()).version;
