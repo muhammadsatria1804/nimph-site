@@ -1,6 +1,478 @@
 {
  "items": [
   {
+   "id": "BMRI-turun-dijual-asing-2des",
+   "time": "3 Des, pagi",
+   "tickers": [
+    "BMRI"
+   ],
+   "category": "news",
+   "scope": "company",
+   "short": "Turun 2,18%, dijual asing Rp272 miliar",
+   "impact": {
+    "score": -1,
+    "why": "Tekanan jual asing berlanjut empat hari tanpa berita perusahaan yang menjelaskan."
+   },
+   "headline": "Saham Bank Mandiri turun 2,18% ke Rp4.040 karena dijual asing",
+   "summary": "Saham BMRI ditutup turun Rp90 atau 2,18% ke Rp4.040 pada Rabu 2 Desember 2026. Hari itu BMRI menjadi saham yang paling banyak dijual bersih asing, sebesar Rp272,36 miliar. Ini hari keempat berturut-turut BMRI dijual asing. Tidak ada berita perusahaan baru yang menjelaskan penjualan ini.",
+   "why_it_matters": "Selama asing terus menjual, harga BMRI cenderung tertekan. Tunggu tanda penjualan berhenti sebelum masuk.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Journalarta",
+     "title": "bmri ditutup turun 2,18% ke Rp4.040, asing melepas saham",
+     "url": "https://journalarta.com/news/2026/12/03/saham-bank-mandiri-turun-218-seiring-penjualan-asing/",
+     "time": "2026-12-03, pagi",
+     "primary": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "Investor Asing Jual BMRI Rp 272,36 Miliar 2 Desember 2026",
+     "url": "https://www.mediakompeten.co.id/investor-asing-jual-saham-bmri-2-desember-2026",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "bunga-AS-dolar-2des",
+   "time": "3 Des, pagi",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Bunga Amerika 5,07%, dolar terkuat 21 bulan",
+   "impact": {
+    "score": -1,
+    "why": "Bunga Amerika tinggi dan dolar kuat menarik dana asing keluar dari Indonesia."
+   },
+   "headline": "Bunga obligasi Amerika sekitar 5,07% dan dolar di titik terkuat sekitar 21 bulan",
+   "summary": "Bunga obligasi pemerintah Amerika tenor 10 tahun naik ke sekitar 5,07% pada Rabu 2 Desember 2026. Indeks dolar AS sekitar 104,8, tertinggi sekitar 21 bulan. Pasar memperkirakan kemungkinan sekitar 91% bank sentral Amerika menaikkan bunga 0,25 poin persen pada 9 Desember. Emas tetap naik sekitar 52 dolar AS ke sekitar 3.650 dolar AS per troy ons setelah data tenaga kerja swasta Amerika di bawah perkiraan.",
+   "why_it_matters": "Selama bunga Amerika di atas 5%, asing cenderung menjual saham Indonesia dan rupiah tertekan. Data lapangan kerja Jumat malam bisa menggerakkan ini.",
+   "status": "confirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "FXStreet",
+     "title": "Gold defies 5% US Treasury yields as ADP miss lifts Bullion",
+     "url": "https://www.fxstreet.com/news/gold-defies-5-us-treasury-yields-as-adp-miss-lifts-bullion-202612021909",
+     "time": "2026-12-02, 19.09 GMT",
+     "primary": false
+    },
+    {
+     "name": "FXEmpire",
+     "title": "Gold Holds up as the Dollar's Breakout Waits for Confirmation",
+     "url": "https://www.fxempire.com/forecasts/article/gold-holds-up-as-the-dollars-breakout-waits-for-confirmation-1649138",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "IHSG-proyeksi-3des",
+   "time": "3 Des, pagi",
+   "tickers": [
+    "ENRG",
+    "MBMA",
+    "PGAS",
+    "PTRO",
+    "ASII",
+    "CTRA"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "IHSG diperkirakan mendatar 5.400 sampai 5.500",
+   "impact": {
+    "score": 0,
+    "why": "Perkiraan analis, bukan kejadian baru."
+   },
+   "headline": "Analis perkirakan IHSG mendatar di 5.400 sampai 5.500 hari ini",
+   "summary": "IHSG ditutup turun 0,76% ke 5.434,58 pada Rabu 2 Desember 2026 setelah naik empat hari. Phintraco Sekuritas memperkirakan IHSG bergerak mendatar di 5.400 sampai 5.500 pada Kamis. MNC Sekuritas melihat batas bawah 5.417 dan batas atas 5.461, dan menyebut ENRG, MBMA, serta PGAS. Mirae Asset melihat peluang window dressing (manajer dana mempercantik portofolio menjelang akhir tahun).",
+   "why_it_matters": "Batas 5.400 penting. Kalau jebol, tekanan jual bisa berlanjut. Rekomendasi sekuritas adalah pendapat mereka, bukan saran desk.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "IHSG Tertekan Rupiah dan Net Sell Asing, Cermati Proyeksi Analis untuk Kamis (3/12)",
+     "url": "https://investasi.kontan.co.id/news/ihsg-tertekan-rupiah-dan-net-sell-asing-cermati-proyeksi-analis-untuk-kamis-312",
+     "time": "2026-12-02, malam",
+     "primary": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "IHSG Bergerak Mendatar pada Perdagangan 3 Desember 2026",
+     "url": "https://www.mediakompeten.co.id/ihsg-bergerak-mendatar-desember-2026",
+     "time": "2026-12-03, pagi",
+     "primary": false
+    },
+    {
+     "name": "Kontan",
+     "title": "Cek Rekomendasi Teknikal Saham CTRA, ASII, dan PTRO untuk Perdagangan Kamis (3/12)",
+     "url": "https://investasi.kontan.co.id/news/cek-rekomendasi-teknikal-saham-ctra-asii-dan-ptro-untuk-perdagangan-kamis-312",
+     "time": "2026-12-02, malam",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "AADI-dividen-interim",
+   "time": "3 Des, pagi",
+   "tickers": [
+    "AADI"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Cum date dividen hari ini",
+   "impact": {
+    "score": 2,
+    "why": "Dividen sekitar 11% dari harga saham, tetapi harga turun sebesar itu besok."
+   },
+   "headline": "Hari ini cum date dividen interim AADI sekitar Rp1.170 per saham",
+   "summary": "Adaro Andalan Indonesia (AADI) membagikan dividen interim 500 juta dolar AS, sekitar Rp9,15 triliun. Nilainya sekitar Rp1.170 per saham, dan angka pastinya mengikuti kurs Bank Indonesia 7 Desember. Kamis 3 Desember 2026 adalah cum date (hari terakhir beli supaya dapat dividen) di pasar reguler. Ex date Jumat 4 Desember, dan dividen dibayar 11 Desember. Asing menjual bersih AADI Rp55,92 miliar pada Rabu.",
+   "why_it_matters": "Besok harga AADI biasanya turun sekitar sebesar dividen. Membeli hanya untuk dividen lalu menjual cepat jarang untung setelah biaya dan pajak.",
+   "status": "official",
+   "event_date": "2026-12-03",
+   "sources": [
+    {
+     "name": "Investor Daily",
+     "title": "Cum Dividen Kisaran Rp 1.170 per Saham",
+     "url": "https://investor.id/market/464310/cumdividen-kisaran-rp-1170-per-saham",
+     "time": "2026-12-03, pagi",
+     "primary": false
+    },
+    {
+     "name": "CNBC Indonesia",
+     "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
+     "url": "https://www.cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
+     "time": "2026-11-30, 08.04 WIB",
+     "primary": false
+    },
+    {
+     "name": "Pluang",
+     "title": "Dividen Saham AADI 2026: Cum Date & Nilai per Lot",
+     "url": "https://pluang.com/akademi/berita-analisis/dividen-saham-aadi",
+     "time": "tanggal tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "wallstreet-2des",
+   "time": "3 Des, 04.00 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Wall Street campur, Nasdaq turun 0,4%",
+   "impact": {
+    "score": 0,
+    "why": "Pergerakan campur tanpa arah jelas untuk pasar Indonesia."
+   },
+   "headline": "Wall Street campur: Dow Jones naik 0,6%, Nasdaq turun 0,4%",
+   "summary": "Pada Rabu 2 Desember 2026 Dow Jones naik 321,99 poin atau 0,6% ke 51.257,32. S&P 500 turun 2,94 poin, kurang dari 0,1%, ke 7.401,26. Nasdaq turun 111,03 poin atau 0,4% ke 24.689,01, ditahan saham Nvidia yang turun setelah pimpinannya dikritik anggota Kongres. Bunga obligasi Amerika naik mengikuti harga minyak.",
+   "why_it_matters": "Tidak ada dorongan kuat dari Amerika pagi ini. Yang lebih penting untuk kita adalah bunga Amerika di atas 5% dan dolar yang kuat.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "AP lewat Seattle Times",
+     "title": "How major US stock indexes fared Wednesday 12/2/2026",
+     "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-2-2026/",
+     "time": "2026-12-02, sore waktu New York",
+     "primary": false
+    },
+    {
+     "name": "Investrade",
+     "title": "Market Review: December 02, 2026",
+     "url": "https://investrade.com/market-review-december-02-2026/",
+     "time": "2026-12-02, sore waktu New York",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "asing-2des-sepanjang-hari",
+   "time": "2 Des, sore",
+   "tickers": [
+    "BMRI",
+    "BRPT",
+    "BRMS",
+    "TLKM",
+    "AADI",
+    "BBCA",
+    "BBRI"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Asing jual bersih Rp525 miliar",
+   "impact": {
+    "score": -1,
+    "why": "Asing berbalik menjual, terutama BMRI dan BRPT, sehari setelah membeli."
+   },
+   "impacts": {
+    "BMRI": -1,
+    "BRPT": -1,
+    "BRMS": -1,
+    "TLKM": -1,
+    "AADI": -1,
+    "BBCA": 1,
+    "BBRI": 1
+   },
+   "headline": "Asing jual bersih Rp525,23 miliar sepanjang Rabu, BMRI paling banyak dilepas",
+   "summary": "Sepanjang Rabu 2 Desember 2026 investor asing menjual lebih banyak daripada membeli, dengan selisih Rp525,23 miliar di seluruh pasar. Di pasar reguler selisihnya Rp643,76 miliar. Saham yang paling banyak dijual bersih adalah BMRI Rp272,36 miliar, BRPT Rp203,6 miliar, BRMS Rp150,26 miliar, TLKM Rp77,49 miliar, dan AADI Rp55,92 miliar. BBCA dan BBRI tetap dibeli bersih. Angka ini menggantikan angka sesi pertama Rp634,29 miliar.",
+   "why_it_matters": "BMRI sudah empat hari dijual asing dengan nilai yang makin besar. Lebih aman menunggu penjualan itu berhenti sebelum membeli BMRI atau BRPT.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Investortrust",
+     "title": "Asing Berbalik Net Sell Rp 525,23 Miliar di BEI Hari Ini, Sebaliknya Saham BBCA dan BBRI Tetap Diborong",
+     "url": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
+     "time": "2026-12-02, sore",
+     "primary": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "Investor Asing Jual BMRI Rp 272,36 Miliar 2 Desember 2026",
+     "url": "https://www.mediakompeten.co.id/investor-asing-jual-saham-bmri-2-desember-2026",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "Koran Manado",
+     "title": "Investor Asing Jual Bersih Saham Rp 643,76 Miliar",
+     "url": "https://www.koranmanado.co.id/investor-asing-jual-bersih-saham-rp-64376-miliar",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "bursa-asia-2des",
+   "time": "2 Des, sore",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Jepang dan Korea naik, Hong Kong turun",
+   "impact": {
+    "score": 0,
+    "why": "Kenaikan dipimpin saham cip, yang tidak ada di bursa Indonesia."
+   },
+   "headline": "Bursa Asia campur: Kospi naik 1,2%, Hang Seng turun 0,6%",
+   "summary": "Pada Rabu 2 Desember 2026 Nikkei Jepang naik sekitar 0,5% ke 60.632,73 dan Kospi Korea naik sekitar 1,2% ke 5.348,86, dipimpin saham cip seperti Samsung dan SK Hynix. Hang Seng Hong Kong turun sekitar 0,6% ke 22.663,35 karena khawatir soal ekonomi China dan bunga global yang naik. Angka antar sumber sedikit berbeda.",
+   "why_it_matters": "Kenaikan Asia didorong saham teknologi, jadi dampaknya ke IHSG kecil.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Squawknews",
+     "title": "Asian Markets Close: Nikkei +0.5%, Hang Seng -0.6%, Shanghai +0.4%, KOSPI +1.2%",
+     "url": "https://squawknews.com/news/1006201-asian-markets-close-nikkei-0-5-hang-seng-0-6-shanghai-0-4-kospi-1-2",
+     "time": "2026-12-02, sore",
+     "primary": false
+    },
+    {
+     "name": "AP lewat Dallas News",
+     "title": "Asian stocks are mixed after a tech-led rebound on Wall Street",
+     "url": "https://www.dallasnews.com/news/world/article/asian-stocks-mostly-rise-after-a-tech-led-rebound-22559877.php",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "KOTA-rights-issue",
+   "time": "2 Des, sore",
+   "tickers": [
+    "KOTA"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Naik 10%, harga rights issue belum ada",
+   "impact": {
+    "score": -2,
+    "why": "Rights issue sampai 100 miliar saham bisa mendilusi pemegang lama sampai sekitar 90%."
+   },
+   "headline": "KOTA naik sekitar 10% sambil menunggu harga tebus rights issue jumbo",
+   "summary": "Saham DMS Propertindo (KOTA) ditutup sekitar Rp75, naik 10,29%, pada Rabu 2 Desember 2026 menurut satu media. Rapat pemegang saham 27 November sudah menyetujui rights issue sampai 100 miliar saham, dengan dana sekitar Rp4,4 triliun untuk membeli lahan 571 hektare. Harga tebus belum diumumkan. Pemegang yang tidak ikut menebus bisa terdilusi sampai sekitar 90%.",
+   "why_it_matters": "Kenaikan harga sebelum harga tebus diumumkan berisiko. Tunggu harga tebus dan jadwalnya.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Suara",
+     "title": "IHSG Ikut Tersengat Rupiah yang Loyo, Tapi Masih di Level 5.400",
+     "url": "https://suara.com/bisnis/2026/12/02/165803/ihsg-ikut-tersengat-rupiah-yang-loyo-tapi-masih-di-level-5400",
+     "time": "2026-12-02, 16.58 WIB",
+     "primary": false
+    },
+    {
+     "name": "periskop.id",
+     "title": "DMS Propertindo (KOTA) Dapat Restu Terbitkan 100 Miliar Saham Baru",
+     "url": "https://periskop.id/pasar-modal/20261202/dms-propertindo-kota-rights-issue-100-miliar-saham-2",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "Fortune IDN",
+     "title": "10 Saham Teraktif Pagi Ini 2 Desember 2026, KOTA Teratas",
+     "url": "https://www.fortuneidn.com/market/10-saham-teraktif-pagi-ini-2-desember-2026-kota-teratas-00-k4c38-9v2mx3",
+     "time": "2026-12-02, pagi",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "minyak-hormuz-ranjau-2des",
+   "time": "2 Des, malam",
+   "tickers": [
+    "MEDC",
+    "ENRG",
+    "PGAS"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Minyak Brent melonjak ke 95 dolar",
+   "impact": {
+    "score": 1,
+    "why": "Minyak mahal menaikkan pendapatan produsen minyak, tetapi menekan rupiah."
+   },
+   "impacts": {
+    "MEDC": 1,
+    "ENRG": 1,
+    "PGAS": 1
+   },
+   "headline": "Minyak Brent naik sekitar 4,8% ke 95 dolar AS setelah tanker kena ranjau di Selat Hormuz",
+   "summary": "Harga minyak Brent naik sekitar 4,35 dolar AS atau 4,81% ke sekitar 95 dolar AS per barel pada Rabu 2 Desember 2026. WTI sekitar 87,20 dolar AS. Garda Revolusi Iran menyebut tiga kapal tanker terkena ranjau saat keluar dari Selat Hormuz pada 1 Desember. Cadangan minyak strategis Amerika ada di titik terendah sejak 1982. Harga penutupan resmi belum ditemukan, jadi angka ini perkiraan.",
+   "why_it_matters": "Saham minyak seperti MEDC dan ENRG bisa ikut naik. Tetapi impor minyak yang mahal membuat rupiah makin lemah, dan itu bisa menekan IHSG secara umum.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "PIQ Markets",
+     "title": "Brent crude rises to $95 after three tankers struck mines near Hormuz",
+     "url": "https://piqmarkets.com/story/brent-crude-rises-to-95-after-three-tankers-struck-mines-near-hormuz",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "FXEmpire",
+     "title": "Natural Gas, WTI Oil, Brent Oil Forecasts",
+     "url": "https://fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-rallies-as-three-tankers-hit-mines-in-hormuz-1648948",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    },
+    {
+     "name": "Globaleye24",
+     "title": "Oil holds near $95 as Hormuz attacks meet record-low US reserve",
+     "url": "https://globaleye24.com/news/oil-holds-near-95-as-hormuz-attacks-meet-record-low-us-reserve-4144",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "rupiah-proyeksi-3des",
+   "time": "2 Des, malam",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Rupiah diperkirakan tetap tertekan",
+   "impact": {
+    "score": -1,
+    "why": "Rupiah di rekor terlemah menekan saham pengimpor dan yang berutang dolar."
+   },
+   "headline": "Rupiah diperkirakan bergerak di Rp18.350 sampai Rp18.450 hari ini, masih tertekan",
+   "summary": "Rupiah ditutup melemah 55 poin atau 0,30% ke Rp18.425 per dolar AS pada Rabu 2 Desember 2026, rekor terlemah. Kurs acuan Bank Indonesia (JISDOR) turun ke Rp18.403. Analis Doo Financial Futures memperkirakan rupiah Kamis 3 Desember bergerak di Rp18.350 sampai Rp18.450. Penyebabnya dolar yang menguat dan bunga Amerika yang naik.",
+   "why_it_matters": "Rupiah lemah biasanya membuat asing menjual saham. Saham pengekspor batu bara dan minyak relatif lebih tahan.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Republika",
+     "title": "Rupiah Diprediksi Kembali Melemah ke Rp 18.430 per Dolar AS, Ini Pemicunya",
+     "url": "https://ekonomi.republika.co.id/berita/tpe9dq423/rupiah-diprediksi-kembali-melemah-ke-rp-18430-per-dolar-as-ini-pemicunya",
+     "time": "2026-12-02, malam",
+     "primary": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "Rupiah Melemah ke Rp 18.425 per Dolar AS, Pasar Masih Tertekan",
+     "url": "https://www.mediakompeten.co.id/rupiah-melemah-ke-rp-18425-per-dolar-as-pasar-masih-tertekan",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "IDEA-suspensi",
+   "time": "2 Des, 09.18 WIB",
+   "tickers": [
+    "IDEA"
+   ],
+   "category": "issue",
+   "scope": "company",
+   "short": "Masih disuspensi setelah naik 124%",
+   "impact": {
+    "score": -2,
+    "why": "Saham tidak bisa diperdagangkan dan kenaikan sebelumnya tanpa penjelasan."
+   },
+   "headline": "BEI hentikan perdagangan IDEA setelah harga naik 124% dalam 12 hari",
+   "summary": "Bursa menghentikan sementara perdagangan saham Idea Indonesia Akademi (IDEA) sejak sesi pertama Selasa 1 Desember 2026. Dalam 12 hari perdagangan sampai 30 November, harga IDEA naik sekitar 124% dan sembilan kali menyentuh ARA (batas naik harian). Penghentian masih berlaku per Rabu. Tanggal dibuka kembali belum diumumkan.",
+   "why_it_matters": "Saham yang disuspensi tidak bisa dijual. Kalau dibuka lagi, harga bisa turun tajam. Hindari.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Suara",
+     "title": "Harga Saham Mendadak Terbang 124 Persen dalam 12 Hari, BEI Kurung Emiten IDEA",
+     "url": "https://www.suara.com/bisnis/2026/12/02/091809/harga-saham-mendadak-terbang-124-persen-dalam-12-hari-bei-kurung-emiten-idea",
+     "time": "2026-12-02, 09.18 WIB",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
+   "id": "PACK-RUPSLB-ditunda",
+   "time": "2 Des",
+   "tickers": [
+    "PACK"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Rapat rights issue dipindah ke 8 Desember",
+   "impact": {
+    "score": -1,
+    "why": "Rights issue bisa mendilusi, dan OJK masih meminta tambahan informasi."
+   },
+   "headline": "PACK pindahkan rapat rights issue dan akuisisi Denway ke 8 Desember",
+   "summary": "Abadi Nusantara Hijau Investama (PACK) memindahkan rapat umum pemegang saham luar biasa ke Selasa 8 Desember 2026. Menurut satu media, penyebabnya OJK meminta tambahan informasi soal rencana akuisisi Denway Development Limited dan rights issue (penjualan saham baru ke pemegang saham lama). Ukuran rights issue dan harganya belum ditemukan. Berita ini belum dicek ke pengumuman resmi.",
+   "why_it_matters": "Sebelum ukuran dan harga rights issue jelas, risiko dilusi (porsi kepemilikan mengecil) sulit diukur.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-08",
+   "sources": [
+    {
+     "name": "Koran Manado",
+     "title": "PACK Tunda RUPSLB hingga 8 Desember 2026",
+     "url": "https://www.koranmanado.co.id/pack-tunda-rupslb-desember-2026",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false
+    }
+   ],
+   "date": "2026-12-03"
+  },
+  {
    "id": "AADI-dividen-interim",
    "time": "25 Nov",
    "tickers": [
@@ -764,45 +1236,6 @@
    "date": "2026-12-02"
   },
   {
-   "id": "analis-pilihan-2des",
-   "time": "1 Des, sore",
-   "tickers": [
-    "MTEL",
-    "DRMA",
-    "SMGR"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Analis jagokan MTEL, DRMA, SMGR",
-   "impact": {
-    "score": 0,
-    "why": "Pendapat sekuritas, bukan kabar perusahaan."
-   },
-   "expires": "2026-12-02",
-   "headline": "Analis: IHSG cenderung mendatar, MTEL, DRMA, dan SMGR jadi pilihan teknikal",
-   "summary": "Phintraco Sekuritas memperkirakan IHSG bergerak mendatar di 5.440 sampai 5.550 pada Rabu 2 Desember, karena sudah empat hari naik. MNC Sekuritas melihat MTEL mulai berbalik naik dan menyarankan beli saat harga turun. Kiwoom menyarankan beli DRMA kalau tembus di atas Rp950 dengan target Rp1.000. Mirae Asset melihat SMGR dalam tren naik.",
-   "why_it_matters": "Ini pendapat sekuritas. Gunakan sebagai daftar pantau, bukan alasan membeli.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Cermati Rekomendasi Teknikal Saham MTEL, DRMA, dan SMGR untuk Perdagangan Rabu (2/12)",
-     "url": "https://investasi.kontan.co.id/news/cermati-rekomendasi-teknikal-saham-mtel-drma-dan-smgr-untuk-perdagangan-rabu-212",
-     "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "Journalarta",
-     "title": "Prediksi IHSG Besok 2 Desember: Rentang 5.440\u20135.550",
-     "url": "https://journalarta.com/news/2026/12/01/prediksi-ihsg-besok-2-desember-2026-sideways-di-5-440-5-550/",
-     "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-02"
-  },
-  {
    "id": "komoditas-1des",
    "time": "1 Des, siang",
    "tickers": [
@@ -1184,232 +1617,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "asing-30nov-sepanjang-hari",
-   "time": "30 Nov",
-   "tickers": [
-    "BRMS",
-    "BRPT",
-    "BBRI",
-    "TLKM",
-    "BBNI"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing jual bersih, BRMS dan BRPT dilepas",
-   "impact": {
-    "score": -1,
-    "why": "Asing berbalik menjual di penutupan karena perubahan indeks MSCI."
-   },
-   "impacts": {
-    "BRMS": -1,
-    "BRPT": -1,
-    "BBRI": -1,
-    "TLKM": 1,
-    "BBNI": 1
-   },
-   "headline": "Asing berbalik jual bersih sepanjang Senin, BRMS dan BRPT paling banyak dilepas",
-   "summary": "Sesi pertama Senin 30 November asing masih beli bersih Rp243,17 miliar. Tetapi sepanjang hari asing berbalik jual bersih sekitar Rp151,91 miliar di pasar reguler. Saham yang paling banyak dijual asing adalah BRMS sekitar Rp501,6 miliar, BRPT sekitar Rp402,59 miliar, dan BBRI sekitar Rp137,6 miliar. Yang paling banyak dibeli asing antara lain TLKM sekitar Rp99,8 miliar dan BBNI sekitar Rp96,2 miliar. Angka di seluruh pasar disebut jual bersih Rp824,2 miliar, tetapi baru satu sumber yang kurang kuat yang menulisnya.",
-   "why_it_matters": "Penjualan besar ini terjadi karena dana indeks MSCI menyesuaikan isi portofolio, dan seharusnya sudah selesai. Lihat apakah asing kembali membeli mulai Selasa.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investortrust",
-     "title": "Pemodal Asing Berbalik Net Sell Saham Rp 151,91 Miliar, Saham BRMS dan BRPT Mendominasi",
-     "url": "https://investortrust.id/market/124113/pemodal-asing-berbalik-net-sell-saham-rp-151-91-miliar-saham-brms-dan-brpt-mendominasi",
-     "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "Periskop",
-     "title": "Asing Jual Bersih Sekitar Rp147,35 Miliar Hari Ini, Bumi Resources Minerals (BRMS) Dilepas",
-     "url": "https://periskop.id/pasar-modal/20261130/asing-jual-bersih-rp147-35-miliar-brms",
-     "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
-   "id": "MSCI-rebalancing-30nov",
-   "time": "30 Nov",
-   "tickers": [
-    "BRPT",
-    "BRMS",
-    "AVIA",
-    "CTRA",
-    "MTEL",
-    "EMTK",
-    "JSMR",
-    "RAJA",
-    "WIFI"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "Perubahan indeks MSCI berlaku hari ini",
-   "impact": {
-    "score": -1,
-    "why": "Penjualan paksa oleh dana indeks sudah dijalankan di penutupan Senin."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "BRMS": -1,
-    "RAJA": -1,
-    "WIFI": 0,
-    "AVIA": -1,
-    "CTRA": -1,
-    "MTEL": -1,
-    "EMTK": -1,
-    "JSMR": -1
-   },
-   "headline": "Perubahan indeks MSCI berlaku Selasa 1 Desember, sembilan saham Indonesia terkena",
-   "summary": "Mulai Selasa 1 Desember 2026 BRPT dan BRMS keluar dari indeks utama MSCI, dan BRMS pindah ke indeks saham kecil. Tujuh saham keluar dari indeks saham kecil MSCI: AVIA, CTRA, MTEL, EMTK, JSMR, RAJA, dan WIFI. Samuel Sekuritas memperkirakan dana asing yang keluar sekitar 193 juta sampai 231 juta dolar AS. RHB memperkirakan sekitar Rp1,2 triliun dan menilai dampaknya terbatas. Penjualannya terjadi di penutupan Senin.",
-   "why_it_matters": "Tekanan jual dari dana indeks seharusnya sudah selesai. Mulai hari ini saham-saham ini bergerak karena kabarnya sendiri.",
-   "status": "confirmed",
-   "event_date": "2026-12-01",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Rebalancing MSCI Berlaku Hari Ini (1/12), Cermati Prospek Kinerja Emiten Terdampak",
-     "url": "https://investasi.kontan.co.id/news/rebalancing-msci-berlaku-hari-ini-112-cermati-prospek-kinerja-emiten-terdampak",
-     "time": "2026-12-01, pagi",
-     "primary": false
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "Rebalancing MSCI Efektif Selasa (1/12), Waspada Outflow Asing Ditaksir hingga US$231 Juta",
-     "url": "https://market.bisnis.com/read/20261130/7/2025414/rebalancing-msci-efektif-selasa-112-waspada-outflow-asing-ditaksir-hingga-us231-juta",
-     "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Hasil Rebalancing MSCI Efektif 1 Desember 2026, Cermati Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261130003714-17-789538/hasil-rebalancing-msci-efektif-1-desember-2026-cermati-saham-ini",
-     "time": "2026-11-30, 00.37 WIB",
-     "primary": false
-    }
-   ],
-   "expires": "2026-12-02",
-   "date": "2026-12-01"
-  },
-  {
-   "id": "minyak-november-turun",
-   "time": "30 Nov",
-   "tickers": [
-    "MEDC",
-    "ENRG",
-    "GIAA"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Minyak turun hampir 20% di November",
-   "impact": {
-    "score": -1,
-    "why": "Harga minyak yang jatuh menekan laba produsen minyak dan gas, tetapi meringankan maskapai."
-   },
-   "impacts": {
-    "MEDC": -1,
-    "ENRG": -1,
-    "GIAA": 1
-   },
-   "headline": "Harga minyak turun hampir 20% sepanjang November, OPEC+ belum sepakat produksi 2027",
-   "summary": "Senin 30 November harga minyak Brent sekitar 94,75 sampai 96 dolar AS per barel dan WTI sekitar 83,60 sampai 84,14 dolar AS. Sepanjang November minyak turun sekitar 19% sampai 20%, penurunan bulanan pertama sejak Juni. Kelompok negara produsen minyak OPEC+ dalam rapat 29 November belum menetapkan jatah produksi 2027. Serangan kapal tanker di sekitar Selat Hormuz masih terjadi.",
-   "why_it_matters": "Untuk saham minyak seperti MEDC dan ENRG ini kabar kurang baik. Untuk maskapai seperti GIAA biaya bahan bakar jadi lebih ringan.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Fortune",
-     "title": "Current price of oil as of November 30, 2026",
-     "url": "https://fortune.com/article/price-of-oil-11-30-2026/",
-     "time": "2026-11-30, pagi waktu New York",
-     "primary": false
-    },
-    {
-     "name": "Energy News",
-     "title": "Brent falls to $95.44 ahead of OPEC+ meeting on 2027 output",
-     "url": "https://energynews.pro/en/brent-falls-to-9544-ahead-of-opec-meeting-on-2027-output",
-     "time": "2026-11-30",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
-   "id": "logam-emas-tembaga-rebound",
-   "time": "30 Nov",
-   "tickers": [
-    "AMMN",
-    "MDKA",
-    "ANTM",
-    "BRMS"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Emas dan tembaga masih naik",
-   "impact": {
-    "score": 1,
-    "why": "Harga logam yang pulih membantu saham tambang emas dan tembaga."
-   },
-   "headline": "Emas dan tembaga masih naik Senin, saham AMMN dan MDKA ikut menguat",
-   "summary": "Senin 30 November harga emas dunia naik sekitar 0,7% ke sekitar 3.676 dolar AS per ons, dan tembaga di bursa London naik sekitar 3,3% ke sekitar 12.276 dolar AS per ton. Sumber lain menulis tembaga justru turun ke 12.094 dolar AS, jadi arah tembaga belum pasti. Sepanjang November tembaga turun sekitar 14%. AMMN dan MDKA naik kuat di Bursa Efek Indonesia hari Senin.",
-   "why_it_matters": "Saham emas dan tembaga sedang pulih, tetapi November masih berat untuk logam. Kenaikan bisa berbalik kalau dolar terus menguat.",
-   "status": "unconfirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "ABC News",
-     "title": "Household spending slows as budgets feel pain of five rate rises \u2014 as it happened",
-     "url": "https://www.abc.net.au/news/2026-11-30/asx-markets-business-live-news/107440418",
-     "time": "2026-11-30, sore waktu Sydney",
-     "primary": false
-    },
-    {
-     "name": "Longbridge",
-     "title": "Commodities Slump Across the Board in November",
-     "url": "https://longbridge.com/en/news/307257823",
-     "time": "2026-11-30",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
-   "id": "bursa-asia-30nov",
-   "time": "30 Nov",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Bursa Asia melonjak, Kospi naik 6%",
-   "impact": {
-    "score": 1,
-    "why": "Bursa tetangga naik kuat setelah saham teknologi pulih."
-   },
-   "headline": "Bursa Asia melonjak Senin, Kospi naik 6,21% dan Nikkei tembus 60.000",
-   "summary": "Senin 30 November indeks Kospi Korea Selatan naik 6,21% ke 5.221,17 setelah pemerintah memperbesar dana penyangga pasar saham. Nikkei Jepang naik 2,32% ke 60.070,75. Shanghai naik 1,89% dan Hang Seng naik 0,92%. Data pabrik China (PMI manufaktur) November naik tipis ke 49,4, masih di bawah 50 yang berarti sektor pabrik masih menyusut.",
-   "why_it_matters": "Suasana di Asia membaik. Tetapi China yang masih lemah menahan harga batu bara dan nikel.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "NewsBreak (TradingKey)",
-     "title": "Japan and South Korea Stocks Surge Broadly as Kospi Closes Up Over 6%",
-     "url": "https://www.newsbreak.com/tradingkey-331884976/5037753474323-japan-and-south-korea-stocks-surge-broadly-as-kospi-closes-up-over-6-sk-hynix-jumps-over-11-kioxia-gains-over-12",
-     "time": "2026-11-30",
-     "primary": false
-    },
-    {
-     "name": "Saxo",
-     "title": "Asia Market Quick Take 30 November 2026",
-     "url": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take-30-november-2026-30112026",
-     "time": "2026-11-30",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
    "id": "ENRG-naik-tanpa-berita",
    "time": "30 Nov",
    "tickers": [
@@ -1490,45 +1697,6 @@
      "title": "Simak Prospek Kinerja dan Rekomendasi Saham Emiten Baja yang Mulai Pulih",
      "url": "https://investasi.kontan.co.id/news/simak-prospek-kinerja-dan-rekomendasi-saham-emiten-baja-yang-mulai-pulih",
      "time": "2026-12-01 11:47 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
-   "id": "analis-pilihan-1des",
-   "time": "30 Nov",
-   "tickers": [
-    "AMMN",
-    "BMRI",
-    "ADRO",
-    "ANTM"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Pilihan analis: AMMN, BMRI, ADRO",
-   "impact": {
-    "score": 0,
-    "why": "Rekomendasi analis hanya pendapat, bukan kabar perusahaan."
-   },
-   "headline": "Analis perkirakan IHSG Selasa bergerak campur dengan kecenderungan naik",
-   "summary": "Untuk Selasa 1 Desember, Kiwoom Sekuritas memperkirakan IHSG bergerak di antara 5.330 dan 5.480, campur dengan kecenderungan naik. Analis lain melihat IHSG rawan turun jangka pendek dengan batas bawah 5.302 dan batas atas 5.455. Kiwoom memilih AMMN (batas bawah 3.380, batas atas 3.800), BMRI (3.970 dan 4.370), dan ADRO dengan strategi beli kalau menembus 2.560. Mirae Asset menyarankan tambah ANTM dengan target pertama Rp2.730. Analis juga mencatat volume transaksi mulai turun.",
-   "why_it_matters": "Batas bawah sekitar 5.300 dan batas atas sekitar 5.450 sampai 5.480 adalah area yang dipantau banyak pelaku pasar hari ini.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Menguat 1,05%, Simak Prediksi dan Rekomendasi Saham untuk Selasa (1/12)",
-     "url": "https://investasi.kontan.co.id/news/ihsg-menguat-105-simak-prediksi-dan-rekomendasi-saham-untuk-selasa-112",
-     "time": "2026-11-30, malam",
-     "primary": false
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "Kode Keras Saham Tambang ANTM & AMMN Cs Hadapi Harga Komoditas 2027",
-     "url": "https://market.bisnis.com/read/20261130/189/2025610/kode-keras-saham-tambang-antm-ammn-cs-hadapi-harga-komoditas-2027",
-     "time": "2026-11-30",
      "primary": false
     }
    ],
@@ -1721,52 +1889,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "IHSG-tutup-1des",
-   "time": "16.04 WIB",
-   "tickers": [
-    "BBCA",
-    "TLKM",
-    "BMRI",
-    "ENRG"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "IHSG naik 1,52% ke 5.476",
-   "impact": {
-    "score": 1,
-    "why": "Pasar naik empat hari berturut-turut dan ditutup di titik tertinggi hari ini."
-   },
-   "headline": "IHSG naik 1,52% ke 5.476, hari keempat naik berturut-turut",
-   "summary": "IHSG ditutup di 5.476,18 pada Selasa 1 Desember 2026, naik 81,88 poin atau 1,52%. Indeks ditutup di titik tertinggi hari ini, setelah sempat turun ke 5.377,68. Sebanyak 448 saham naik dan 207 turun, dengan nilai transaksi sekitar Rp10,2 triliun sampai Rp11,4 triliun. Sepuluh dari sebelas sektor naik, dipimpin industri, infrastruktur, dan energi, sedangkan kesehatan turun 0,48%. BBCA dan TLKM paling mendorong kenaikan, sedangkan BMRI dan ENRG termasuk yang paling menahan.",
-   "why_it_matters": "Suasana pasar sedang membaik. Tetapi IHSG sudah di batas atas perkiraan analis (5.480), jadi ambil untung bisa datang kapan saja.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "IHSG Ditutup Menguat 1,52% ke Level 5.476,18",
-     "url": "https://www.cnbcindonesia.com/market/20261201155556-17-790178/ihsg-ditutup-menguat-152-ke-level-547618",
-     "time": "2026-12-01 16:04 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "IHSG Menguat 1,52% ke 5.476 pada Selasa (1/12), MBMA, EMTK, INCO Top Gainers LQ45",
-     "url": "https://investasi.kontan.co.id/news/ihsg-menguat-152-ke-5476-pada-selasa-112-mbma-emtk-inco-top-gainers-lq45",
-     "time": "2026-12-01 16:07 WIB",
-     "primary": false
-    },
-    {
-     "name": "iNews",
-     "title": "IHSG Hari Ini Ditutup Melesat ke 5.476, DOID-TFCO Pimpin Top Gainers",
-     "url": "https://www.inews.id/finance/keuangan/ihsg-hari-ini-ditutup-melesat-ke-5476-doid-tfco-pimpin-top-gainers",
-     "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
    "id": "PPGL-ARB-investor-batal",
    "time": "15.40 WIB",
    "tickers": [
@@ -1803,47 +1925,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "rupiah-1des",
-   "time": "15.07 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rupiah menguat ke Rp18.370",
-   "impact": {
-    "score": 1,
-    "why": "Rupiah pulih dari rekor terlemah, sedikit mengurangi tekanan jual asing."
-   },
-   "headline": "Rupiah menguat 0,13% ke Rp18.370, terkuat di Asia hari ini",
-   "summary": "Rupiah ditutup di Rp18.370 per dolar AS pada Selasa 1 Desember, menguat 0,13% dari Rp18.394 hari Senin. Hari Senin rupiah mencatat penutupan terlemah sepanjang sejarah. Analis DOO Financial Futures menyebut data perdagangan yang lebih baik dari perkiraan, inflasi yang melandai, dan dolar AS yang turun sebagai alasannya. Rupiah menjadi mata uang Asia terkuat hari ini.",
-   "why_it_matters": "Rupiah yang stabil membuat asing lebih mau membeli saham Indonesia. Tetapi rupiah masih dekat rekor terlemah.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Rupiah Rebound, Ditutup Menguat ke Rp 18.370 Per Dolar AS Hari Ini (1/12)",
-     "url": "https://investasi.kontan.co.id/news/rupiah-rebound-ditutup-menguat-ke-rp-18370-per-dolar-as-hari-ini-112",
-     "time": "2026-12-01 15:07 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNN Indonesia",
-     "title": "Rupiah Bangkit ke Rp18.370 per Dolar AS Selasa Sore",
-     "url": "https://www.cnnindonesia.com/ekonomi/20261201161545-78-1433737/rupiah-bangkit-ke-rp18370-per-dolar-as-selasa-sore",
-     "time": "2026-12-01 16:20 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Nilai Tukar Rupiah Ditutup Rp18.360 per Dolar AS 1 Desember 2026",
-     "url": "https://www.cnbcindonesia.com/market/20261201150402-17-790155/nilai-tukar-rupiah-ditutup-rp18360-per-dolar-as-1-desember-2026",
-     "time": "2026-12-01 15.04 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
    "id": "BUAT-IPO-harga",
    "time": "14.44 WIB",
    "tickers": [
@@ -1867,64 +1948,6 @@
      "title": "Bumi Atsiri Prima (BUAT) Patok Harga IPO Rp168 per Saham",
      "url": "https://www.idxchannel.com/market-news/bumi-atsiri-prima-buat-patok-harga-ipo-rp168-per-saham",
      "time": "2026-12-01 14:44 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
-   "id": "asing-1des-sesi1",
-   "time": "13.08 WIB",
-   "tickers": [
-    "BRPT",
-    "BMRI",
-    "BUMI",
-    "BBCA",
-    "TLKM"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing hampir seimbang, BRPT tetap dilepas",
-   "impact": {
-    "score": 0,
-    "why": "Asing beli bersih kecil di sesi pertama, tidak mengubah arah pasar."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "BBCA": 1
-   },
-   "headline": "Asing beli bersih tipis Rp18,73 miliar di sesi pertama, BRPT masih dijual",
-   "summary": "Di sesi pertama Selasa 1 Desember asing membeli Rp2,19 triliun dan menjual Rp2,17 triliun, jadi beli bersih Rp18,73 miliar. Saham yang paling banyak dibeli asing adalah BBCA (Rp232,33 miliar) dan TLKM (Rp42,89 miliar). Yang paling banyak dijual adalah BRPT (Rp79,28 miliar), MDKA (Rp50,88 miliar), BMRI (Rp34,99 miliar), dan BUMI (Rp31,59 miliar). Angka ini nilai beli dan jual, belum tentu bersih. Angka sepanjang hari belum terbit. Media lain menulis angka berbeda, tetapi angka mereka sama persis dengan angka hari Senin, jadi kemungkinan salah tanggal.",
-   "why_it_matters": "Penjualan besar asing seperti hari Senin tidak berlanjut. Tetapi BRPT tetap dilepas asing sehari setelah keluar dari indeks MSCI.",
-   "status": "unconfirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "IHSG Menguat di Sesi I, Tapi Asing Lepas 10 Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261201130552-17-790086/ihsg-menguat-di-sesi-i-tapi-asing-lepas-10-saham-ini",
-     "time": "2026-12-01 13:08 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Dana Asing Masuk Rp18,73 M di Sesi I, Asing Borong 10 Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261201125911-17-790080/dana-asing-masuk-rp1873-m-di-sesi-i-asing-borong-10-saham-ini",
-     "time": "2026-12-01 13:03 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "Asing Borong Saham BBCA, BMRI, BBNI Tapi Banyak Jual Saham BBRI Sesi I Selasa (1/12)",
-     "url": "https://keuangan.kontan.co.id/news/asing-borong-saham-bbca-bmri-bbni-tapi-banyak-jual-saham-bbri-sesi-i-selasa-112",
-     "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "IHSG Naik ke 5.438, Asing Net Sell Rp 824 T dan Saham BUMI Ramai Ditransaksikan",
-     "url": "https://katadata.co.id/finansial/bursa/6b0e616fd8385/ihsg-naik-ke-5438-asing-net-sell-rp-824-t-dan-saham-bumi-ramai-ditransaksikan",
-     "time": "2026-12-01, jam tidak terbaca",
      "primary": false
     }
    ],
@@ -2231,40 +2254,6 @@
      "title": "Saham MTEL Terus Tertekan, Kini Gelontorkan Rp500 Miliar untuk Buyback",
      "url": "https://www.suara.com/bisnis/2026/12/01/082317/saham-mtel-terus-tertekan-kini-gelontorkan-rp500-miliar-untuk-buyback",
      "time": "2026-12-01 08.23 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
-   "id": "wallstreet-30nov",
-   "time": "05.00 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Wall Street naik, saham teknologi pulih",
-   "impact": {
-    "score": 1,
-    "why": "Suasana pasar dunia membaik setelah November yang berat."
-   },
-   "headline": "Wall Street naik di hari terakhir November, saham teknologi dan AI pulih",
-   "summary": "Senin 30 November waktu Amerika, indeks S&P 500 naik 0,65% ke 7.344,73, Nasdaq naik 1,45%, dan Dow Jones naik tipis sekitar 0,1%. Saham Alphabet naik 7,35%. Meski begitu, sepanjang November S&P 500 turun sekitar 3,1% dan Nasdaq turun hampir 4%, November terburuk sejak 2008. Pasar hampir pasti memperkirakan bank sentral Amerika menaikkan bunga 0,25 poin persen pada 9 Desember.",
-   "why_it_matters": "Pasar dunia yang membaik membantu IHSG, tetapi bunga Amerika yang naik dan dolar yang kuat tetap menekan rupiah.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Motley Fool",
-     "title": "Stock Market Today, Nov. 30: AI Stocks Rebound, but S&P 500 and Nasdaq Post Worst November Since 2008",
-     "url": "https://www.fool.com/coverage/stock-market-today/2026/11/30/stock-market-today-nov-30-ai-stocks-rebound-but-s-and-p-500-and-nasdaq-post-worst-november-since-2008/",
-     "time": "2026-11-30, sore waktu New York",
-     "primary": false
-    },
-    {
-     "name": "Yahoo Finance",
-     "title": "Stock market today: Dow, S&P 500, Nasdaq rally to cap volatile month",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html",
-     "time": "2026-11-30, waktu New York",
      "primary": false
     }
    ],
@@ -3670,10 +3659,8 @@
   "ASBI": "Asuransi Bintang",
   "ASGR": "Astra Graphia",
   "ASII": "Astra International",
-  "AVIA": "Avia Avian",
   "BAIK": "Bersama Mencapai Puncak",
   "BBCA": "Bank Central Asia",
-  "BBNI": "Bank Negara Indonesia (Persero)",
   "BBRI": "Bank Rakyat Indonesia (Persero)",
   "BLES": "Superior Prima Sukses",
   "BMAS": "Bank Kasikorn Indonesia",
@@ -3694,10 +3681,8 @@
   "CTRA": "Ciputra Development",
   "CUAN": "Petrindo Jaya Kreasi",
   "DOID": "BUMA Internasional Grup",
-  "DRMA": "Dharma Polimetal",
   "DSSA": "Dian Swastatika Sentosa",
   "EDGE": "Indointernet",
-  "EMTK": "Elang Mahkota Teknologi",
   "ENRG": "Energi Mega Persada",
   "ERAA": "Erajaya Swasembada",
   "EXCL": "XLSMART Telecom Sejahtera",
@@ -3716,27 +3701,29 @@
   "ISAP": "Isra Presisi Indonesia",
   "ITMG": "Indo Tambangraya Megah",
   "JELI": "Niramas Utama",
-  "JSMR": "Jasa Marga",
   "KLBF": "Kalbe Farma",
   "KONI": "Perdana Bangun Pusaka",
   "KOTA": "DMS Propertindo",
   "KRAS": "Krakatau Steel (Persero)",
   "MAPI": "Mitra Adiperkasa",
   "MAYA": "Bank Mayapada Internasional",
+  "MBMA": "Merdeka Battery Materials",
   "MDKA": "Merdeka Copper Gold",
   "MEDC": "Medco Energi Internasional",
   "MLBI": "Multi Bintang Indonesia",
   "MORA": "Ekamas Mora Republik",
   "MTEL": "Dayamitra Telekomunikasi",
   "NFCX": "NFC Indonesia",
+  "PACK": "Abadi Nusantara Hijau Investama",
   "PART": "Cipta Perdana Lancar",
+  "PGAS": "Perusahaan Gas Negara (Persero)",
   "PKPK": "Paragon Karya Perkasa",
   "PPGL": "Prima Globalindo Logistik",
   "PRDA": "Prodia Widyahusada",
   "PRDL": "Prodia Diagnostic Line",
   "PTBA": "Bukit Asam (Persero)",
   "PTPP": "PP (Persero)",
-  "RAJA": "Rukun Raharja",
+  "PTRO": "Petrosea",
   "RANC": "Supra Boga Lestari",
   "RANS": "Rans Entertainmen Indonesia",
   "RUNS": "Global Sukses Solusi",
@@ -3760,7 +3747,6 @@
   "ULTJ": "Ultrajaya Milk Industry & Trading Company",
   "UNTR": "United Tractors",
   "VAST": "Vastland Indonesia",
-  "VICI": "Victoria Care Indonesia",
-  "WIFI": "Solusi Sinergi Digital"
+  "VICI": "Victoria Care Indonesia"
  }
 }
