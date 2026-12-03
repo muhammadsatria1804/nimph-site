@@ -954,7 +954,8 @@ async function renderDoc() {
     const today = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 10);
     doc.innerHTML = cur.date >= today
       ? `<div class="empty"><strong>Belum ada data.</strong><br>${label} untuk ${f.long}, ${f.label} belum dibuat. ${when}.</div>`
-      : `<div class="empty"><strong>Tidak ada data.</strong><br>${label} tidak dibuat pada ${f.long}, ${f.label}.</div>`;
+      : `<div class="empty"><strong>${day.missing?.[cur.shift] ? "Laporan ini gagal dibuat." : "Tidak ada data."}</strong><br>${day.missing?.[cur.shift] ? esc(day.missing[cur.shift]) + " Penilaian prediksi lama hari itu tetap berjalan dan tercatat di Rapor." : `${label} tidak dibuat pada ${f.long}, ${f.label}.`}` +
+        `<div class="ctas" style="justify-content:center;margin-top:14px"><a class="btn sm" href="#rapor">Lihat Rapor</a><a class="btn sm" href="#${index[0].date}-${pickShift(index[0])}">Laporan terbaru</a></div></div>`;
     return;
   }
   try {
@@ -2232,7 +2233,7 @@ function ornaments() {
 ornaments();
 
 // GitHub Pages lets browsers keep the page for 10 minutes: if a newer page is out, load it (once per version).
-const PAGE_VERSION = "a8237acb45aa";
+const PAGE_VERSION = "7c05184d6cbc";
 async function checkPage() {
   try {
     const v = (await (await fetch("data/page.json", { cache: "no-store" })).json()).version;

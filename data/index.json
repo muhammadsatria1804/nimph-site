@@ -27,6 +27,9 @@
     "demo": false,
     "brief": "data/2026-12-02-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 09.14: kuota Claude habis, reset jam 11:10am, setelah 2 kali percobaan."
   }
  },
  {
@@ -82,6 +85,9 @@
     "demo": false,
     "brief": "data/2026-11-26-evening.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 08.52: kuota Claude habis, setelah 2 kali percobaan."
   }
  },
  {
@@ -92,6 +98,9 @@
     "demo": false,
     "brief": "data/2026-11-25-evening.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 10.36: kuota Claude habis, setelah 2 kali percobaan."
   }
  },
  {
@@ -102,6 +111,9 @@
     "demo": false,
     "brief": "data/2026-11-23-evening.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti: laporan tidak sempat dibuat."
   }
  },
  {
@@ -127,6 +139,9 @@
     "demo": false,
     "brief": "data/2026-11-19-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 09.27: kuota Claude habis, reset jam 11:10am, setelah 2 kali percobaan."
   }
  },
  {
@@ -241,6 +256,9 @@
     "demo": false,
     "brief": "data/2026-11-11-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 10.01: kuota Claude habis, reset jam 11:10am, setelah 2 kali percobaan."
   }
  },
  {
@@ -276,6 +294,9 @@
     "demo": false,
     "brief": "data/2026-11-09-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 09.41: login Claude expired, perlu login ulang, setelah 2 kali percobaan."
   }
  },
  {
@@ -296,6 +317,9 @@
     "demo": false,
     "brief": "data/2026-11-06-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 09.59: laporan tidak sempat dibuat, setelah 2 kali percobaan."
   }
  },
  {
@@ -413,6 +437,9 @@
     "file": "data/2026-10-29-premarket.md",
     "demo": false
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti: laporan tidak sempat dibuat."
   }
  },
  {
@@ -426,6 +453,9 @@
     "file": "data/2026-10-28-premarket.md",
     "demo": false
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti: Mac offline atau tertidur, koneksi putus."
   }
  },
  {
@@ -439,6 +469,9 @@
     "file": "data/2026-10-27-premarket.md",
     "demo": false
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti: laporan tidak sempat dibuat."
   }
  },
  {
@@ -452,6 +485,9 @@
     "file": "data/2026-10-26-premarket.md",
     "demo": false
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti: kuota Claude habis, reset jam 11:10am."
   }
  },
  {
