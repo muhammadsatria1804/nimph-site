@@ -1,7 +1,27 @@
 [
  {
+  "date": "2026-12-04",
+  "shifts": {
+   "evening": {
+    "file": "data/2026-12-04-evening.md",
+    "demo": false,
+    "brief": "data/2026-12-04-evening.brief.md"
+   },
+   "premarket": {
+    "file": "data/2026-12-04-premarket.md",
+    "demo": false,
+    "brief": "data/2026-12-04-premarket.brief.md"
+   }
+  }
+ },
+ {
   "date": "2026-12-03",
   "shifts": {
+   "evening": {
+    "file": "data/2026-12-03-evening.md",
+    "demo": false,
+    "brief": "data/2026-12-03-evening.brief.md"
+   },
    "premarket": {
     "file": "data/2026-12-03-premarket.md",
     "demo": false,
