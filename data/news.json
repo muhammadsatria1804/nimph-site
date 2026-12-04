@@ -249,43 +249,6 @@
    "date": "2026-12-04"
   },
   {
-   "id": "BUMI-naik-3des",
-   "time": "3 Des, sore",
-   "tickers": [
-    "BUMI"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "Naik 2,72% ke Rp151",
-   "impact": {
-    "score": 0,
-    "why": "Kenaikan harga tanpa berita perusahaan baru; batu bara mahal jadi pendorongnya."
-   },
-   "headline": "BUMI naik 2,72% ke Rp151, masuk tiga saham LQ45 yang paling naik",
-   "summary": "BUMI ditutup di Rp151 pada Kamis 3 Desember 2026, naik 2,72% dari Rp147. BUMI masuk tiga saham LQ45 (45 saham besar paling likuid) yang paling naik hari itu, bersama AMMN dan GOTO. Dalam sebulan sahamnya naik sekitar 28%. Tidak ada pengumuman perusahaan baru.",
-   "why_it_matters": "BUMI sedang naik bersama harga batu bara. Laba sembilan bulan pertama 2026 naik 405%, tetapi jangan mengejar kalau dibuka melonjak.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Turun Lagi ke Posisi 5.413 pada Kamis (3/12), Ada Net Buy Asing di Saham Ini",
-     "url": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-ke-posisi-5413-pada-kamis-312-ada-net-buy-asing-di-saham-ini",
-     "time": "2026-12-03, sore",
-     "primary": false
-    },
-    {
-     "name": "Journalarta",
-     "title": "Saham BUMI Menguat 2,72% pada Kamis: Sinyal & Level Kunci",
-     "url": "https://journalarta.com/news/2026/12/04/saham-bumi-menguat-272-pada-kamis-naik-28-dalam-sebulan/",
-     "time": "2026-12-04, pagi",
-     "primary": false
-    }
-   ],
-   "expires": "2026-12-04",
-   "date": "2026-12-04"
-  },
-  {
    "id": "rupiah-proyeksi-4des",
    "time": "3 Des, malam",
    "tickers": [],
@@ -843,88 +806,6 @@
    "date": "2026-12-03"
   },
   {
-   "id": "IHSG-proyeksi-3des",
-   "time": "3 Des, pagi",
-   "tickers": [
-    "ENRG",
-    "MBMA",
-    "PGAS",
-    "PTRO",
-    "ASII",
-    "CTRA"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "IHSG diperkirakan mendatar 5.400 sampai 5.500",
-   "impact": {
-    "score": 0,
-    "why": "Perkiraan analis, bukan kejadian baru."
-   },
-   "headline": "Analis perkirakan IHSG mendatar di 5.400 sampai 5.500 hari ini",
-   "summary": "IHSG ditutup turun 0,76% ke 5.434,58 pada Rabu 2 Desember 2026 setelah naik empat hari. Phintraco Sekuritas memperkirakan IHSG bergerak mendatar di 5.400 sampai 5.500 pada Kamis. MNC Sekuritas melihat batas bawah 5.417 dan batas atas 5.461, dan menyebut ENRG, MBMA, serta PGAS. Mirae Asset melihat peluang window dressing (manajer dana mempercantik portofolio menjelang akhir tahun).",
-   "why_it_matters": "Batas 5.400 penting. Kalau jebol, tekanan jual bisa berlanjut. Rekomendasi sekuritas adalah pendapat mereka, bukan saran desk.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Tertekan Rupiah dan Net Sell Asing, Cermati Proyeksi Analis untuk Kamis (3/12)",
-     "url": "https://investasi.kontan.co.id/news/ihsg-tertekan-rupiah-dan-net-sell-asing-cermati-proyeksi-analis-untuk-kamis-312",
-     "time": "2026-12-02, malam",
-     "primary": false
-    },
-    {
-     "name": "Media Kompeten",
-     "title": "IHSG Bergerak Mendatar pada Perdagangan 3 Desember 2026",
-     "url": "https://www.mediakompeten.co.id/ihsg-bergerak-mendatar-desember-2026",
-     "time": "2026-12-03, pagi",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "Cek Rekomendasi Teknikal Saham CTRA, ASII, dan PTRO untuk Perdagangan Kamis (3/12)",
-     "url": "https://investasi.kontan.co.id/news/cek-rekomendasi-teknikal-saham-ctra-asii-dan-ptro-untuk-perdagangan-kamis-312",
-     "time": "2026-12-02, malam",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "wallstreet-2des",
-   "time": "3 Des, 04.00 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Wall Street campur, Nasdaq turun 0,4%",
-   "impact": {
-    "score": 0,
-    "why": "Pergerakan campur tanpa arah jelas untuk pasar Indonesia."
-   },
-   "headline": "Wall Street campur: Dow Jones naik 0,6%, Nasdaq turun 0,4%",
-   "summary": "Pada Rabu 2 Desember 2026 Dow Jones naik 321,99 poin atau 0,6% ke 51.257,32. S&P 500 turun 2,94 poin, kurang dari 0,1%, ke 7.401,26. Nasdaq turun 111,03 poin atau 0,4% ke 24.689,01, ditahan saham Nvidia yang turun setelah pimpinannya dikritik anggota Kongres. Bunga obligasi Amerika naik mengikuti harga minyak.",
-   "why_it_matters": "Tidak ada dorongan kuat dari Amerika pagi ini. Yang lebih penting untuk kita adalah bunga Amerika di atas 5% dan dolar yang kuat.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "AP lewat Seattle Times",
-     "title": "How major US stock indexes fared Wednesday 12/2/2026",
-     "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-wednesday-12-2-2026/",
-     "time": "2026-12-02, sore waktu New York",
-     "primary": false
-    },
-    {
-     "name": "Investrade",
-     "title": "Market Review: December 02, 2026",
-     "url": "https://investrade.com/market-review-december-02-2026/",
-     "time": "2026-12-02, sore waktu New York",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
    "id": "AALI-buyback-des2026",
    "time": "3 Des",
    "tickers": [
@@ -1032,98 +913,6 @@
    "date": "2026-12-03"
   },
   {
-   "id": "asing-2des-sepanjang-hari",
-   "time": "2 Des, sore",
-   "tickers": [
-    "BMRI",
-    "BRPT",
-    "BRMS",
-    "TLKM",
-    "AADI",
-    "BBCA",
-    "BBRI"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing jual bersih Rp525 miliar",
-   "impact": {
-    "score": -1,
-    "why": "Asing berbalik menjual, terutama BMRI dan BRPT, sehari setelah membeli."
-   },
-   "impacts": {
-    "BMRI": -1,
-    "BRPT": -1,
-    "BRMS": -1,
-    "TLKM": -1,
-    "AADI": -1,
-    "BBCA": 1,
-    "BBRI": 1
-   },
-   "headline": "Asing jual bersih Rp525,23 miliar sepanjang Rabu, BMRI paling banyak dilepas",
-   "summary": "Sepanjang Rabu 2 Desember 2026 investor asing menjual lebih banyak daripada membeli, dengan selisih Rp525,23 miliar di seluruh pasar. Di pasar reguler selisihnya Rp643,76 miliar. Saham yang paling banyak dijual bersih adalah BMRI Rp272,36 miliar, BRPT Rp203,6 miliar, BRMS Rp150,26 miliar, TLKM Rp77,49 miliar, dan AADI Rp55,92 miliar. BBCA dan BBRI tetap dibeli bersih. Angka ini menggantikan angka sesi pertama Rp634,29 miliar.",
-   "why_it_matters": "BMRI sudah empat hari dijual asing dengan nilai yang makin besar. Lebih aman menunggu penjualan itu berhenti sebelum membeli BMRI atau BRPT.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investortrust",
-     "title": "Asing Berbalik Net Sell Rp 525,23 Miliar di BEI Hari Ini, Sebaliknya Saham BBCA dan BBRI Tetap Diborong",
-     "url": "https://investortrust.id/market/124378/asing-berbalik-net-sell-rp-525-23-miliar-di-bei-hari-ini-sebaliknya-saham-bbca-dan-bbri-tetap-diborong",
-     "time": "2026-12-02, sore",
-     "primary": false
-    },
-    {
-     "name": "Media Kompeten",
-     "title": "Investor Asing Jual BMRI Rp 272,36 Miliar 2 Desember 2026",
-     "url": "https://www.mediakompeten.co.id/investor-asing-jual-saham-bmri-2-desember-2026",
-     "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "Koran Manado",
-     "title": "Investor Asing Jual Bersih Saham Rp 643,76 Miliar",
-     "url": "https://www.koranmanado.co.id/investor-asing-jual-bersih-saham-rp-64376-miliar",
-     "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "bursa-asia-2des",
-   "time": "2 Des, sore",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Jepang dan Korea naik, Hong Kong turun",
-   "impact": {
-    "score": 0,
-    "why": "Kenaikan dipimpin saham cip, yang tidak ada di bursa Indonesia."
-   },
-   "headline": "Bursa Asia campur: Kospi naik 1,2%, Hang Seng turun 0,6%",
-   "summary": "Pada Rabu 2 Desember 2026 Nikkei Jepang naik sekitar 0,5% ke 60.632,73 dan Kospi Korea naik sekitar 1,2% ke 5.348,86, dipimpin saham cip seperti Samsung dan SK Hynix. Hang Seng Hong Kong turun sekitar 0,6% ke 22.663,35 karena khawatir soal ekonomi China dan bunga global yang naik. Angka antar sumber sedikit berbeda.",
-   "why_it_matters": "Kenaikan Asia didorong saham teknologi, jadi dampaknya ke IHSG kecil.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Squawknews",
-     "title": "Asian Markets Close: Nikkei +0.5%, Hang Seng -0.6%, Shanghai +0.4%, KOSPI +1.2%",
-     "url": "https://squawknews.com/news/1006201-asian-markets-close-nikkei-0-5-hang-seng-0-6-shanghai-0-4-kospi-1-2",
-     "time": "2026-12-02, sore",
-     "primary": false
-    },
-    {
-     "name": "AP lewat Dallas News",
-     "title": "Asian stocks are mixed after a tech-led rebound on Wall Street",
-     "url": "https://www.dallasnews.com/news/world/article/asian-stocks-mostly-rise-after-a-tech-led-rebound-22559877.php",
-     "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
    "id": "KOTA-rights-issue",
    "time": "2 Des, sore",
    "tickers": [
@@ -1161,90 +950,6 @@
      "title": "10 Saham Teraktif Pagi Ini 2 Desember 2026, KOTA Teratas",
      "url": "https://www.fortuneidn.com/market/10-saham-teraktif-pagi-ini-2-desember-2026-kota-teratas-00-k4c38-9v2mx3",
      "time": "2026-12-02, pagi",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "minyak-hormuz-ranjau-2des",
-   "time": "2 Des, malam",
-   "tickers": [
-    "MEDC",
-    "ENRG",
-    "PGAS"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Minyak Brent melonjak ke 95 dolar",
-   "impact": {
-    "score": 1,
-    "why": "Minyak mahal menaikkan pendapatan produsen minyak, tetapi menekan rupiah."
-   },
-   "impacts": {
-    "MEDC": 1,
-    "ENRG": 1,
-    "PGAS": 1
-   },
-   "headline": "Minyak Brent naik sekitar 4,8% ke 95 dolar AS setelah tanker kena ranjau di Selat Hormuz",
-   "summary": "Harga minyak Brent naik sekitar 4,35 dolar AS atau 4,81% ke sekitar 95 dolar AS per barel pada Rabu 2 Desember 2026. WTI sekitar 87,20 dolar AS. Garda Revolusi Iran menyebut tiga kapal tanker terkena ranjau saat keluar dari Selat Hormuz pada 1 Desember. Cadangan minyak strategis Amerika ada di titik terendah sejak 1982. Harga penutupan resmi belum ditemukan, jadi angka ini perkiraan.",
-   "why_it_matters": "Saham minyak seperti MEDC dan ENRG bisa ikut naik. Tetapi impor minyak yang mahal membuat rupiah makin lemah, dan itu bisa menekan IHSG secara umum.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "PIQ Markets",
-     "title": "Brent crude rises to $95 after three tankers struck mines near Hormuz",
-     "url": "https://piqmarkets.com/story/brent-crude-rises-to-95-after-three-tankers-struck-mines-near-hormuz",
-     "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "FXEmpire",
-     "title": "Natural Gas, WTI Oil, Brent Oil Forecasts",
-     "url": "https://fxempire.com/forecasts/article/natural-gas-wti-oil-brent-oil-forecasts-oil-rallies-as-three-tankers-hit-mines-in-hormuz-1648948",
-     "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
-    },
-    {
-     "name": "Globaleye24",
-     "title": "Oil holds near $95 as Hormuz attacks meet record-low US reserve",
-     "url": "https://globaleye24.com/news/oil-holds-near-95-as-hormuz-attacks-meet-record-low-us-reserve-4144",
-     "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "rupiah-proyeksi-3des",
-   "time": "2 Des, malam",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rupiah diperkirakan tetap tertekan",
-   "impact": {
-    "score": -1,
-    "why": "Rupiah di rekor terlemah menekan saham pengimpor dan yang berutang dolar."
-   },
-   "headline": "Rupiah diperkirakan bergerak di Rp18.350 sampai Rp18.450 hari ini, masih tertekan",
-   "summary": "Rupiah ditutup melemah 55 poin atau 0,30% ke Rp18.425 per dolar AS pada Rabu 2 Desember 2026, rekor terlemah. Kurs acuan Bank Indonesia (JISDOR) turun ke Rp18.403. Analis Doo Financial Futures memperkirakan rupiah Kamis 3 Desember bergerak di Rp18.350 sampai Rp18.450. Penyebabnya dolar yang menguat dan bunga Amerika yang naik.",
-   "why_it_matters": "Rupiah lemah biasanya membuat asing menjual saham. Saham pengekspor batu bara dan minyak relatif lebih tahan.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Republika",
-     "title": "Rupiah Diprediksi Kembali Melemah ke Rp 18.430 per Dolar AS, Ini Pemicunya",
-     "url": "https://ekonomi.republika.co.id/berita/tpe9dq423/rupiah-diprediksi-kembali-melemah-ke-rp-18430-per-dolar-as-ini-pemicunya",
-     "time": "2026-12-02, malam",
-     "primary": false
-    },
-    {
-     "name": "Media Kompeten",
-     "title": "Rupiah Melemah ke Rp 18.425 per Dolar AS, Pasar Masih Tertekan",
-     "url": "https://www.mediakompeten.co.id/rupiah-melemah-ke-rp-18425-per-dolar-as-pasar-masih-tertekan",
-     "time": "2026-12-02, jam tidak terbaca",
      "primary": false
     }
    ],
@@ -1309,126 +1014,6 @@
    "date": "2026-12-03"
   },
   {
-   "id": "top-gainer-3des",
-   "time": "16.15 WIB",
-   "tickers": [
-    "VOKS",
-    "FUTR",
-    "PIPA",
-    "TAXI",
-    "INPS",
-    "AMMS"
-   ],
-   "category": "issue",
-   "scope": "market",
-   "short": "VOKS naik 24%, TAXI turun 10%",
-   "impact": {
-    "score": 0,
-    "why": "Gerak ekstrem saham kecil tanpa berita jelas."
-   },
-   "impacts": {
-    "VOKS": -1,
-    "FUTR": -1
-   },
-   "headline": "VOKS dan FUTR memimpin kenaikan, TAXI dan INPS paling turun",
-   "summary": "Kamis 3 Desember 2026 saham yang paling naik adalah VOKS (naik 24,42% ke Rp540) dan FUTR (naik 17,42% ke Rp182). PIPA sempat naik 26,92% di sesi pertama. Yang paling turun TAXI (turun 10% ke Rp9), INPS (turun 9,95% ke Rp1.855), dan AMMS (turun 9,84% ke Rp110). Tidak ditemukan berita yang menjelaskan gerak ini. VOKS juga paling naik sepekan sebelumnya, 72,82%.",
-   "why_it_matters": "Kenaikan beruntun tanpa berita rawan UMA (peringatan bursa) dan berbalik turun. Jangan dikejar.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Okezone",
-     "title": "IHSG Hari Ini Ditutup Melemah 0,39 Persen ke 5.413",
-     "url": "https://economy.okezone.com/read/2026/12/03/278/3257770/ihsg-hari-ini-ditutup-melemah-0-39-persen-ke-5-413",
-     "time": "2026-12-03, sore",
-     "primary": false
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "Daftar 10 Saham Top Losers-Gainers Pekan Terakhir November 2026",
-     "url": "https://market.bisnis.com/read/20261128/7/2025127/daftar-10-saham-top-losers-gainers-pekan-terakhir-november-2026",
-     "time": "2026-11-28",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "IHSG-tutup-3des",
-   "time": "16.00 WIB",
-   "tickers": [
-    "BBCA",
-    "ASII",
-    "CPIN",
-    "AMMN",
-    "GOTO",
-    "BUMI"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "IHSG turun 0,39% ke 5.413",
-   "impact": {
-    "score": -1,
-    "why": "Bank besar dan ASII dijual, IHSG turun dua hari berturut-turut."
-   },
-   "headline": "IHSG turun 0,39% ke 5.413, ditekan BBCA dan ASII",
-   "summary": "Kamis 3 Desember 2026 IHSG ditutup di 5.413,13, turun 21,44 poin atau 0,39%. IHSG sempat naik ke 5.467 di pagi hari, lalu berbalik turun. Ada 294 saham naik, 333 turun, dan 202 tidak bergerak, dengan nilai transaksi sekitar Rp8,8 triliun sampai Rp9,2 triliun. Di kelompok 45 saham besar (LQ45) yang paling turun BBCA (turun 3,64%), ASII (turun 3,46%), dan CPIN (turun 2,51%); yang paling naik AMMN (naik 4,47%), GOTO (naik 3,85%), dan BUMI (naik 2,72%).",
-   "why_it_matters": "IHSG sudah di bawah 5.434 dan mendekati batas bawah 5.400. Selama bank besar dijual, peluang naik pasar masih tipis.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "IHSG Ditutup Turun 0,39% ke 5.413 pada Kamis (3/12), BBCA, ASII, CPIN Top Losers LQ45",
-     "url": "https://investasi.kontan.co.id/news/ihsg-ditutup-turun-039-ke-5413-pada-kamis-312-bbca-asii-cpin-top-losers-lq45",
-     "time": "2026-12-03, sore",
-     "primary": false
-    },
-    {
-     "name": "Investortrust",
-     "title": "IHSG Ditutup Lanjutkan Pelemahan 0,39% Tertekan Kejatuhan Saham BBCA hingga ASII",
-     "url": "https://investortrust.id/market/124487/ihsg-ditutup-lanjutkan-pelemahan-0-39-tertekan-kejatuhan-saham-bbca-hingga-asii",
-     "time": "2026-12-03, sore",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "rupiah-3des",
-   "time": "15.00 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rupiah Rp18.433, rekor terlemah lagi",
-   "impact": {
-    "score": -1,
-    "why": "Rupiah terus melemah, dana asing cenderung keluar."
-   },
-   "headline": "Rupiah ditutup Rp18.433 per dolar AS, rekor terlemah lagi",
-   "summary": "Kamis 3 Desember 2026 rupiah ditutup melemah 8 poin ke Rp18.433 per dolar AS menurut Kontan dan Okezone. Sumber lain mencatat Rp18.419 dan Rp18.405 karena memakai data berbeda. Titik terlemah hari ini Rp18.448 pukul 13.37 WIB. Penyebabnya ketegangan di Timur Tengah dan perkiraan bunga Amerika naik menjelang data lapangan kerja Amerika Jumat malam.",
-   "why_it_matters": "Rupiah lemah menekan saham yang berutang dolar atau mengimpor bahan baku. Data Amerika Jumat malam bisa menggerakkan rupiah Senin.",
-   "status": "confirmed",
-   "event_date": "2026-12-04",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Rupiah Ditutup Melemah ke Rp 18.433 Per Dolar AS Hari Ini (3/12), Rekor Terburuk Lagi",
-     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-melemah-ke-rp-18433-per-dolar-as-hari-ini-312-rekor-terburuk-lagi",
-     "time": "2026-12-03, sore",
-     "primary": false
-    },
-    {
-     "name": "Okezone",
-     "title": "Rupiah Terkoreksi ke Rp18.433, Sentimen Global Jadi Tekanan",
-     "url": "https://economy.okezone.com/read/2026/12/03/320/3257761/rupiah-terkoreksi-ke-rp18-433-sentimen-global-jadi-tekanan",
-     "time": "2026-12-03, sore",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
    "id": "freefloat-suspensi-5-saham",
    "time": "14.30 WIB",
    "tickers": [
@@ -1463,51 +1048,6 @@
      "title": "BEI Suspensi 5 Saham Soal Free Float, Ada KPIG dan AKKU",
      "url": "https://www.beritasatu.com/ekonomi/3044204/bei-suspensi-5-saham-soal-free-float-ada-kpig-dan-akku",
      "time": "2026-12-03",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-03"
-  },
-  {
-   "id": "asing-3des-sesi1",
-   "time": "12.00 WIB",
-   "tickers": [
-    "BBCA",
-    "AADI",
-    "ASII",
-    "RAJA",
-    "BRIS",
-    "ENRG"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing jual bersih Rp211 miliar sesi I",
-   "impact": {
-    "score": -1,
-    "why": "Asing berganti menjual BBCA, bank yang kemarin masih mereka beli."
-   },
-   "impacts": {
-    "BBCA": -1,
-    "AADI": -1
-   },
-   "headline": "Asing jual bersih Rp211,10 miliar di sesi pertama, BBCA paling banyak dilepas",
-   "summary": "Di sesi pertama Kamis 3 Desember 2026 investor asing menjual lebih banyak daripada membeli, dengan selisih Rp211,10 miliar. BBCA paling banyak dijual bersih, sekitar Rp280,80 miliar, dan harganya turun 2,4% ke Rp6.025 saat itu. Berikutnya AADI sekitar Rp57,78 miliar dan ASII Rp23,60 miliar. Angka sepanjang hari belum terbit saat laporan ini dibuat.",
-   "why_it_matters": "Kemarin asing masih membeli BBCA. Hari ini BBCA justru paling banyak dijual, jadi penjualan asing kini menyentuh bank paling besar juga.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kompas",
-     "title": "Investor Asing Jual Bersih Rp 211,10 Miliar, Ini 20 Saham Paling Banyak Dilepas",
-     "url": "https://money.kompas.com/read/2026/12/03/132001126/investor-asing-jual-bersih-rp-21110-miliar-ini-20-saham-paling-banyak-dilepas",
-     "time": "2026-12-03, 13.20 WIB",
-     "primary": false
-    },
-    {
-     "name": "Media Kompeten",
-     "title": "Asing Jual Bersih Rp211,1 Miliar dan Lepas Saham BBCA",
-     "url": "https://www.mediakompeten.co.id/asing-jual-bersih-rp2111-miliar-dan-lepas-saham-bbca",
-     "time": "2026-12-03, siang",
      "primary": false
     }
    ],
@@ -2476,54 +2016,6 @@
    "date": "2026-12-01"
   },
   {
-   "id": "DOID-FUTR-TFCO-naik-tanpa-berita",
-   "time": "16.26 WIB",
-   "tickers": [
-    "DOID",
-    "TFCO",
-    "FUTR",
-    "BRNA",
-    "ASBI"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Naik tajam tanpa berita perusahaan",
-   "impact": {
-    "score": -1,
-    "why": "Kenaikan sangat tajam tanpa berita, rawan UMA dan berbalik turun."
-   },
-   "headline": "DOID dan TFCO menyentuh batas naik harian tanpa berita",
-   "summary": "Pada Selasa 1 Desember DOID naik 34,91% ke Rp143 dan TFCO naik 25% ke Rp1.700, keduanya menyentuh ARA (batas naik harian). Untuk TFCO ini ARA hari kedua berturut-turut. FUTR naik sekitar 31% sampai 33%, ASBI naik 23,98% ke Rp486, dan BRNA naik 22,77% ke Rp620. Tidak ada berita perusahaan yang menjelaskan kenaikan ini. Saham seperti ini sering diberi status UMA (peringatan bursa karena gerak harga tidak wajar).",
-   "why_it_matters": "Membeli setelah naik tajam tanpa alasan berisiko besar. Harga bisa berbalik turun sama cepatnya.",
-   "status": "confirmed",
-   "event_date": null,
-   "expires": "2026-12-04",
-   "sources": [
-    {
-     "name": "iNews",
-     "title": "IHSG Hari Ini Ditutup Melesat ke 5.476, DOID-TFCO Pimpin Top Gainers",
-     "url": "https://www.inews.id/finance/keuangan/ihsg-hari-ini-ditutup-melesat-ke-5476-doid-tfco-pimpin-top-gainers",
-     "time": "2026-12-01 16:26 WIB",
-     "primary": false
-    },
-    {
-     "name": "IDN Times",
-     "title": "IHSG Cerah di Awal Desember, DOID-BRNA Menang Banyak!",
-     "url": "https://www.idntimes.com/business/economy/ihsg-cerah-di-awal-desember-doid-brna-menang-banyak-00-3m8tp-29yytc",
-     "time": "2026-12-01",
-     "primary": false
-    },
-    {
-     "name": "Kumparan",
-     "title": "IHSG Ditutup Melesat 1,52 Persen ke Level 5.476",
-     "url": "https://kumparan.com/kumparanbisnis/ihsg-ditutup-melesat-1-52-persen-ke-level-5-476-28gEEGY3F7V",
-     "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
-    }
-   ],
-   "date": "2026-12-01"
-  },
-  {
    "id": "PPGL-ARB-investor-batal",
    "time": "15.40 WIB",
    "tickers": [
@@ -2794,268 +2286,6 @@
     }
    ],
    "date": "2026-12-01"
-  },
-  {
-   "id": "KOTA-rights-issue",
-   "time": "18.45 WIB",
-   "tickers": [
-    "KOTA"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rights issue 100 miliar saham disetujui",
-   "impact": {
-    "score": -1,
-    "why": "Dilusi bisa sekitar 90%, tetapi hanya satu media yang memberitakan hasil rapat, jadi skor dibatasi."
-   },
-   "headline": "Pemegang saham DMS Propertindo setujui rights issue 100 miliar saham untuk beli tanah",
-   "summary": "Rapat pemegang saham luar biasa DMS Propertindo (KOTA) pada Jumat 27 November menyetujui rights issue (penawaran saham baru kepada pemegang saham lama) paling banyak 100 miliar saham baru. Dananya untuk membeli dua perusahaan pemilik tanah: PT Art Design Indonesia sekitar Rp1,2 triliun (23,12 hektare di Surabaya) dan PT Mandirinusa Graha Perkasa sekitar Rp3,2 triliun (549,16 hektare di Maja, Banten). Laba bersih sembilan bulan pertama 2026 Rp51,73 miliar, dari rugi Rp21,54 miliar setahun sebelumnya. Harga tebus dan jadwal belum diumumkan. Berita sebelumnya menyebut pemegang saham yang tidak menebus bisa terdilusi sampai sekitar 90%.",
-   "why_it_matters": "Kalau tidak ikut menebus, porsi kepemilikan Anda bisa tinggal sepersepuluh. Hindari saham ini sampai harga tebus dan jadwalnya jelas.",
-   "status": "unconfirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "KOTA Kantongi Restu Rights Issue 100 Miliar Saham, Incar Land Bank 572 Ha",
-     "url": "https://investasi.kontan.co.id/news/kota-kantongi-restu-rights-issue-100-miliar-saham-incar-land-bank-572-ha",
-     "time": "2026-11-27 18.45 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "ARA-30nov-KONI-TFCO",
-   "time": "16.29 WIB",
-   "tickers": [
-    "KONI",
-    "TFCO"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Naik ke ARA tanpa berita",
-   "impact": {
-    "score": -1,
-    "why": "Naik ke batas atas harian tanpa berita perusahaan."
-   },
-   "headline": "KONI dan TFCO naik ke batas atas harian (ARA) tanpa berita",
-   "summary": "Dua saham naik ke ARA (batas kenaikan harian maksimal) pada Senin 30 November: KONI naik 24,92% ke Rp2.030 dan TFCO naik 24,77% ke Rp1.360. Tidak ditemukan pengumuman perusahaan yang menjelaskan kenaikan ini. Saham yang paling turun hari ini antara lain PPGL turun 9,68% ke Rp168 dan GRBO turun 8,95% ke Rp173.",
-   "why_it_matters": "Saham yang naik ke ARA tanpa berita rawan terkena UMA dan berbalik turun.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investor Daily",
-     "title": "IHSG Loncat, 2 Saham ARA",
-     "url": "https://investor.id/market/463904/ihsg-loncat-2-saham-ara",
-     "time": "2026-11-30 16.29 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kumparan",
-     "title": "IHSG Ditutup Hijau, Menguat 1,04% ke Level 5.394",
-     "url": "https://kumparan.com/kumparanbisnis/ihsg-ditutup-hijau-menguat-1-04-ke-level-5-394-28fph5G3MZt",
-     "time": "2026-11-30 16.08 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "KRAS-laba-9m26",
-   "time": "16.11 WIB",
-   "tickers": [
-    "KRAS"
-   ],
-   "category": "news",
-   "scope": "company",
-   "short": "Laba sembilan bulan naik 246%",
-   "impact": {
-    "score": 2,
-    "why": "Laba melonjak jauh di atas 10%, tetapi harga sudah naik 25% dalam sehari sehingga satu tingkat dikurangi."
-   },
-   "headline": "Laba Krakatau Steel sembilan bulan pertama 2026 melonjak, saham naik 25%",
-   "summary": "Krakatau Steel (KRAS) melaporkan laba bersih sembilan bulan pertama 2026 sekitar 83,1 juta dolar AS, naik 246% dibanding periode yang sama tahun lalu, menurut Investor Daily pada Sabtu 28 November. Pendapatan 919,8 juta dolar AS, naik 30%, dan penjualan baja 877,7 ribu ton, naik 18%. Laba enam bulan pertama hanya 6,3 juta dolar AS, jadi hampir semua laba datang dari kuartal ketiga. Manajemen menyebut program efisiensi dan pinjaman modal kerja dari Danantara sebagai penyebabnya. Pada Senin 30 November saham KRAS naik 25,48% ke Rp197, kenaikan terbesar hari ini.",
-   "why_it_matters": "Kalau laba kuartal ketiga bisa berulang, laba setahun ke depan naik jauh. Tetapi laporan resminya belum dibaca, angka antar media berbeda (246% atau 266%), dan harga sudah naik 25% dalam sehari, jadi jangan mengejar.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investor Daily",
-     "title": "Laba KRAS Melonjak 246%, Ini Rahasianya",
-     "url": "https://investor.id/market/463684/laba-kras-melonjak-246-ini-rahasianya",
-     "time": "2026-11-28 16.11 WIB",
-     "primary": false
-    },
-    {
-     "name": "IDX Channel",
-     "title": "Laba Krakatau Steel (KRAS) Naik 266 Persen hingga Kuartal III-2026",
-     "url": "https://www.idxchannel.com/market-news/laba-krakatau-steel-kras-naik-266-persen-hingga-kuartal-iii-2026",
-     "time": "2026-11-28 (judul saja)",
-     "primary": false
-    },
-    {
-     "name": "Kumparan",
-     "title": "IHSG Ditutup Hijau, Menguat 1,04% ke Level 5.394",
-     "url": "https://kumparan.com/kumparanbisnis/ihsg-ditutup-hijau-menguat-1-04-ke-level-5-394-28fph5G3MZt",
-     "time": "2026-11-30 16.08 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "ENRG-naik-tanpa-berita",
-   "time": "16.08 WIB",
-   "tickers": [
-    "ENRG"
-   ],
-   "category": "issue",
-   "scope": "company",
-   "short": "Naik 22% tanpa berita",
-   "impact": {
-    "score": -1,
-    "why": "Kenaikan hampir menyentuh batas atas harian tanpa berita perusahaan, rawan berbalik."
-   },
-   "headline": "ENRG melonjak 22% ke Rp715 tanpa berita perusahaan",
-   "summary": "Saham Energi Mega Persada (ENRG) naik 22,22% ke Rp715 pada Senin 30 November, hampir menyentuh batas kenaikan harian 25%. Ini hari ketiga berturut-turut saham ini naik. Di sesi pertama asing membeli bersih ENRG sekitar Rp26,65 miliar. Tidak ditemukan pengumuman atau berita perusahaan yang menjelaskan kenaikan ini.",
-   "why_it_matters": "Saham yang melonjak tanpa berita sering berbalik turun atau terkena UMA (peringatan bursa karena gerak harga tidak wajar). Jangan mengejarnya.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kumparan",
-     "title": "IHSG Ditutup Hijau, Menguat 1,04% ke Level 5.394",
-     "url": "https://kumparan.com/kumparanbisnis/ihsg-ditutup-hijau-menguat-1-04-ke-level-5-394-28fph5G3MZt",
-     "time": "2026-11-30 16.08 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "Dana Asing Masuk Rp243,17 M di Sesi I, 10 Saham Ini Banyak Diborong",
-     "url": "https://www.cnbcindonesia.com/market/20261130130819-17-789699/dana-asing-masuk-rp24317-m-di-sesi-i-10-saham-ini-banyak-diborong",
-     "time": "2026-11-30 13.10 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "BTPN-go-private",
-   "time": "16.00 WIB",
-   "tickers": [
-    "BTPN"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rencana go private, harga belum ada",
-   "impact": {
-    "score": 1,
-    "why": "Pembelian saham publik saat go private biasanya di atas harga pasar, tetapi harganya belum diketahui."
-   },
-   "headline": "Bank SMBC Indonesia (BTPN) siapkan go private, harga pembelian saham publik belum diumumkan",
-   "summary": "Bank SMBC Indonesia (BTPN) berencana go private (menjadi perusahaan tertutup) dan keluar dari bursa. Perdagangan sahamnya dihentikan sementara sejak Senin 23 November di harga Rp2.340. Perusahaan menyebut rincian rencana akan diumumkan bersama pengumuman rapat pemegang saham pada Senin 30 November. Sampai pukul 17.00 WIB hari ini, harga pembelian saham publik belum ditemukan di media.",
-   "why_it_matters": "Saham ini tidak bisa dibeli selama dihentikan. Yang penting nanti adalah harga penawaran untuk pemegang saham publik dibanding Rp2.340.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "SMBC Mau Go Private & Delisting, Gelar RUPSLB Akhir November",
-     "url": "https://www.cnbcindonesia.com/market/20261122101307-17-787268/smbc-mau-go-private-delisting-gelar-rupslb-akhir-november",
-     "time": "2026-11-22 11.30 WIB",
-     "primary": false
-    },
-    {
-     "name": "Katadata",
-     "title": "Sederet Emiten HSC Berencana Go Private, Ada BTPN, SCPI hingga IBST",
-     "url": "https://katadata.co.id/finansial/bursa/6b0400a067526/sederet-emiten-hsc-berencana-go-private-ada-btpn-scpi-hingga-ibst",
-     "time": "2026-11-23 16.00 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "AADI-dividen-interim",
-   "time": "08.25 WIB",
-   "tickers": [
-    "AADI"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Dividen interim, cum date 3 Desember",
-   "impact": {
-    "score": 2,
-    "why": "Imbal hasil dividen sekitar 11%, tetapi harga turun sebesar dividen pada ex date."
-   },
-   "headline": "AADI bagi dividen interim sekitar Rp1.175 per saham, cum date Kamis 3 Desember",
-   "summary": "Adaro Andalan Indonesia (AADI) membagi dividen interim 500 juta dolar AS, dua kali lipat tahun lalu, sekitar Rp1.175 sampai Rp1.176 per saham menurut perkiraan media. Imbal hasilnya sekitar 11,1%. Cum date Kamis 3 Desember, ex date Jumat 4 Desember, dan dibayar Jumat 11 Desember. Di sesi pertama Senin 30 November asing menjual bersih AADI Rp30,37 miliar.",
-   "why_it_matters": "Jangan membeli hanya demi dividen. Harga biasanya turun sebesar dividen pada 4 Desember, dan asing sedang menjual.",
-   "status": "confirmed",
-   "event_date": "2026-12-03",
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
-     "url": "https://cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
-     "time": "2026-11-30 08.25 WIB",
-     "primary": false
-    },
-    {
-     "name": "Kontan",
-     "title": "Cum Date Mulai Hari Ini! 5 Saham Bagi Dividen Desember 2026, Yield ASGR & AADI 11%",
-     "url": "https://investasi.kontan.co.id/news/cum-date-mulai-hari-ini-5-saham-bagi-dividen-desember-2026-yield-asgr-aadi-11",
-     "time": "2026-11-30 07.29 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "IHSG Sesi I Ditutup Menguat 0,97%, Tapi Asing Lepas 10 Saham Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261130131813-17-789704/ihsg-sesi-i-ditutup-menguat-097-tapi-asing-lepas-10-saham-ini",
-     "time": "2026-11-30 13.21 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
-  },
-  {
-   "id": "dividen-kecil-VICI-BAIK-VAST",
-   "time": "07.29 WIB",
-   "tickers": [
-    "VICI",
-    "BAIK",
-    "VAST"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Dividen kecil, cum date pekan ini",
-   "impact": {
-    "score": 1,
-    "why": "Imbal hasil dividen di bawah 2%."
-   },
-   "headline": "VICI, BAIK, dan VAST masuk cum date dividen pekan ini",
-   "summary": "Victoria Care (VICI) membagi dividen Rp7,7 per saham, cum date Selasa 1 Desember, dibayar 16 Desember, imbal hasil sekitar 0,9%. BAIK membagi Rp1,1 per saham, cum date Rabu 2 Desember, dibayar 22 Desember, imbal hasil sekitar 0,6%. Vastland (VAST) membagi Rp1,64 per saham, cum date Kamis 3 Desember, dibayar 21 Desember, imbal hasil sekitar 1,7%.",
-   "why_it_matters": "Dividennya kecil. Bukan alasan untuk membeli.",
-   "status": "confirmed",
-   "event_date": "2026-12-03",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Cum Date Mulai Hari Ini! 5 Saham Bagi Dividen Desember 2026, Yield ASGR & AADI 11%",
-     "url": "https://investasi.kontan.co.id/news/cum-date-mulai-hari-ini-5-saham-bagi-dividen-desember-2026-yield-asgr-aadi-11",
-     "time": "2026-11-30 07.29 WIB",
-     "primary": false
-    },
-    {
-     "name": "CNBC Indonesia",
-     "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
-     "url": "https://cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
-     "time": "2026-11-30 08.25 WIB",
-     "primary": false
-    }
-   ],
-   "date": "2026-11-30"
   },
   {
    "id": "TENDER-TRUK-TGUK",
@@ -4111,11 +3341,8 @@
   "AKKU": "Anugerah Kagum Karya Utama",
   "AMAR": "Bank Amar Indonesia",
   "AMMN": "Amman Mineral Internasional",
-  "AMMS": "Agung Menjangan Mas",
-  "ASBI": "Asuransi Bintang",
   "ASGR": "Astra Graphia",
   "ASII": "Astra International",
-  "BAIK": "Bersama Mencapai Puncak",
   "BAJA": "Saranacentral Bajatama",
   "BBCA": "Bank Central Asia",
   "BBRI": "Bank Rakyat Indonesia (Persero)",
@@ -4126,8 +3353,6 @@
   "BNLI": "Bank Permata",
   "BREN": "Barito Renewables Energy",
   "BRIS": "Bank Syariah Indonesia (Persero)",
-  "BRMS": "Bumi Resources Minerals",
-  "BRNA": "Berlina",
   "BRPT": "Barito Pacific",
   "BTPN": "Bank SMBC Indonesia",
   "BUMI": "Bumi Resources",
@@ -4135,33 +3360,26 @@
   "CBRE": "Cakra Buana Resources Energi",
   "CDIA": "Chandra Daya Investasi",
   "CLEO": "Sariguna Primatirta",
-  "CPIN": "Charoen Pokphand Indonesia",
-  "CTRA": "Ciputra Development",
   "CUAN": "Petrindo Jaya Kreasi",
-  "DOID": "BUMA Internasional Grup",
   "DSSA": "Dian Swastatika Sentosa",
   "DVLA": "Darya-Varia Laboratoria",
   "ENRG": "Energi Mega Persada",
   "EXCL": "XLSMART Telecom Sejahtera",
   "FIRE": "Alfa Energi Investama",
   "FPNI": "Lotte Chemical Titan",
-  "FUTR": "Futura Energi Global",
   "GIAA": "Garuda Indonesia (Persero)",
   "GMFI": "Garuda Maintenance Facility Aero Asia",
-  "GOTO": "GoTo Gojek Tokopedia",
   "GPRA": "Perdana Gapura Prima",
   "ICBP": "Indofood CBP Sukses Makmur",
   "IDEA": "Idea Indonesia Akademi",
   "IMAS": "Indomobil Sukses Internasional",
   "INDF": "Indofood Sukses Makmur",
-  "INPS": "Indah Prakasa Sentosa",
   "IPCC": "Indonesia Kendaraan Terminal",
   "ISAP": "Isra Presisi Indonesia",
   "ITMG": "Indo Tambangraya Megah",
   "JELI": "Niramas Utama",
   "KING": "Hoffmen Cleanindo",
   "KLBF": "Kalbe Farma",
-  "KONI": "Perdana Bangun Pusaka",
   "KOTA": "DMS Propertindo",
   "KPIG": "MNC Tourism Indonesia",
   "KRAS": "Krakatau Steel (Persero)",
@@ -4178,7 +3396,6 @@
   "PACK": "Abadi Nusantara Hijau Investama",
   "PART": "Cipta Perdana Lancar",
   "PGAS": "Perusahaan Gas Negara (Persero)",
-  "PIPA": "Oxala Energy International",
   "PJAA": "Pembangunan Jaya Ancol",
   "PKPK": "Paragon Karya Perkasa",
   "PPGL": "Prima Globalindo Logistik",
@@ -4186,7 +3403,6 @@
   "PRDA": "Prodia Widyahusada",
   "PRDL": "Prodia Diagnostic Line",
   "PTPP": "PP (Persero)",
-  "PTRO": "Petrosea",
   "RAJA": "Rukun Raharja",
   "RANC": "Supra Boga Lestari",
   "RANS": "Rans Entertainmen Indonesia",
@@ -4197,12 +3413,9 @@
   "SSIA": "Surya Semesta Internusa",
   "SSMS": "Sawit Sumbermas Sarana",
   "STAA": "Sumber Tani Agung Resources",
-  "TAXI": "Express Transindo Utama",
   "TBIG": "Tower Bersama Infrastructure",
-  "TFCO": "Tifico Fiber Indonesia",
   "TGUK": "Platinum Wahab Nusantara",
   "TKIM": "Pabrik Kertas Tjiwi Kimia",
-  "TLKM": "Telkom Indonesia (Persero)",
   "TMAS": "Temas",
   "TOWR": "Sarana Menara Nusantara",
   "TPIA": "Chandra Asri Pacific",
@@ -4212,9 +3425,6 @@
   "ULTJ": "Ultrajaya Milk Industry & Trading Company",
   "UNTR": "United Tractors",
   "UNVR": "Unilever Indonesia",
-  "VAST": "Vastland Indonesia",
-  "VICI": "Victoria Care Indonesia",
-  "VOKS": "Voksel Electric",
   "WIKA": "Wijaya Karya (Persero)"
  }
 }
