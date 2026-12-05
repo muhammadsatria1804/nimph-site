@@ -61,6 +61,14 @@ main { padding-block: 22px 60px; }
   #feed { grid-column: 1; grid-row: 1; }
 }
 
+@media (max-width: 979px) { #feed { order: 1; } #upcoming { order: 2; } }
+.ev p.clamp { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+.ev .ok { display: inline-block; margin-top: 6px; font: 600 11px/1 var(--mono); color: var(--up); }
+.evmore, .offmore { margin-top: 8px; width: 100%; font: 600 12.5px/1 var(--display); padding: 10px; border-radius: 6px; border: 1px solid var(--rule); background: var(--bg); color: var(--ink); cursor: pointer; }
+.nstamp { flex-basis: 100%; font: 500 12px/1.5 var(--mono); color: var(--muted); }
+.bei { font: 700 10px/1 var(--mono); letter-spacing: .04em; color: var(--up); border: 1px solid color-mix(in srgb, var(--up) 45%, transparent); border-radius: 3px; padding: 2px 4px; margin-left: 6px; vertical-align: 2px; white-space: nowrap; }
+.co.off { --tone: var(--accent); grid-column: 1 / -1; }
+.off-t { grid-row: span 2; align-self: start; font: 700 12px/1 var(--mono); padding: 4px 6px; border: 1px solid var(--rule); border-radius: 5px; background: var(--bg); min-width: 48px; text-align: center; }
 .upcoming { background: var(--paper); border: 1px solid var(--rule); border-radius: 8px; padding: 16px; }
 .upcoming h2 { font: 700 16px/1.3 var(--display); margin: 0 0 4px; }
 .upcoming .sub { font-size: 13px; color: var(--muted); margin: 0 0 8px; }
@@ -641,7 +649,7 @@ footer .flinks a { color: var(--accent); font-weight: 600; text-decoration: none
 <div class="parade" id="parade" aria-hidden="true"></div>
 <footer class="wrap"><div class="flinks"><a href="#tentang">Tentang Stock Nimphy</a><a href="#rapor">Rapor ketepatan</a><a href="#team">Cara tim bekerja</a></div>
 <p><strong>Bukan ajakan membeli atau menjual saham.</strong> Stock Nimphy adalah riset otomatis oleh tim agent AI dan bisa salah. Semua transaksi di sini hanya simulasi (paper): tidak ada broker yang terhubung dan tidak ada order sungguhan. Keputusan investasi sepenuhnya tanggung jawab kamu.</p>
-<p>Berita diambil dari keterbukaan informasi BEI, regulator, dan media terpercaya di Indonesia maupun luar negeri. Setiap berita mencantumkan sumbernya. Diperbarui setiap kali shift selesai.</p></footer>
+<p>Berita diambil dari keterbukaan informasi BEI, regulator, dan media terpercaya di Indonesia maupun luar negeri. Blog, forum, media sosial, dan situs yang tidak jelas tidak dipakai. Setiap berita mencantumkan sumbernya. Pengumuman resmi BEI dicek setiap 30 menit di hari bursa; ulasan tim terbit setiap shift pagi dan sore.</p></footer>
 <nav class="tabbar" aria-label="Menu bawah"><a href="#home" id="t-home"><svg class="ico"><use href="#i-home"/></svg>Beranda</a><a href="#daily" id="t-daily"><svg class="ico"><use href="#i-doc"/></svg>Laporan</a><a href="#saham" id="t-saham"><svg class="ico"><use href="#i-chart"/></svg>Saham</a><a href="#news" id="t-news"><svg class="ico"><use href="#i-news"/></svg>Berita</a><a href="#rapor" id="t-rapor"><svg class="ico"><use href="#i-award"/></svg>Rapor</a><a href="#team" id="t-team"><svg class="ico"><use href="#i-team"/></svg>Tim</a></nav>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -1074,7 +1082,8 @@ function renderNewsNav() {
     const b = document.createElement("button");
     b.className = "tab";
     b.role = "tab";
-    const n = k === "all" ? news.items.length : news.items.filter(i => i.category === k).length;
+    const inCat = x => k === "all" || x.category === k;
+    const n = news.items.filter(inCat).length + (news.official || []).filter(inCat).length;
     b.textContent = n ? `${label} (${n})` : label;
     b.setAttribute("aria-selected", k === newsFilter);
     b.onclick = () => { location.hash = k === "all" ? "news" : "news-" + k; };
@@ -1096,7 +1105,25 @@ const EVENT = {
   index_exclusion: "Perubahan perhitungan IHSG",
   rups_proxy_deadline: "Batas kuasa RUPS",
   rups_rights_issue: "RUPS untuk rights issue (penerbitan saham baru)",
+  rups_private_placement: "RUPS untuk private placement (saham baru untuk investor tertentu)",
+  private_placement: "Private placement (saham baru untuk investor tertentu)",
+  dividend_payment: "Pembayaran dividen",
+  dividend_ex: "Ex date dividen (harga turun sebesar dividen)",
+  ipo: "Saham baru mulai diperdagangkan (IPO)",
+  ipo_listing: "Saham baru mulai diperdagangkan (IPO)",
+  tender_offer: "Penawaran tender",
+  merger: "Merger",
+  rups_merger: "RUPS untuk merger",
+  delisting: "Keluar dari bursa (delisting)",
+  suspension: "Suspensi perdagangan",
+  reverse_split: "Penggabungan saham (reverse split)",
+  rights_trading: "Perdagangan HMETD (hak membeli saham baru)",
+  public_expose: "Public expose (paparan perusahaan ke publik)",
+  results_release: "Rilis laporan keuangan",
 };
+const clock = t => (t || "").replace(/^(\d{1,2}):(\d{2})/, "$1.$2");
+let upAll = false;
+const offOpen = new Set();
 function dayText(d) { if (!d) return ""; const f = fmtDay(d); return `${f.long} ${f.label}`; }
 
 function renderUpcoming() {
@@ -1107,9 +1134,11 @@ function renderUpcoming() {
     .filter(e => e.when && e.when >= today)
     .sort((a, b) => a.when.localeCompare(b.when));
   if (!evs.length || !["all", "corporate-action"].includes(newsFilter)) { box.innerHTML = ""; return; }
-  box.innerHTML = `<div class="upcoming"><h2>Jadwal penting</h2><p class="sub">Tanggal aksi korporasi dan laporan keuangan dalam dua minggu ke depan.</p>` + evs.map(e => {
+  const LIMIT = 6, shown = upAll ? evs : evs.slice(0, LIMIT);
+  box.innerHTML = `<div class="upcoming"><h2>Jadwal penting</h2><p class="sub">Tanggal aksi korporasi dan laporan keuangan dalam dua minggu ke depan. Ketuk teks untuk membaca lengkap.</p>` + shown.map(e => {
     const f = fmtDay(e.when);
-    const type = EVENT[e.type] || String(e.type || "Acara").replace(/_/g, " ");
+    const raw = String(e.type || "acara").replace(/_/g, " ");
+    const type = EVENT[e.type] || raw.charAt(0).toUpperCase() + raw.slice(1);
     const tick = !e.ticker || e.ticker.startsWith("*") ? "Banyak emiten" : e.ticker;
     let body = "";
     if (e.type === "dividend") {
@@ -1122,9 +1151,12 @@ function renderUpcoming() {
     if (e.detail) body += (body ? " " : "") + e.detail;
     return `<div class="ev"><div class="evd"><small>${f.dow}</small><b>${f.day}</b><span>${f.mon}</span></div>` +
       `<div><div class="evt">${tick === e.ticker ? `<a class="tick" href="#saham-${esc(tick)}" style="color:inherit;text-decoration:none">${esc(tick)}</a>` : `<span class="tick">${esc(tick)}</span>`}${esc(type)}</div>` +
-      (body ? `<p>${esc(body)}</p>` : "") +
-      (e.verified === false ? `<span class="unv">Belum dipastikan</span>` : "") + `</div></div>`;
-  }).join("") + `</div>`;
+      (body ? `<p class="clamp">${esc(body)}</p>` : "") +
+      (e.idx ? `<span class="ok">Sesuai jadwal resmi BEI</span>` : e.verified === false ? `<span class="unv">Belum dipastikan</span>` : "") + `</div></div>`;
+  }).join("") + (evs.length > LIMIT ? `<button class="evmore">${upAll ? "Tampilkan lebih sedikit" : `Lihat semua jadwal (${evs.length})`}</button>` : "") + `</div>`;
+  box.querySelectorAll("p.clamp").forEach(p => p.onclick = () => p.classList.toggle("clamp"));
+  const more = box.querySelector(".evmore");
+  if (more) more.onclick = () => { upAll = !upAll; renderUpcoming(); };
 }
 
 // News per company: one card per issuer with a one-line label per story; the full story opens in a popup.
@@ -1158,27 +1190,62 @@ function newsLine(it, t) {
   newsShown.push(it);
   const s = t ? scoreFor(it, t) : impactOf(it).score;
   const cat = CATS.find(c => c[0] === it.category)?.[1] || "";
-  return `<li><button class="nl" data-n="${newsShown.length - 1}">${impBadge(s)}<span class="nt">${esc(it.short || it.headline)}</span>` +
-    `<small>${esc(cat)}${it.time ? ", " + esc(it.time) : ""}</small></button></li>`;
+  return `<li><button class="nl" data-n="${newsShown.length - 1}">${impBadge(s)}<span class="nt">${esc(it.short || it.headline)}${it.official ? `<span class="bei" title="Bersumber dari dokumen resmi">RESMI</span>` : ""}</span>` +
+    `<small>${esc(cat)}${it.time ? ", " + esc(clock(it.time)) : ""}</small></button></li>`;
+}
+
+// IDX disclosures from the official feed that the desk has not written up yet: quoted, never scored.
+let offShown = [];
+function offLine(o) {
+  offShown.push(o);
+  const cat = CATS.find(c => c[0] === o.category)?.[1] || "";
+  return `<li><button class="nl" data-o="${offShown.length - 1}"><span class="off-t">${esc(o.ticker)}</span><span class="nt">${esc(o.label)}</span>` +
+    `<small>${esc(nameOf(o.ticker) || cat)}${o.time ? ", " + esc(clock(o.time)) : ""}</small></button></li>`;
+}
+function offCard(day, list) {
+  if (!list.length) return "";
+  const LIMIT = 8, all = offOpen.has(day), shown = all ? list : list.slice(0, LIMIT);
+  return `<div class="co off"><div class="co-h"><span class="co-t">Pengumuman resmi BEI</span>` +
+    `<span class="co-n">${list.length} pengumuman yang belum diulas tim. Isinya dikutip dari dokumen resmi, belum diberi nilai dampak.</span></div>` +
+    `<ul class="co-l">${shown.map(offLine).join("")}</ul>` +
+    (list.length > LIMIT ? `<button class="offmore" data-day="${day}">${all ? "Tampilkan lebih sedikit" : `Lihat semua (${list.length})`}</button>` : "") + `</div>`;
+}
+function openOfficial(o) {
+  const d = document.getElementById("newsDlg"), u = safeUrl(o.url);
+  const cat = CATS.find(c => c[0] === o.category)?.[1] || "";
+  const files = (o.files || []).map((f, i) => safeUrl(f) ? `<li><a href="${esc(f)}" target="_blank" rel="noopener">Lampiran ${i + 1}</a> <small>dokumen pendukung</small></li>` : "").join("");
+  d.querySelector(".nd-body").innerHTML = `<div class="item" data-cat="${esc(o.category)}">
+    <div class="top"><span class="cat">${esc(cat)}</span><span class="tick">${esc(o.ticker)}</span><span class="st st-official">Resmi</span>${o.time ? `<span>${esc(clock(o.time))}</span>` : ""}</div>
+    <h3>${esc(nameOf(o.ticker) || o.ticker)}: ${esc(o.label)}</h3>
+    <div class="nd-imp"><p>Ini pengumuman resmi dari keterbukaan informasi BEI. Tim belum mengulasnya, jadi belum ada nilai dampak. Teks di bawah dikutip apa adanya dari dokumen.</p></div>
+    ${o.excerpt ? `<p><span class="lbl">Isi pengumuman</span>${esc(o.excerpt)}${o.excerpt.length >= 700 ? "..." : ""}</p>` : ""}
+    ${o.stated_impact ? `<p><span class="lbl">Dampak menurut perusahaan</span>${esc(o.stated_impact)}${o.stated_impact.length >= 600 ? "..." : ""}</p>` : ""}
+    <ul class="src">${u ? `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(o.title || "Dokumen resmi")}</a> <small>Keterbukaan informasi BEI</small><span class="prim">Sumber resmi</span></li>` : ""}${files}</ul></div>`;
+  d.showModal();
 }
 
 function renderFeed() {
   const feed = document.getElementById("feed");
   const items = news.items.filter(i => newsFilter === "all" || i.category === newsFilter);
-  if (!items.length) {
+  const offs = (news.official || []).filter(o => newsFilter === "all" || o.category === newsFilter);
+  if (!items.length && !offs.length) {
     const label = CATS.find(c => c[0] === newsFilter)[1];
     feed.innerHTML = `<div class="empty"><strong>Belum ada data.</strong><br>${newsFilter === "all" ? "Berita" : label} akan terisi setelah shift berikutnya: pra-pasar sekitar pukul 06.15 WIB dan sore sekitar pukul 17.00 WIB.</div>`;
     return;
   }
-  newsShown = [];
+  newsShown = []; offShown = [];
   const names = news.names || {};
-  const days = [...new Set(items.map(i => i.date))];
+  const days = [...new Set([...items.map(i => i.date), ...offs.map(o => o.date)])].sort().reverse();
+  const up = news.updated || {}, when = (x, pre) => x && x[0] ? `${pre} ${fmtDay(x[0]).long} ${fmtDay(x[0]).label}${x[1] ? ", pukul " + clock(x[1]) : ""}.` : "";
+  const stamp = [when(up.desk, "Ulasan tim terakhir:"), up.idx ? when(up.idx, "Pengumuman resmi BEI dicek setiap 30 menit di hari bursa, terakhir") : ""].join(" ").trim();
   let html = `<div class="nsort" role="group" aria-label="Urutkan perusahaan">Urutkan:` +
     [["big", "Dampak terbesar"], ["good", "Paling baik"], ["bad", "Paling buruk"]].map(([k, l]) =>
       `<button data-sort="${k}" aria-pressed="${k === newsSort}">${l}</button>`).join("") +
-    `<span class="nleg">Nilai dampak dari −3 (sangat buruk) sampai +3 (sangat baik) untuk pemegang saham dalam beberapa minggu ke depan.</span></div>`;
+    `<span class="nleg">Nilai dampak dari −3 (sangat buruk) sampai +3 (sangat baik) untuk pemegang saham dalam beberapa minggu ke depan. Tanda RESMI berarti bersumber dari dokumen resmi bursa, regulator, atau perusahaan.</span>` +
+    (stamp ? `<span class="nstamp">${esc(stamp)}</span>` : "") + `</div>`;
   for (const day of days) {
     const f = fmtDay(day), list = items.filter(i => i.date === day);
+    if (!list.length && !offs.some(o => o.date === day)) continue;
     const cos = {}, market = [];
     for (const it of list) {
       if (scopeOf(it) === "market") { market.push(it); continue; }
@@ -1201,11 +1268,13 @@ function renderFeed() {
         `<ul class="co-l">${r.its.map(it => newsLine(it, many ? null : r.t)).join("")}</ul></div>`; }).join("") +
       (market.length ? `<div class="co mk"><div class="co-h"><span class="co-t">Pasar dan sektor</span>` +
         `<span class="co-n">Berita yang menyangkut banyak saham sekaligus</span></div><ul class="co-l">${market.map(it => newsLine(it)).join("")}</ul></div>` : "") +
-      `</div>`;
+      offCard(day, offs.filter(o => o.date === day)) + `</div>`;
   }
   feed.innerHTML = html;
+  feed.querySelectorAll("[data-o]").forEach(b => b.onclick = () => openOfficial(offShown[+b.dataset.o]));
+  feed.querySelectorAll(".offmore").forEach(b => b.onclick = () => { const k = b.dataset.day; offOpen.has(k) ? offOpen.delete(k) : offOpen.add(k); renderFeed(); });
   feed.querySelectorAll("[data-sort]").forEach(b => b.onclick = () => { newsSort = b.dataset.sort; renderFeed(); });
-  feed.querySelectorAll(".nl").forEach(b => b.onclick = () => openNews(newsShown[+b.dataset.n]));
+  feed.querySelectorAll(".nl[data-n]").forEach(b => b.onclick = () => openNews(newsShown[+b.dataset.n]));
 }
 
 function openNews(it) {
@@ -1214,12 +1283,12 @@ function openNews(it) {
   const per = it.impacts ? Object.entries(it.impacts).map(([t, v]) => `${esc(t)} ${impBadge(+v)}`).join(" ") : "";
   const srcs = (it.sources || []).map(s => {
     const u = safeUrl(s.url), t = esc(s.title || s.name);
-    return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : t} <small>${esc(s.name)}${s.time ? ", " + esc(s.time) : ""}</small>${s.primary ? `<span class="prim">Sumber resmi</span>` : ""}</li>`;
+    return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : t} <small>${esc(s.name)}${s.time ? ", " + esc(clock(s.time)) : ""}</small>${s.primary ? `<span class="prim">Sumber resmi</span>` : ""}</li>`;
   }).join("");
   d.querySelector(".nd-body").innerHTML = `<div class="item" data-cat="${esc(it.category)}">
     <div class="top"><span class="cat">${esc(cat)}</span>${(it.tickers || []).map(t => `<span class="tick">${esc(t)}</span>`).join("")}
       ${it.status ? `<span class="st st-${esc(it.status)}">${esc(STATUS[it.status] || it.status)}</span>` : ""}
-      ${it.time ? `<span>${esc(it.time)}</span>` : ""}</div>
+      ${it.time ? `<span>${esc(clock(it.time))}</span>` : ""}</div>
     <h3>${esc(it.headline)}</h3>
     <div class="nd-imp ${tone(imp.score)}">${impBadge(imp.score, true)}${per ? `<span class="per">${per}</span>` : ""}
       <p>${imp.auto ? "Perkiraan otomatis dari judul berita. Desk belum memberi nilai untuk berita ini." : esc(imp.why)}</p></div>
@@ -2233,7 +2302,7 @@ function ornaments() {
 ornaments();
 
 // GitHub Pages lets browsers keep the page for 10 minutes: if a newer page is out, load it (once per version).
-const PAGE_VERSION = "7c05184d6cbc";
+const PAGE_VERSION = "555523a227d9";
 async function checkPage() {
   try {
     const v = (await (await fetch("data/page.json", { cache: "no-store" })).json()).version;
