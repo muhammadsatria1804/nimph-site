@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-05",
+  "shifts": {
+   "weekly": {
+    "file": "data/2026-12-05-weekly.md",
+    "demo": false,
+    "brief": "data/2026-12-05-weekly.brief.md"
+   }
+  }
+ },
+ {
   "date": "2026-12-04",
   "shifts": {
    "evening": {
