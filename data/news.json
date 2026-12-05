@@ -16,7 +16,7 @@
    "headline": "Ancol menargetkan pendapatan naik sekitar 20% pada 2027",
    "summary": "PJAA (Pembangunan Jaya Ancol) menargetkan pendapatan 2027 naik sekitar 20%, mengandalkan perayaan 500 tahun Jakarta, optimalisasi aset, dan kemitraan proyek. Target ini disampaikan dalam paparan publik Kamis 3 Desember 2026. Pendapatan sampai Oktober 2026 turun 2,37% dibanding periode yang sama tahun lalu.",
    "why_it_matters": "Ini baru target. Untuk swing, tunggu bukti di laporan keuangan atau pergerakan harga sebelum percaya.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -24,17 +24,20 @@
      "title": "PJAA Bidik Pertumbuhan Pendapatan 20% pada 2027, Andalkan Momentum 500 Tahun Jakarta",
      "url": "https://industri.kontan.co.id/news/pjaa-bidik-pertumbuhan-pendapatan-20-pada-2027-andalkan-momentum-500-tahun-jakarta",
      "time": "2026-12-03, 18.33 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "Ancol (PJAA) Andalkan Optimalisasi Aset dan Monetisasi Pengunjung untuk Pacu Bisnis",
      "url": "https://industri.kontan.co.id/news/ancol-pjaa-andalkan-optimalisasi-aset-dan-monetisasi-pengunjung-untuk-pacu-bisnis",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -59,17 +62,20 @@
      "title": "IHSG Terkoreksi 0,05% ke 5.410 pada Jumat (4/12), AADI, BUMI, AMMN Top Losers LQ45",
      "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-005-ke-5410-pada-jumat-412-aadi-bumi-ammn-top-losers-lq45",
      "time": "2026-12-04, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Okezone",
      "title": "IHSG Hari Ini Ditutup Melemah ke Level 5.410",
      "url": "https://economy.okezone.com/read/2026/12/04/278/3257968/ihsg-hari-ini-ditutup-melemah-ke-level-5-410",
      "time": "2026-12-04, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -88,7 +94,7 @@
    "headline": "AADI turun 6,79% di hari pertama tanpa dividen",
    "summary": "Jumat 4 Desember 2026 adalah ex date (hari pertama saham diperdagangkan tanpa hak dividen) AADI. Sahamnya turun 6,79% dan menjadi saham LQ45 yang paling turun. Dividen interim sebesar 500 juta dolar AS, diperkirakan sekitar Rp1.176 per saham oleh Mirae Asset. Nilai rupiah final memakai kurs Bank Indonesia 7 Desember. Dividen dibayar Jumat 11 Desember.",
    "why_it_matters": "Turunnya lebih kecil dari besar dividen, jadi pemegang saham yang ikut cum date tidak rugi. Ini bukan sinyal jual.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-11",
    "sources": [
     {
@@ -96,17 +102,20 @@
      "title": "IHSG Terkoreksi 0,05% ke 5.410 pada Jumat (4/12), AADI, BUMI, AMMN Top Losers LQ45",
      "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-005-ke-5410-pada-jumat-412-aadi-bumi-ammn-top-losers-lq45",
      "time": "2026-12-04, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "Cum Date Mulai Hari Ini! 5 Saham Bagi Dividen Desember 2026, Yield ASGR & AADI 11%",
      "url": "https://investasi.kontan.co.id/news/cum-date-mulai-hari-ini-5-saham-bagi-dividen-desember-2026-yield-asgr-aadi-11",
      "time": "2026-11-30, 07.29 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -133,17 +142,20 @@
      "title": "IHSG Terkoreksi 0,05% ke 5.410 pada Jumat (4/12), AADI, BUMI, AMMN Top Losers LQ45",
      "url": "https://investasi.kontan.co.id/news/ihsg-terkoreksi-005-ke-5410-pada-jumat-412-aadi-bumi-ammn-top-losers-lq45",
      "time": "2026-12-04, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Katadata",
      "title": "IHSG Sesi I Turun 0,32%, Saham BUMI, AMMN dan BRMS Ramai Dijual Asing",
      "url": "https://katadata.co.id/finansial/bursa/6b12517febc59/ihsg-sesi-i-turun-0-32-saham-bumi-ammn-dan-brms-ramai-dijual-asing",
      "time": "2026-12-04, siang",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -179,17 +191,20 @@
      "title": "Asing Borong Saham Big Banks Siang Ini, Jumat (4/12), BBCA Paling Dibiru",
      "url": "https://investasi.kontan.co.id/news/asing-borong-saham-big-banks-siang-ini-jumat-412-bbca-paling-dibiru",
      "time": "2026-12-04, siang",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Katadata",
      "title": "IHSG Sesi I Turun 0,32%, Saham BUMI, AMMN dan BRMS Ramai Dijual Asing",
      "url": "https://katadata.co.id/finansial/bursa/6b12517febc59/ihsg-sesi-i-turun-0-32-saham-bumi-ammn-dan-brms-ramai-dijual-asing",
      "time": "2026-12-04, siang",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -225,17 +240,74 @@
      "title": "Net Sell Melanda Rp 734,38 Miliar, Saham BBCA Diobral Pemodal Asing",
      "url": "https://investortrust.id/market/124501/net-sell-melanda-rp-734-38-miliar-saham-bbca-diobral-pemodal-asing",
      "time": "2026-12-03, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "IHSG Turun Lagi ke Posisi 5.413 pada Kamis (3/12), Ada Net Buy Asing di Saham Ini",
      "url": "https://pusatdata.kontan.co.id/news/ihsg-turun-lagi-ke-posisi-5413-pada-kamis-312-ada-net-buy-asing-di-saham-ini",
      "time": "2026-12-03, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "Asing Jual Saham Rp 734,69 Miliar, BBCA Tertekan 3,6 Persen",
+     "url": "https://www.mediakompeten.co.id/asing-jual-saham-bbca-tertekan",
+     "time": "2026-12-03, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "IHSG-proyeksi-4des",
+   "time": null,
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "IHSG diperkirakan melemah terbatas",
+   "impact": {
+    "score": 0,
+    "why": "Analis terbelah; batas bawah 5.400 jadi penentu arah hari ini."
+   },
+   "headline": "Analis perkirakan IHSG melemah terbatas Jumat, batas bawah 5.400 diuji",
+   "summary": "IHSG ditutup di 5.413,14 pada Kamis 3 Desember 2026, turun 0,39%. Kiwoom Sekuritas memperkirakan IHSG melemah terbatas pada Jumat karena rupiah di sekitar Rp18.400 dan asing masih menjual. Phintraco melihat area 5.340 sampai 5.370 bila IHSG ditutup di bawah 5.400. Mirae Asset justru memperkirakan naik, dengan batas bawah 5.343 dan batas atas 5.503.",
+   "why_it_matters": "Kalau 5.400 jebol, penurunan bisa berlanjut ke sekitar 5.340. Tunggu arah sesi pertama sebelum membeli.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Qoo10 News",
+     "title": "IHSG Diproyeksikan Melemah Terbatas pada 4 Desember, Rupiah Jadi Beban",
+     "url": "https://news.qoo10.co.id/739699/ihsg-diproyeksikan-melemah-terbatas-4-desember-2026",
+     "time": "2026-12-04, pagi",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "Mirae Asset Prediksi IHSG Menguat di Tengah Tekanan Rupiah",
+     "url": "https://www.mediakompeten.co.id/mirae-asset-prediksi-ihsg-menguat",
+     "time": "2026-12-04, pagi",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Suara Garut",
+     "title": "Analis Proyeksikan IHSG Melemah Terbatas pada 4 Desember 2026",
+     "url": "https://suaragarut.id/analis-proyeksikan-ihsg-melemah",
+     "time": "2026-12-04, pagi",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-04",
+   "unverified": true,
    "official": false
   },
   {
@@ -252,7 +324,7 @@
    "headline": "Rupiah diperkirakan Rp18.430 sampai Rp18.490, pasar menunggu data kerja Amerika",
    "summary": "Rupiah ditutup di Rp18.433 per dolar AS pada Kamis 3 Desember 2026, rekor penutupan terlemah. Analis Ibrahim Assuaibi memperkirakan rupiah Jumat bergerak di Rp18.430 sampai Rp18.490, cenderung melemah. Data lapangan kerja Amerika (NFP) November keluar Jumat pukul 20.30 WIB, dengan perkiraan 90.000 pekerjaan baru dan pengangguran 4,1%. Angka yang kuat bisa menguatkan dolar.",
    "why_it_matters": "Rupiah lemah membuat asing terus keluar dari saham Indonesia. Dampak data malam ini baru terasa Senin.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-04",
    "sources": [
     {
@@ -260,10 +332,116 @@
      "title": "Rupiah Melemah ke Rp 18.433 per Dolar AS, Ketegangan AS-Iran Jadi Sentimen Pemberat",
      "url": "https://investasi.kontan.co.id/news/rupiah-melemah-ke-rp-18433-per-dolar-as-ketegangan-as-iran-jadi-sentimen-pemberat",
      "time": "2026-12-03, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Pintu News",
+     "title": "Kalender Ekonomi: Jadwal NFP, CPI, FOMC, dan BI Rate dalam WIB",
+     "url": "https://pintu.co.id/news/300856-kalender-ekonomi-jadwal-nfp-cpi-fomc-bi-rate-wib",
+     "time": "2026-12, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Suara Garut",
+     "title": "Rupiah Melemah ke Rp 18.431 per Dolar AS Akibat Tekanan Global",
+     "url": "https://suaragarut.id/rupiah-melemah-tekanan-global-desember",
+     "time": "2026-12-03, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "global-3des",
+   "time": null,
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Wall Street datar, Asia naik kuat",
+   "impact": {
+    "score": 0,
+    "why": "Pasar dunia tenang, tetapi tidak menolong rupiah dan aliran dana asing ke Indonesia."
+   },
+   "headline": "Wall Street mendatar, Kospi naik 3%, Bitcoin jatuh karena peringatan enkripsi",
+   "summary": "Kamis 3 Desember 2026 S&P 500 naik 0,1% ke 7.405,98, Nasdaq naik 0,3% ke 24.773,02, dan Dow Jones turun 0,2% ke 51.156,87. Di Asia, Kospi Korea naik 3,17% ke 5.518,27 dan Nikkei Jepang naik sekitar 1,6% ke 61.609,90, sementara Hang Seng turun sekitar 0,5%. Bitcoin jatuh sekitar 10% sampai 14% ke sekitar 53.000 dolar AS setelah badan keamanan siber Amerika meminta peningkatan enkripsi. Saham Nvidia naik turun saat pimpinannya ditanya senator.",
+   "why_it_matters": "Bursa tetangga naik tetapi IHSG tertinggal karena rupiah dan penjualan asing. Saham terkait kripto dan teknologi bisa ikut tertekan.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "AP lewat CT Post",
+     "title": "How major US stock indexes fared Thursday 12/3/2026",
+     "url": "https://www.ctpost.com/business/article/how-major-us-stock-indexes-fared-thursday-22563296.php",
+     "time": "2026-12-03, sore waktu New York",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "BNN Bloomberg",
+     "title": "Bitcoin tumbles nearly 14% as encryption alert dents sentiment",
+     "url": "https://www.bnnbloomberg.ca/markets/crypto/2026/12/03/bitcoin-tumbles-nearly-14-as-encryption-alert-dents-sentiment/",
+     "time": "2026-12-03",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Korea Times",
+     "title": "Bitcoin falls sharply, while US stocks swing in the wake of Nvidia's moves",
+     "url": "https://www.koreatimes.co.kr/world/20261204/bitcoin-falls-sharply-while-us-stocks-swing-in-the-wake-of-nvidias-moves",
+     "time": "2026-12-04",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-04",
+   "unverified": true,
+   "official": false
+  },
+  {
+   "id": "minyak-hormuz-3des",
+   "time": null,
+   "tickers": [
+    "ENRG",
+    "MEDC",
+    "PGAS"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Minyak bertahan sekitar 95 dolar",
+   "impact": {
+    "score": 1,
+    "why": "Minyak mahal menambah pendapatan produsen minyak dan gas, tetapi sudah sebagian masuk harga."
+   },
+   "headline": "Minyak Brent bertahan sekitar 95 dolar AS, serangan tanker di Hormuz berlanjut",
+   "summary": "Kamis 3 Desember 2026 Brent diperdagangkan sekitar 94,72 sampai 95,87 dolar AS per barel, hampir sama dengan Rabu. Serangan terhadap kapal tanker di Selat Hormuz masih berlanjut; sedikitnya 18 tanker diserang sepanjang November menurut seorang peneliti yang dikutip Reuters. AP menyebut harga minyak sedikit turun di akhir hari. Harga penutupan resmi belum ditemukan.",
+   "why_it_matters": "Saham minyak seperti ENRG dan MEDC tetap didukung, tetapi impor minyak yang mahal menekan rupiah.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "PIQ Markets",
+     "title": "Brent crude trades at $94.72 as Hormuz tanker attacks continue",
+     "url": "https://piqmarkets.com/story/brent-crude-trades-at-94-72-as-hormuz-tanker-attacks-continue",
+     "time": "2026-12-03",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Discovery Alert",
+     "title": "Oil Prices Extend Rally as Gulf Tanker Attacks Offset Hormuz Recovery",
+     "url": "https://discoveryalert.com/news/oil-prices-hormuz-tanker-attacks-december-2026/",
+     "time": "2026-12-03",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-04",
+   "unverified": true,
    "official": false
   },
   {
@@ -288,17 +466,20 @@
      "title": "Danantara Bakal Tambah Free Float Emiten BUMN di Daftar HSC, Ikuti Tenggat OJK",
      "url": "https://kumparan.com/kumparanbisnis/danantara-bakal-tambah-free-float-emiten-bumn-di-daftar-hsc-ikuti-tenggat-ojk-28h4KVR8DZC",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "IDX Channel",
      "title": "Kejar Free Float 15 Persen, OJK Longgarkan Aturan Private Placement dan Rights Issue Emiten",
      "url": "https://www.idxchannel.com/market-news/kejar-free-float-15-persen-ojk-longgarkan-aturan-private-placement-dan-rights-issue-emiten",
      "time": "2026-12, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -325,17 +506,28 @@
      "title": "Unilever Tebar Dividen Interim Rp 60 per Saham, Cek Jadwalnya",
      "url": "https://www.liputan6.com/bisnis/read/8348002/unilever-tebar-dividen-interim-rp-60-per-saham-cek-jadwalnya",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "Unilever Indonesia (UNVR) Tebar Dividen Interim Rp 2,27 Triliun, Cek Jadwalnya",
      "url": "https://investasi.kontan.co.id/news/unilever-indonesia-unvr-tebar-dividen-interim-rp-227-triliun-cek-jadwalnya",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "periskop.id",
+     "title": "UNVR Tetapkan Dividen Interim Rp60 per Saham, Pembayaran 29 Desember 2026",
+     "url": "https://periskop.id/pasar-modal/20261204/unvr-tetapkan-dividen-interim-rp60-per-saham-pembayaran-29-desember-2026",
+     "time": "2026-12-04, pagi",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -362,17 +554,60 @@
      "title": "Bank Ina Perdana (BINA) Siapkan Private Placement Maksimal 350 Juta Saham",
      "url": "https://keuangan.kontan.co.id/news/bank-ina-perdana-bina-siapkan-private-placement-maksimal-350-juta-saham",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Katadata",
      "title": "Bank INA Milik Salim Group (BINA) Siapkan Private Placement, Intip Jadwalnya",
      "url": "https://katadata.co.id/finansial/bursa/6ae0653301575/bank-ina-milik-salim-group-bina-siapkan-private-placement-intip-jadwalnya",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "WIKA-suspensi-diperpanjang",
+   "time": null,
+   "tickers": [
+    "WIKA"
+   ],
+   "category": "issue",
+   "scope": "company",
+   "short": "Suspensi diperpanjang, tunda bayar bunga obligasi",
+   "impact": {
+    "score": -1,
+    "why": "Menunda bunga obligasi adalah masalah utang serius dan saham tetap tidak bisa diperdagangkan."
+   },
+   "headline": "BEI perpanjang suspensi WIKA setelah tunda bayar bunga obligasi dan sukuk",
+   "summary": "BEI memperpanjang penghentian perdagangan saham WIKA (Wijaya Karya) di seluruh pasar mulai sesi pertama Kamis 3 Desember 2026. Penyebabnya, WIKA menunda pembayaran bunga obligasi dan bagi hasil sukuk yang jatuh tempo 3 Desember. Saham WIKA sudah dihentikan perdagangannya sejak Februari 2025. Suspensi berlaku sampai ada pengumuman lanjutan.",
+   "why_it_matters": "Saham yang disuspensi tidak bisa dijual. Masalah utang ini bisa juga menekan saham BUMN karya lain.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "periskop.id",
+     "title": "BEI Perpanjang Suspensi Saham WIKA Usai Tunda Pembayaran Bunga Obligasi",
+     "url": "https://periskop.id/pasar-modal/20261203/bei-perpanjang-suspensi-saham-wika-usai-tunda-pembayaran-bunga-obligasi",
+     "time": "2026-12-03, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "BEI Perpanjang Suspensi Saham WIKA Usai Tunda Pembayaran Utang",
+     "url": "https://www.mediakompeten.co.id/bei-perpanjang-suspensi-saham-wika-usai-tunda-pembayaran-utang",
+     "time": "2026-12-03, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-04",
+   "unverified": true,
    "official": false
   },
   {
@@ -391,7 +626,7 @@
    "headline": "Direktur utama dan komisaris Paperocks Indonesia mengundurkan diri",
    "summary": "PPRI (Paperocks Indonesia) menerima pengunduran diri direktur utama dan seorang komisarisnya. Perusahaan akan menggelar rapat pemegang saham luar biasa (RUPSLB) untuk mengganti pengurus. Tanggal rapat dan alasan pengunduran diri belum ditemukan.",
    "why_it_matters": "Pimpinan yang mundur mendadak sering jadi tanda masalah. Hindari sampai penggantinya jelas.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -399,10 +634,76 @@
      "title": "Dirut dan Komisaris Mundur, Paperocks Indonesia Segera Gelar RUPSLB",
      "url": "https://investasi.kontan.co.id/news/dirut-dan-komisaris-mundur-paperocks-indonesia-segera-gelar-rupslb",
      "time": "2026-12-03, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "DVLA-dividen-interim-2026",
+   "time": null,
+   "tickers": [
+    "DVLA"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Dividen Rp80, cum 8 Des",
+   "impact": {
+    "score": 1,
+    "why": "Dividen tunai; harga turun sebesar dividen di ex date."
+   },
+   "headline": "Darya-Varia (DVLA) bagi dividen interim Rp80 per saham, cum date 8 Desember",
+   "summary": "DVLA akan membagikan dividen interim (dividen sementara sebelum tutup buku) Rp80 per saham. Hari terakhir beli supaya dapat dividen (cum date) Selasa 8 Desember 2026. Dividen dibayar 30 Desember 2026. Jadwal ini baru dari satu situs dan belum dicek ke pengumuman bursa.",
+   "why_it_matters": "Dividen tidak membuat harga naik; harga biasanya turun sebesar dividen di hari setelah cum date.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-08",
+   "sources": [
+    {
+     "name": "Receh.in",
+     "title": "Jadwal Cum Date Dividen Saham Desember 2026: ADRO, DVLA, BNGA, BLES, dan UNVR",
+     "url": "https://www.receh.in/2026/12/jadwal-cum-date-dividen-saham-desember.html",
+     "time": "2026-12",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-04",
+   "unverified": true,
+   "official": false
+  },
+  {
+   "id": "NINE-rights-issue-2,44M",
+   "time": null,
+   "tickers": [
+    "NINE"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Rights issue 2,44 miliar saham",
+   "impact": {
+    "score": -1,
+    "why": "Saham baru menambah jumlah saham; besar dilusinya belum bisa dihitung."
+   },
+   "headline": "Techno9 Indonesia (NINE) dapat restu rights issue sampai 2,44 miliar saham baru",
+   "summary": "Rapat pemegang saham luar biasa NINE pada 18 November 2026 menyetujui rights issue (penjualan saham baru ke pemegang saham lama) sampai 2,44 miliar saham. Kabarnya terbit Jumat 4 Desember. Harga tebus, rasio, dan jadwalnya belum ditemukan.",
+   "why_it_matters": "Pemegang yang tidak ikut menebus porsinya mengecil. Tunggu harga tebus sebelum menilai.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Periskop",
+     "title": "Techno9 Indonesia (NINE) Dapat Restu Terbitkan 2,44 Miliar Saham Baru",
+     "url": "https://periskop.id/pasar-modal/20261204/techno9-indonesia-nine-rights-issue-2-44-miliar-saham-4",
+     "time": "2026-12-04",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-04",
+   "unverified": true,
    "official": false
   },
   {
@@ -429,10 +730,12 @@
      "title": "Chandra Asri (TPIA) Siapkan Capex US$ 600 Juta pada 2027, Ini Alokasi Investasinya",
      "url": "https://investasi.kontan.co.id/news/chandra-asri-tpia-siapkan-capex-us-600-juta-pada-2027-ini-alokasi-investasinya",
      "time": "2026-12-04",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -457,10 +760,12 @@
      "title": "OJK relaksasi private placement untuk free float (judul berita, isi belum dibaca)",
      "url": "https://investasi.kontan.co.id/",
      "time": "2026-12-04",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -491,17 +796,98 @@
      "title": "Bursa Bisa Depak 5 Saham Ini Jika Tak Perbaiki Data Free Float",
      "url": "https://www.cnbcindonesia.com/market/20261203143038-17-790883/bursa-bisa-depak-5-saham-ini-jika-tak-perbaiki-data-free-float",
      "time": "2026-12-03, 14.30 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Beritasatu",
      "title": "BEI Suspensi 5 Saham Soal Free Float, Ada KPIG dan AKKU",
      "url": "https://www.beritasatu.com/ekonomi/3044204/bei-suspensi-5-saham-soal-free-float-ada-kpig-dan-akku",
      "time": "2026-12-03",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "BMRI-turun-dijual-asing-2des",
+   "time": null,
+   "tickers": [
+    "BMRI"
+   ],
+   "category": "news",
+   "scope": "company",
+   "short": "Turun 2,18%, dijual asing Rp272 miliar",
+   "impact": {
+    "score": -1,
+    "why": "Tekanan jual asing berlanjut empat hari tanpa berita perusahaan yang menjelaskan."
+   },
+   "headline": "Saham Bank Mandiri turun 2,18% ke Rp4.040 karena dijual asing",
+   "summary": "Saham BMRI ditutup turun Rp90 atau 2,18% ke Rp4.040 pada Rabu 2 Desember 2026. Hari itu BMRI menjadi saham yang paling banyak dijual bersih asing, sebesar Rp272,36 miliar. Ini hari keempat berturut-turut BMRI dijual asing. Tidak ada berita perusahaan baru yang menjelaskan penjualan ini.",
+   "why_it_matters": "Selama asing terus menjual, harga BMRI cenderung tertekan. Tunggu tanda penjualan berhenti sebelum masuk.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Journalarta",
+     "title": "bmri ditutup turun 2,18% ke Rp4.040, asing melepas saham",
+     "url": "https://journalarta.com/news/2026/12/03/saham-bank-mandiri-turun-218-seiring-penjualan-asing/",
+     "time": "2026-12-03, pagi",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Media Kompeten",
+     "title": "Investor Asing Jual BMRI Rp 272,36 Miliar 2 Desember 2026",
+     "url": "https://www.mediakompeten.co.id/investor-asing-jual-saham-bmri-2-desember-2026",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-03",
+   "unverified": true,
+   "official": false
+  },
+  {
+   "id": "bunga-AS-dolar-2des",
+   "time": null,
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Bunga Amerika 5,07%, dolar terkuat 21 bulan",
+   "impact": {
+    "score": -1,
+    "why": "Bunga Amerika tinggi dan dolar kuat menarik dana asing keluar dari Indonesia."
+   },
+   "headline": "Bunga obligasi Amerika sekitar 5,07% dan dolar di titik terkuat sekitar 21 bulan",
+   "summary": "Bunga obligasi pemerintah Amerika tenor 10 tahun naik ke sekitar 5,07% pada Rabu 2 Desember 2026. Indeks dolar AS sekitar 104,8, tertinggi sekitar 21 bulan. Pasar memperkirakan kemungkinan sekitar 91% bank sentral Amerika menaikkan bunga 0,25 poin persen pada 9 Desember. Emas tetap naik sekitar 52 dolar AS ke sekitar 3.650 dolar AS per troy ons setelah data tenaga kerja swasta Amerika di bawah perkiraan.",
+   "why_it_matters": "Selama bunga Amerika di atas 5%, asing cenderung menjual saham Indonesia dan rupiah tertekan. Data lapangan kerja Jumat malam bisa menggerakkan ini.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "FXStreet",
+     "title": "Gold defies 5% US Treasury yields as ADP miss lifts Bullion",
+     "url": "https://www.fxstreet.com/news/gold-defies-5-us-treasury-yields-as-adp-miss-lifts-bullion-202612021909",
+     "time": "2026-12-02, 19.09 GMT",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "FXEmpire",
+     "title": "Gold Holds up as the Dollar's Breakout Waits for Confirmation",
+     "url": "https://www.fxempire.com/forecasts/article/gold-holds-up-as-the-dollars-breakout-waits-for-confirmation-1649138",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-03",
+   "unverified": true,
    "official": false
   },
   {
@@ -528,17 +914,60 @@
      "title": "Cum Dividen Kisaran Rp 1.170 per Saham",
      "url": "https://investor.id/market/464310/cumdividen-kisaran-rp-1170-per-saham",
      "time": "2026-12-03, pagi",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "CNBC Indonesia",
      "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
      "url": "https://www.cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
      "time": "2026-11-30, 08.04 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Pluang",
+     "title": "Dividen Saham AADI 2026: Cum Date & Nilai per Lot",
+     "url": "https://pluang.com/akademi/berita-analisis/dividen-saham-aadi",
+     "time": "tanggal tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "PACK-RUPSLB-ditunda",
+   "time": null,
+   "tickers": [
+    "PACK"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Rapat rights issue dipindah ke 8 Desember",
+   "impact": {
+    "score": -1,
+    "why": "Rights issue bisa mendilusi, dan OJK masih meminta tambahan informasi."
+   },
+   "headline": "PACK pindahkan rapat rights issue dan akuisisi Denway ke 8 Desember",
+   "summary": "Abadi Nusantara Hijau Investama (PACK) memindahkan rapat umum pemegang saham luar biasa ke Selasa 8 Desember 2026. Menurut satu media, penyebabnya OJK meminta tambahan informasi soal rencana akuisisi Denway Development Limited dan rights issue (penjualan saham baru ke pemegang saham lama). Ukuran rights issue dan harganya belum ditemukan. Berita ini belum dicek ke pengumuman resmi.",
+   "why_it_matters": "Sebelum ukuran dan harga rights issue jelas, risiko dilusi (porsi kepemilikan mengecil) sulit diukur.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-08",
+   "sources": [
+    {
+     "name": "Koran Manado",
+     "title": "PACK Tunda RUPSLB hingga 8 Desember 2026",
+     "url": "https://www.koranmanado.co.id/pack-tunda-rupslb-desember-2026",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-03",
+   "unverified": true,
    "official": false
   },
   {
@@ -557,7 +986,7 @@
    "headline": "BEI hentikan perdagangan IDEA setelah harga naik 124% dalam 12 hari",
    "summary": "Bursa menghentikan sementara perdagangan saham Idea Indonesia Akademi (IDEA) sejak sesi pertama Selasa 1 Desember 2026. Dalam 12 hari perdagangan sampai 30 November, harga IDEA naik sekitar 124% dan sembilan kali menyentuh ARA (batas naik harian). Penghentian masih berlaku per Rabu. Tanggal dibuka kembali belum diumumkan.",
    "why_it_matters": "Saham yang disuspensi tidak bisa dijual. Kalau dibuka lagi, harga bisa turun tajam. Hindari.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -565,10 +994,12 @@
      "title": "Harga Saham Mendadak Terbang 124 Persen dalam 12 Hari, BEI Kurung Emiten IDEA",
      "url": "https://www.suara.com/bisnis/2026/12/02/091809/harga-saham-mendadak-terbang-124-persen-dalam-12-hari-bei-kurung-emiten-idea",
      "time": "2026-12-02, 09.18 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
    "official": false
   },
   {
@@ -595,17 +1026,28 @@
      "title": "IHSG Ikut Tersengat Rupiah yang Loyo, Tapi Masih di Level 5.400",
      "url": "https://suara.com/bisnis/2026/12/02/165803/ihsg-ikut-tersengat-rupiah-yang-loyo-tapi-masih-di-level-5400",
      "time": "2026-12-02, 16.58 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Fortune IDN",
      "title": "10 Saham Teraktif Pagi Ini 2 Desember 2026, KOTA Teratas",
      "url": "https://www.fortuneidn.com/market/10-saham-teraktif-pagi-ini-2-desember-2026-kota-teratas-00-k4c38-9v2mx3",
      "time": "2026-12-02, pagi",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "periskop.id",
+     "title": "DMS Propertindo (KOTA) Dapat Restu Terbitkan 100 Miliar Saham Baru",
+     "url": "https://periskop.id/pasar-modal/20261202/dms-propertindo-kota-rights-issue-100-miliar-saham-2",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
    "official": false
   },
   {
@@ -624,7 +1066,7 @@
    "headline": "AALI siapkan buyback sampai Rp400 miliar mulai 3 Desember",
    "summary": "Astra Agro Lestari (AALI) akan membeli kembali sahamnya sendiri (buyback) sampai Rp400 miliar. Programnya berjalan 3 Desember 2026 sampai 28 Februari 2027, dengan uang kas sendiri. Saham beredar di publik dijaga minimal 15%. Program sebelumnya selesai 30 November setelah memakai Rp353,25 miliar untuk 39,41 juta saham.",
    "why_it_matters": "Buyback bisa menahan harga saat pasar turun. Besarnya dibanding nilai perusahaan belum dihitung, jadi dampaknya dianggap kecil.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2027-02-28",
    "sources": [
     {
@@ -632,10 +1074,20 @@
      "title": "AALI Buyback Saham Rp 400 Miliar Mulai 3 Desember 2026",
      "url": "https://www.liputan6.com/bisnis/read/8347321/aali-buyback-saham-rp-400-miliar-mulai-3-desember-2026",
      "time": "2026-12-03",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "periskop.id",
+     "title": "Astra Agro Lestari (AALI) Siapkan Rp400 Miliar untuk Buyback Saham",
+     "url": "https://periskop.id/pasar-modal/20261203/astra-agro-lestari-aali-buyback-saham-rp400-miliar",
+     "time": "2026-12-03",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
    "official": false
   },
   {
@@ -667,17 +1119,20 @@
      "title": "Saratoga Borong Saham AADI Rp663 Miliar, Kepemilikan Jadi 18,61%",
      "url": "https://www.fortuneidn.com/market/saratoga-borong-saham-aadi-rp663-miliar-kepemilikan-jadi-18-61-00-3dhnm-cfvwbq",
      "time": "2026-12-03",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Investortrust",
      "title": "Jelang Adaro Andalan (AADI) Bagikan Dividen Jumbo, Saratoga (SRTG) Tambah Saham Rp 663,40 Miliar",
      "url": "https://investortrust.id/market/124377/jelang-adaro-andalan-aadi-bagikan-dividen-jumbo-saratoga-srtg-tambah-saham-rp-663-40-miliar",
      "time": "2026-12-02, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
    "official": false
   },
   {
@@ -705,10 +1160,12 @@
      "title": "OCBC Sekuritas Batal Akuisisi 99,99% Ekuator Swarna Investama",
      "url": "https://www.fortuneidn.com/market/ocbc-sekuritas-batal-akuisisi-99-99-ekuator-swarna-investama-00-3dhnm-0w35tg",
      "time": "2026-12-03",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-03",
+   "unverified": false,
    "official": false
   },
   {
@@ -730,7 +1187,7 @@
    "headline": "RANS, PRDL, FPNI, dan JELI melonjak tanpa berita",
    "summary": "Rabu 2 Desember 2026 RANS naik 34,88% ke Rp116, PRDL naik 34,58% ke Rp144, FPNI naik 24,62%, dan JELI naik 23,36%. RANS, PRDL, dan JELI adalah saham baru yang melantai Juli 2026 dengan saham beredar di publik yang sedikit. Tidak ditemukan berita yang menjelaskan kenaikan hari ini.",
    "why_it_matters": "Saham dengan sedikit saham beredar mudah naik dan turun tajam. Ini spekulasi, bukan peluang swing yang bisa diukur.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -738,10 +1195,20 @@
      "title": "10 Saham Top Gainer Perdagangan Rabu 2 Desember 2026, RANS-PRDL Posisi Teratas",
      "url": "https://www.idxchannel.com/market-news/10-saham-top-gainer-perdagangan-rabu-2-desember-2026-rans-prdl-posisi-teratas",
      "time": "2026-12-02, 16.16 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "periskop.id",
+     "title": "Saham Naik Tertinggi Hari Ini, Rans Entertainmen Indonesia (RANS) Terbang 34,88%",
+     "url": "https://periskop.id/pasar-modal/20261202/saham-naik-tertinggi-rans-34-88-persen",
+     "time": "2026-12-02, sore",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -768,17 +1235,20 @@
      "title": "IHSG Hari Ini Ditutup Melemah 0,76 Persen ke 5.434",
      "url": "https://economy.okezone.com/read/2026/12/02/278/3257557/ihsg-hari-ini-ditutup-melemah-0-76-persen-ke-5-434",
      "time": "2026-12-02, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Investor Daily",
      "title": "Saham-Saham Nekat Lawan Arus, Ada BNLI dan DOID",
      "url": "https://investor.id/market/464179/sahamsaham-nekat-lawan-arus-ada-bnli-dan-doid",
      "time": "2026-12-02, siang",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -807,17 +1277,20 @@
      "title": "10 Saham Top Gainer Perdagangan Rabu 2 Desember 2026, RANS-PRDL Posisi Teratas",
      "url": "https://www.idxchannel.com/market-news/10-saham-top-gainer-perdagangan-rabu-2-desember-2026-rans-prdl-posisi-teratas",
      "time": "2026-12-02, 16.16 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Okezone",
      "title": "IHSG Hari Ini Ditutup Melemah 0,76 Persen ke 5.434",
      "url": "https://economy.okezone.com/read/2026/12/02/278/3257557/ihsg-hari-ini-ditutup-melemah-0-76-persen-ke-5-434",
      "time": "2026-12-02, sore",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -844,10 +1317,58 @@
      "title": "Harga Saham Turun Tajam, BEI Gembok Perdagangan Ekamas Mora (MORA)",
      "url": "https://www.cnbcindonesia.com/market/20261202095323-17-790348/harga-saham-turun-tajam-bei-gembok-perdagangan-ekamas-mora--mora-",
      "time": "2026-12-02, 09.53 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "bunga-AS-5persen-1des",
+   "time": null,
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Bunga obligasi Amerika tembus 5%",
+   "impact": {
+    "score": -1,
+    "why": "Bunga Amerika dan dolar yang kuat menekan rupiah dan minat asing."
+   },
+   "headline": "Bunga obligasi Amerika 10 tahun tembus 5%, dolar terkuat dalam 19 bulan",
+   "summary": "Data Amerika Selasa malam lebih kuat dari perkiraan. Indeks pabrik ISM November 55,4, di atas perkiraan 55,0. Lowongan kerja Oktober 7,74 juta, di atas perkiraan 7,45 juta dan tertinggi sejak Mei 2024. Bunga obligasi pemerintah Amerika tenor 10 tahun naik ke sekitar 5,05%, dan indeks dolar di sekitar 104,7, tertinggi sekitar 19 bulan. Pasar memperkirakan kemungkinan sekitar 94% bank sentral Amerika menaikkan bunga 0,25 poin persen pada 9 Desember.",
+   "why_it_matters": "Rupiah bisa melemah lagi dan asing bisa lebih berhati-hati. Saham yang sensitif terhadap bunga, seperti properti, paling terasa.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "FinScans",
+     "title": "Gold Slips to $3,606 as US 10-Year Treasury Yield Hits 5.05%",
+     "url": "https://finscans.com/news/2026/12/01/gold-slips-to-3606-as-us-10-year-treasury-yield-hits-505",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "InvestingLive",
+     "title": "US 10-year yield tops 5% as odds of a 50 bp Fed hike rise to 11.1%. European stocks close higher.",
+     "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "FXStreet",
+     "title": "Gold price buckles as 10-year Treasury yields top 5%, NFP looms",
+     "url": "https://fxstreet.com/news/gold-price-buckles-as-10-year-treasury-yields-top-5-nfp-looms-202612011839",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-02",
+   "unverified": true,
    "official": false
   },
   {
@@ -866,7 +1387,7 @@
    "headline": "OJK akan menyelidiki aduan dugaan manipulasi saham DSSA",
    "summary": "Koalisi Danantara Monitor menyerahkan aduan ke kantor pusat OJK pada Selasa 1 Desember 2026. Aduan itu menuduh ada manipulasi harga saham DSSA, pencucian uang, dan konflik kepentingan. Aduan diterima Kepala Departemen Pemeriksaan Khusus OJK, dan OJK menyatakan akan menganalisis lalu menyelidikinya, dengan hasil diumumkan ke publik. Menurut berita yang sama, OJK sudah menjatuhkan sanksi terkait perdagangan saham ini pada 16 Oktober dan melimpahkan perkaranya ke Bareskrim Polri pada 5 November. Tanggapan resmi perusahaan belum ditemukan.",
    "why_it_matters": "Kasus hukum yang belum selesai biasanya membuat saham sulit naik lama. Hindari membeli DSSA untuk swing sampai ada kejelasan dari OJK.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -874,10 +1395,28 @@
      "title": "OJK Bakal Investigasi Dugaan Manipulasi Saham yang Seret Pandu Sjahrir",
      "url": "https://cnnindonesia.com/ekonomi/20261201183257-78-1433807/ojk-bakal-investigasi-dugaan-manipulasi-saham-yang-seret-pandu-sjahrir",
      "time": "2026-12-01, 18.32 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Journalarta",
+     "title": "OJK dalami aduan dugaan manipulasi saham DSSA dan pencucian uang",
+     "url": "https://journalarta.com/news/2026/12/02/ojk-tindak-lanjuti-aduan-dugaan-manipulasi-saham-dssa/",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Suara Garut",
+     "title": "OJK Terima Aduan Dugaan Manipulasi Saham DSSA",
+     "url": "https://suaragarut.id/ojk-aduan-manipulasi-saham-dssa",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -904,10 +1443,20 @@
      "title": "Pengumuman pengurangan modal disetor DSSA",
      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_DSSA_B009_f431af0b-e036-4b7d-aa17-e1e798a173c7-20261201193706.pdf",
      "time": "2026-12-01, 19.37 WIB",
-     "primary": true
+     "primary": true,
+     "trusted": true
+    },
+    {
+     "name": "TipRanks",
+     "title": "IDX Announces DSSA Paid-in-Capital Reduction",
+     "url": "https://www.tipranks.com/news/company-announcements/idx-announces-dssa-paid-in-capital-reduction",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": true
   },
   {
@@ -938,24 +1487,28 @@
      "title": "Buyback Emiten Prajogo TPIA hingga BREN Tembus Rp 2 Triliun, Cek Realisasinya",
      "url": "https://katadata.co.id/finansial/bursa/6b0eb0791c488/buyback-emiten-prajogo-tpia-hingga-bren-tembus-rp-2-triliun-cek-realisasinya",
      "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Liputan6",
      "title": "Buyback Saham 5 Emiten Prajogo Pangestu Tembus Rp 2 Triliun",
      "url": "https://liputan6.com/bisnis/read/8346150/buyback-saham-5-emiten-prajogo-pangestu-tembus-rp-2-triliun",
      "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Suara",
      "title": "Lima Emiten Prajogo Pangestu Borong 1,66 Miliar Saham, Buyback Tembus Rp2 Triliun",
      "url": "https://www.suara.com/bisnis/2026/12/02/094738/lima-emiten-prajogo-pangestu-borong-166-miliar-saham-buyback-tembus-rp2-triliun",
      "time": "2026-12-02, 09.47 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -982,17 +1535,52 @@
      "title": "Adaro Andalan (AADI) Tebar Dividen Interim US$ 500 Juta, Cek Jadwal Berikut",
      "url": "https://investortrust.id/market/123672/adaro-andalan-aadi-tebar-dividen-interim-us-500-juta-cek-jadwal-berikut",
      "time": "2026-11-25, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kompas",
      "title": "Adaro Andalan (AADI) Tebar Dividen 500 Juta Dollar, Cek Jadwal Pembayarannya",
      "url": "https://money.kompas.com/read/2026/11/25/180849626/adaro-andalan-aadi-tebar-dividen-500-juta-dollar-cek-jadwal-pembayarannya",
      "time": "2026-11-25, 18.08 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "IPCC-dividen-interim",
+   "time": null,
+   "tickers": [
+    "IPCC"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Dividen interim Rp38,975 per saham",
+   "impact": {
+    "score": 1,
+    "why": "Dividen tunai, besar imbal hasilnya belum dihitung."
+   },
+   "headline": "IPCC bagikan dividen interim Rp38,975 per saham",
+   "summary": "Indonesia Kendaraan Terminal (IPCC) mengumumkan dividen interim tahun buku 2026 sebesar Rp38,975 per saham. Pembayaran dijadwalkan 18 Desember 2026. Cum date belum ditemukan dari sumber yang tersedia.",
+   "why_it_matters": "Cek cum date sebelum membeli untuk dividen. Harga turun sebesar dividen pada ex date.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-18",
+   "sources": [
+    {
+     "name": "Pluang",
+     "title": "Dividen Saham IPCC: Jadwal, Nilai & Harga 1 Lot 2026",
+     "url": "https://pluang.com/akademi/berita-analisis/dividen-saham-ipcc",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-02",
+   "unverified": true,
    "official": false
   },
   {
@@ -1016,7 +1604,7 @@
    "headline": "Deretan emiten gelar buyback menjelang akhir 2026",
    "summary": "Beberapa emiten sedang menjalankan buyback (membeli kembali saham sendiri). Menurut media, EXCL dan CDIA masing-masing sampai Rp1 triliun, MTEL sampai Rp500 miliar, SMGR Rp250 miliar, CBDK Rp150 miliar, dan GPRA Rp40 miliar. MTEL berjalan 30 November 2026 sampai 26 Februari 2027. Analis Kontan mengingatkan dampaknya ke harga biasanya tidak langsung, karena pembelian dilakukan bertahap.",
    "why_it_matters": "Buyback bisa menahan penurunan harga, tetapi jarang jadi alasan kuat untuk naik cepat.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -1024,10 +1612,12 @@
      "title": "Deretan Emiten Gelar Buyback Saham di Penghujung Tahun 2026, Ini Saran untuk Investor",
      "url": "https://investasi.kontan.co.id/news/deretan-emiten-gelar-buyback-saham-di-penghujung-tahun-2026-ini-saran-untuk-investor",
      "time": "2026-12-01, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -1054,17 +1644,108 @@
      "title": "Incar Landbank 572 Ha, DMS Propertindo (KOTA) Gelar Rights Issue 100 Miliar Saham",
      "url": "https://investasi.kontan.co.id/news/incar-landbank-572-ha-dms-propertindo-kota-gelar-rights-issue-100-miliar-saham",
      "time": "jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Fortune IDN",
      "title": "10 Saham Teraktif Pagi Ini 2 Desember 2026, KOTA Teratas",
      "url": "https://www.fortuneidn.com/market/10-saham-teraktif-pagi-ini-2-desember-2026-kota-teratas-00-k4c38-9v2mx3",
      "time": "2026-12-02, pagi",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "periskop.id",
+     "title": "DMS Propertindo (KOTA) Dapat Restu Terbitkan 100 Miliar Saham Baru",
+     "url": "https://periskop.id/pasar-modal/20261202/dms-propertindo-kota-rights-issue-100-miliar-saham-2",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "BLES-dividen-interim",
+   "time": null,
+   "tickers": [
+    "BLES"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Dividen interim Rp10,1 per saham",
+   "impact": {
+    "score": 1,
+    "why": "Dividen tunai kecil, harga turun sebesar dividen pada ex date."
+   },
+   "headline": "Superior Prima Sukses (BLES) bagi dividen interim Rp10,1 per saham",
+   "summary": "BLES membagikan dividen interim (dividen sementara sebelum tutup buku) Rp10,1 per saham, total Rp89,79 miliar. Sebagian besar media menulis cum date (hari terakhir beli supaya dapat dividen) di pasar reguler Kamis 10 Desember 2026. Pembayaran 23 Desember. Tanggal untuk pasar tunai dan tanggal pencatatan berbeda antar media.",
+   "why_it_matters": "Dividen kecil biasanya tidak cukup jadi alasan membeli untuk swing, karena harga turun sebesar dividen keesokan harinya.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-10",
+   "sources": [
+    {
+     "name": "Media Kompeten",
+     "title": "BLES Bagikan Dividen Interim Rp89,79 Miliar pada Desember 2026",
+     "url": "https://www.mediakompeten.co.id/bles-bagikan-dividen-interim-desember",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Suara Garut",
+     "title": "BLES Bagikan Dividen Interim Rp 89,79 Miliar",
+     "url": "https://suaragarut.id/bles-bagikan-dividen-interim",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-02",
+   "unverified": true,
+   "official": false
+  },
+  {
+   "id": "ADRO-dividen-interim",
+   "time": null,
+   "tickers": [
+    "ADRO"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Dividen sekitar Rp223 per saham",
+   "impact": {
+    "score": 1,
+    "why": "Imbal hasil disebut di atas 5%, harga turun sebesar dividen pada ex date 9 Desember."
+   },
+   "headline": "Dividen interim ADRO diperkirakan Rp223,30 per saham, cum date 8 Desember",
+   "summary": "Alamtri Resources (ADRO) membagikan dividen interim 350 juta dolar AS, sekitar Rp6,43 triliun. Satu media memperkirakan nilainya Rp223,30 per saham; angka per saham ini belum dicek ke pengumuman resmi. Cum date pasar reguler Selasa 8 Desember 2026, ex date (hari pertama tanpa dividen) Rabu 9 Desember, dan dibayar 17 Desember.",
+   "why_it_matters": "Kalau ingin memegang ADRO, ingat harganya akan turun sekitar Rp223 pada 9 Desember. Itu bukan kerugian bagi yang menerima dividen, tetapi bisa memicu stop loss.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-08",
+   "sources": [
+    {
+     "name": "Journalarta",
+     "title": "Dividen ADRO 2026: Rp223,30/Saham, Cum Date 8 Des 2026",
+     "url": "https://journalarta.com/news/2026/12/02/dividen-adro-2026-jadwal-cum-date/",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Suara Garut",
+     "title": "Alamtri Bagikan Dividen Interim 350 Juta Dollar AS",
+     "url": "https://suaragarut.id/alamtri-dividen-interim-2026",
+     "time": "jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-02",
+   "unverified": true,
    "official": false
   },
   {
@@ -1083,7 +1764,7 @@
    "headline": "CIMB Niaga (BNGA) bagi dividen interim Rp53,59 per saham, cum date 9 Desember",
    "summary": "CIMB Niaga membagikan dividen interim Rp53,59 per saham, total sekitar Rp1,35 triliun. Cum date pasar reguler Rabu 9 Desember 2026, ex date Kamis 10 Desember, cum date pasar tunai 11 Desember, dan dibayar Rabu 16 Desember.",
    "why_it_matters": "Dividen ini kecil dibanding harga saham, jadi bukan alasan utama untuk membeli BNGA.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-09",
    "sources": [
     {
@@ -1091,10 +1772,20 @@
      "title": "CIMB Niaga (BNGA) Tebar Dividen Interim Rp 1,35 Triliun, Cek Jadwalnya!",
      "url": "https://keuangan.kontan.co.id/news/cimb-niaga-bnga-tebar-dividen-interim-rp-135-triliun-cek-jadwalnya",
      "time": "2026-12-01, 16.34 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "KBE Online",
+     "title": "CIMB Niaga Cairkan Dividen Interim Rp1,35 Triliun, Catat Tanggal Pentingnya!",
+     "url": "https://kbeonline.id/2026/12/02/cimb-niaga-cairkan-dividen-interim-rp135-triliun-catat-tanggal-pentingnya/",
+     "time": "2026-12-02, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -1121,10 +1812,12 @@
      "title": "Gelar RUPSLB 8 Desember 2026, MBMA Masih Cari Investor Private Placement",
      "url": "https://insight.kontan.co.id/news/gelar-rupslb-8-desember-2026-mbma-masih-cari-investor-private-placement",
      "time": "jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -1151,10 +1844,12 @@
      "title": "PART Jajaki Sektor Baru, Minta Restu RUPSLB Gelar Rights Issue Rp200M",
      "url": "https://www.emitennews.com/news/part-jajaki-sektor-baru-minta-restu-rupslb-gelar-rights-issue-rp200m",
      "time": "jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -1181,10 +1876,20 @@
      "title": "CBRE Rancang Rights Issue Lepas 48 Miliar Saham",
      "url": "https://market.bisnis.com/read/20261109/7/2019735/cbre-rancang-rights-issue-lepas-48-miliar-saham",
      "time": "2026-11-09, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Demokratis",
+     "title": "CBRE Siapkan Rights Issue 48 Miliar Saham untuk Konversi Utang",
+     "url": "https://demokratis.co.id/cbre-rights-issue-konversi-utang",
+     "time": "jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -1203,7 +1908,7 @@
    "headline": "ENRG naik lagi, dua sekuritas melihat ruang naik sampai Rp1.200",
    "summary": "ENRG naik sekitar 2,8% sampai 3,6% ke Rp715 sampai Rp720 pada pagi Rabu 2 Desember 2026, dan sempat ke Rp750. BRI Danareksa Sekuritas melihat pola double bottom (dua kali memantul di harga bawah yang sama). Samuel Sekuritas mempertahankan target Rp1.200. Laba bersih sembilan bulan pertama 2026 sebesar 72,8 juta dolar AS, naik 31%. Harga penutupan belum ditemukan.",
    "why_it_matters": "Target analis bukan jaminan. ENRG sudah naik 22% pada Senin, jadi tunggu harga stabil sebelum masuk.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -1211,10 +1916,20 @@
      "title": "Momentum Bullish Saham Emiten Grup Bakrie, Bisa Melonjak 67%",
      "url": "https://investor.id/market/464193/momentum-bullish-saham-emiten-grup-bakrie-bisa-melonjak-67",
      "time": "2026-12-02, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Journalarta",
+     "title": "enrg saham: Energi Mega Persada naik 3,60% ke Rp720",
+     "url": "https://journalarta.com/news/2026/12/02/saham-energi-mega-persada-tbk-naik-360-ke-rp720/",
+     "time": "2026-12-02, pagi",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-02",
+   "unverified": false,
    "official": false
   },
   {
@@ -1233,7 +1948,7 @@
    "headline": "CIMB Niaga bagikan dividen interim Rp53,59 per saham",
    "summary": "CIMB Niaga (BNGA) membagikan dividen interim tahun buku 2026 sebesar Rp53,59 per saham, total sekitar Rp1,35 triliun. Dewan komisaris menyetujuinya pada 27 November. Cum date Rabu 9 Desember, ex date Kamis 10 Desember, dan dibayar Rabu 16 Desember. Dividen ini nanti dikurangkan dari dividen final tahun 2026.",
    "why_it_matters": "Harga BNGA biasanya turun sekitar Rp53,59 pada 10 Desember. Jangan beli hanya demi dividen.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-09",
    "sources": [
     {
@@ -1241,10 +1956,20 @@
      "title": "CIMB Niaga (BNGA) Tebar Dividen Interim Rp 1,35 Triliun, Cek Jadwalnya!",
      "url": "https://keuangan.kontan.co.id/news/cimb-niaga-bnga-tebar-dividen-interim-rp-135-triliun-cek-jadwalnya",
      "time": "2026-12-01 16:34 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Akurat",
+     "title": "BNGA Bagikan Dividen Interim Rp53,59 per Saham, Catat Tanggal Pembayarannya!",
+     "url": "https://www.akurat.co/keuangan/911330/bnga-bagikan-dividen-interim-rp53-59-per-saham-catat-tanggal-pembayarannya",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1263,7 +1988,7 @@
    "headline": "PTPP targetkan kontrak baru Rp23 triliun pada 2027",
    "summary": "Dalam paparan publik Selasa 1 Desember, PT PP (PTPP) menargetkan kontrak baru Rp23 triliun pada 2027. Sampai November 2026 kontrak baru mencapai Rp21,8 triliun, hampir sama dengan target tahun ini Rp22 triliun. Pendapatan sembilan bulan pertama 2026 Rp9,37 triliun, dari target setahun Rp15,2 triliun. Sekitar 51% kontrak datang dari pemerintah dan 35% dari BUMN.",
    "why_it_matters": "Tidak ada pertumbuhan besar yang dijanjikan. Belum ada alasan baru untuk membeli.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": null,
    "sources": [
     {
@@ -1271,10 +1996,12 @@
      "title": "PT PP (PTPP) Targetkan Raihan Kontrak baru Rp 23 Triliun pada Tahun 2027",
      "url": "https://investasi.kontan.co.id/news/pt-pp-ptpp-targetkan-raihan-kontrak-baru-rp-23-triliun-pada-tahun-2027",
      "time": "2026-12-01 16:29 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1301,17 +2028,20 @@
      "title": "Saham PPGL ARB Berjilid-jilid usai Calon Investor Strategis Batal Masuk",
      "url": "https://www.idxchannel.com/market-news/saham-ppgl-arb-berjilid-jilid-usai-calon-investor-strategis-batal-masuk",
      "time": "2026-12-01 15:40 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "iNews",
      "title": "IHSG Hari Ini Ditutup Melesat ke 5.476, DOID-TFCO Pimpin Top Gainers",
      "url": "https://www.inews.id/finance/keuangan/ihsg-hari-ini-ditutup-melesat-ke-5476-doid-tfco-pimpin-top-gainers",
      "time": "2026-12-01 16:26 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1330,7 +2060,7 @@
    "headline": "Bumi Atsiri Prima tetapkan harga saham perdana Rp168",
    "summary": "Bumi Atsiri Prima (BUAT), produsen minyak atsiri seperti minyak nilam dan pala, menetapkan harga IPO (penjualan saham pertama ke publik) Rp168 per saham. Kisaran awalnya Rp135 sampai Rp190. Perusahaan menjual 534 juta saham baru atau 25,02% dari modal, dengan dana sekitar Rp89,71 miliar. Masa penawaran 1 sampai 7 Desember, dan saham mulai diperdagangkan Rabu 9 Desember.",
    "why_it_matters": "Saham IPO kecil sering bergerak liar di hari-hari pertama. Ini bukan saham untuk pemula.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-09",
    "sources": [
     {
@@ -1338,10 +2068,12 @@
      "title": "Bumi Atsiri Prima (BUAT) Patok Harga IPO Rp168 per Saham",
      "url": "https://www.idxchannel.com/market-news/bumi-atsiri-prima-buat-patok-harga-ipo-rp168-per-saham",
      "time": "2026-12-01 14:44 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1368,17 +2100,20 @@
      "title": "BEI Cecar CUAN, Pertanyakan Aksi Korporasi hingga Gerak Pemegang Saham",
      "url": "https://www.cnbcindonesia.com/market/20261201113232-17-790039/bei-cecar-cuan-pertanyakan-aksi-korporasi-hingga-gerak-pemegang-saham",
      "time": "2026-12-01 11.32 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Suara",
      "title": "Alasan Pergerakan Saham CDIA Jadi Sorotan Hingga BEI Turun Tangan",
      "url": "https://www.suara.com/bisnis/2026/12/01/064000/alasan-pergerakan-saham-cdia-jadi-sorotan-hingga-bei-turun-tangan",
      "time": "2026-12-01 06.40 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1405,31 +2140,74 @@
      "title": "Rogoh Dana Rp 500 miliar, MTEL Eksekusi Buyback Saham",
      "url": "https://insight.kontan.co.id/news/rogoh-dana-rp-500-miliar-mtel-eksekusi-buyback-saham",
      "time": "2026-12-01 07:42 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Bisnis.com",
      "title": "Mitratel (MTEL) Rencanakan Buyback Rp500 Miliar",
      "url": "https://market.bisnis.com/read/20261130/192/2025596/mitratel-mtel-rencanakan-buyback-rp500-miliar",
      "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "Harga Saham Anjlok 61%, Emiten Telekomunikasi Ini Siapkan Rp 500 Miliar untuk Buyback",
      "url": "https://investasi.kontan.co.id/news/harga-saham-anjlok-61-emiten-telekomunikasi-ini-siapkan-rp-500-miliar-untuk-buyback",
      "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Suara",
      "title": "Saham MTEL Terus Tertekan, Kini Gelontorkan Rp500 Miliar untuk Buyback",
      "url": "https://www.suara.com/bisnis/2026/12/01/082317/saham-mtel-terus-tertekan-kini-gelontorkan-rp500-miliar-untuk-buyback",
      "time": "2026-12-01 08.23 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "dolar-bunga-AS-30nov",
+   "time": "05:00 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Dolar dan bunga Amerika naik lagi",
+   "impact": {
+    "score": -1,
+    "why": "Dolar yang menguat menambah tekanan pada rupiah yang sudah di rekor terlemah."
+   },
+   "headline": "Dolar AS dan bunga obligasi Amerika naik, kenaikan bunga The Fed Desember hampir pasti",
+   "summary": "Indeks dolar AS naik sekitar 0,4% ke sekitar 104,44 pada Senin 30 November waktu Amerika. Bunga obligasi pemerintah Amerika 10 tahun naik ke sekitar 4,93% sampai 4,98%. Pelaku pasar memberi peluang lebih dari 90% bahwa bank sentral Amerika menaikkan bunga pada 9 Desember. Data lapangan kerja Amerika keluar Jumat 4 Desember, dengan perkiraan sekitar 90 ribu pekerjaan baru.",
+   "why_it_matters": "Rupiah ditutup Senin di Rp18.394 per dolar, rekor terlemah. Dolar yang terus kuat bisa membuat asing menahan pembelian saham Indonesia.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "investingLive",
+     "title": "investingLive Americas FX news wrap 30 Nov: AI stocks lift Nasdaq as the dollar and yields rise",
+     "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-30-nov-ai-stocks-lift-nasdaq-as-the-dollar-and-yields-rise/",
+     "time": "2026-11-30, sore waktu New York",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Babypips",
+     "title": "Financial & Forex Market Recap: Nov. 30, 2026",
+     "url": "https://www.babypips.com/news/daily-financial-forex-market-recap-2026-11-30",
+     "time": "2026-11-30",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-01",
+   "unverified": true,
    "official": false
   },
   {
@@ -1456,24 +2234,28 @@
      "title": "SMBC Indonesia Bidik Go Private, Siapkan Tender Offer Saham di Harga Rp 4.500",
      "url": "https://keuangan.kontan.co.id/news/smbc-indonesia-bidik-go-private-siapkan-tender-offer-saham-di-harga-rp-4500",
      "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "IDX Channel",
      "title": "Go Private, SMBC Indonesia (BTPN) Sodorkan Harga Penawaran 2 Kali Lipat",
      "url": "https://www.idxchannel.com/market-news/go-private-smbc-indonesia-btpn-sodorkan-harga-penawaran-2-kali-lipat",
      "time": "2026-11-30, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "BTPN Berencana Voluntary Delisting, Cek Profil dan Harga Tender Offer Sahamnya",
      "url": "https://investasi.kontan.co.id/news/btpn-berencana-voluntary-delisting-cek-profil-dan-harga-tender-offer-sahamnya",
      "time": "2026-12-01 11:13 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1500,17 +2282,28 @@
      "title": "IHSG Menguat 1,05% ke 5.394 pada Senin (30/11)",
      "url": "https://investasi.kontan.co.id/news/ihsg-menguat-105-ke-5394-pada-senin-3011-mdka-wifi-pwon-top-gainers-lq45",
      "time": "2026-11-30, 16.08 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "CNBC Indonesia",
      "title": "IHSG Ditutup Menguat 1,52% ke Level 5.476,18",
      "url": "https://www.cnbcindonesia.com/market/20261201155556-17-790178/ihsg-ditutup-menguat-152-ke-level-547618",
      "time": "2026-12-01 16:04 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Journalarta",
+     "title": "Saham ENRG ditutup Rp730, naik 24,79% pada 30 November",
+     "url": "https://journalarta.com/news/2026/11/30/saham-enrg-ditutup-di-rp730-kenaikan-harian-terbesar-sejak-agustus/",
+     "time": "2026-11-30",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1537,24 +2330,28 @@
      "title": "Krakatau Steel (KRAS) Cetak Laba Bersih US$ 83,1 Juta per Kuartal III-2026",
      "url": "https://investasi.kontan.co.id/news/krakatau-steel-kras-cetak-laba-bersih-us-831-juta-per-kuartal-iii-2026",
      "time": "2026-11-28, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Liputan6",
      "title": "Krakatau Steel Kantongi Laba US$ 83,1 Juta",
      "url": "https://www.liputan6.com/bisnis/read/8344197/krakatau-steel-kantongi-laba-us-831-juta",
      "time": "2026-11-28",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Kontan",
      "title": "Simak Prospek Kinerja dan Rekomendasi Saham Emiten Baja yang Mulai Pulih",
      "url": "https://investasi.kontan.co.id/news/simak-prospek-kinerja-dan-rekomendasi-saham-emiten-baja-yang-mulai-pulih",
      "time": "2026-12-01 11:47 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1581,17 +2378,20 @@
      "title": "Cum Date Mulai Hari Ini! 5 Saham Bagi Dividen Desember 2026, Yield ASGR & AADI 11%",
      "url": "https://investasi.kontan.co.id/news/cum-date-mulai-hari-ini-5-saham-bagi-dividen-desember-2026-yield-asgr-aadi-11",
      "time": "2026-11-30 07.29 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "CNBC Indonesia",
      "title": "6 Saham Masuk Cum Date Dividen Pekan Ini, Simak Jadwalnya!",
      "url": "https://cnbcindonesia.com/market/20261130080407-17-789560/6-saham-masuk-cum-date-dividen-pekan-ini-simak-jadwalnya",
      "time": "2026-11-30 08.25 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1618,25 +2418,93 @@
      "title": "Alamtri Resources (ADRO) Tebar Dividen Interim US$ 350 Juta, Cek Jadwal Ini",
      "url": "https://investortrust.id/market/124137/alamtri-resources-adro-tebar-dividen-interim-us-350-juta-cek-jadwal-ini",
      "time": "2026-11-30 20:59 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Bisnis.com",
      "title": "Alamtri (ADRO) Bagikan Dividen Interim US$350 Juta, Cek Jadwalnya",
      "url": "https://market.bisnis.com/read/20261201/192/2025706/alamtri-adro-bagikan-dividen-interim-us350-juta-cek-jadwalnya",
      "time": "2026-12-01 (judul saja)",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Keterbukaan informasi BEI",
      "title": "Pengumuman jadwal pembagian dividen interim ADRO",
      "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_ADRO_E007_27bd585d-c1dd-4ba0-bdab-785424ecbe25-20261130200316.pdf",
      "time": "2026-11-30 20.03 WIB",
-     "primary": true
+     "primary": true,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": true
+  },
+  {
+   "id": "IDEA-suspensi",
+   "time": null,
+   "tickers": [
+    "IDEA"
+   ],
+   "category": "issue",
+   "scope": "company",
+   "short": "Perdagangan dihentikan setelah naik 124%",
+   "impact": {
+    "score": -1,
+    "why": "Saham dihentikan setelah naik tanpa kabar; pemegang tidak bisa menjual sampai dibuka lagi."
+   },
+   "headline": "Bursa menghentikan perdagangan saham IDEA mulai 1 Desember setelah harganya naik 124%",
+   "summary": "Bursa Efek Indonesia menghentikan sementara (suspensi) perdagangan saham Idea Indonesia Akademi (IDEA) mulai sesi pertama Selasa 1 Desember 2026, di pasar reguler dan pasar tunai, sampai ada pengumuman lanjutan. Alasannya kenaikan harga yang sangat besar: sekitar 124,54% dari 12 sampai 30 November 2026. Pada 30 November saham ini ditutup Rp494. Ini penghentian kedua sejak September 2026.",
+   "why_it_matters": "Saham yang naik tanpa kabar lalu dihentikan sering turun tajam saat dibuka lagi. Hindari mengejar saham seperti ini.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "TopBusiness",
+     "title": "BEI Hentikan Sementara Perdagangan Saham IDEA Mulai 1 Desember",
+     "url": "https://www.topbusiness.id/141241/bei-hentikan-sementara-perdagangan-saham-idea-mulai-1-desember.html",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-01",
+   "unverified": true,
+   "official": false
+  },
+  {
+   "id": "RUNS-tunggak-gaji",
+   "time": null,
+   "tickers": [
+    "RUNS"
+   ],
+   "category": "issue",
+   "scope": "company",
+   "short": "Tunggak gaji karyawan Rp6,71 miliar",
+   "impact": {
+    "score": -1,
+    "why": "Tanda perusahaan kekurangan uang dan ada risiko gugatan."
+   },
+   "headline": "Global Sukses Solusi (RUNS) mengaku menunggak gaji karyawan Rp6,71 miliar",
+   "summary": "RUNS mengakui ada gaji dan tunjangan karyawan yang sudah jatuh tempo tetapi belum dibayar, sebesar Rp6,71 miliar per 31 Oktober 2026. Perusahaan berjanji mengumumkan gugatan, putusan, dan pelaksanaan putusan paling lambat 2 Desember 2026. Ukuran utang ini dibanding kas perusahaan belum diketahui.",
+   "why_it_matters": "Perusahaan yang tidak bisa membayar gaji sedang kesulitan uang. Ini saham yang sebaiknya dihindari.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-02",
+   "sources": [
+    {
+     "name": "periskop.id",
+     "title": "Global Sukses Solusi (RUNS) Akui Tunggak Gaji Karyawan Rp6,71 Miliar",
+     "url": "https://periskop.id/pasar-modal/20261201/global-sukses-solusi-runs-tunggakan-gaji-karyawan-bpjs",
+     "time": "2026-12-01, jam tidak terbaca",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-12-01",
+   "unverified": true,
+   "official": false
   },
   {
    "id": "AMAR-laba-9m26",
@@ -1662,10 +2530,12 @@
      "title": "Laba Bersih Amar Bank Naik 30,35 Persen pada Kuartal III-2026",
      "url": "https://www.fortuneidn.com/finance/laba-bersih-amar-bank-tumbuh-30-35-persen-jadi-rp227-7-miliar-hingga-kuartal-iii-2026-00-ccw2k-r16dw4",
      "time": "2026-12-01 (judul saja)",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-12-01",
+   "unverified": false,
    "official": false
   },
   {
@@ -1689,7 +2559,7 @@
    "headline": "Penawaran tender TRUK di Rp740 dan TGUK di Rp56 masih berjalan",
    "summary": "Penawaran tender (penawaran beli kepada pemegang saham publik) TRUK di Rp740 per saham berjalan sampai Senin 7 Desember 2026. Penawaran tender wajib TGUK di Rp56 per saham untuk paling banyak 766,73 juta saham berjalan sampai Selasa 8 Desember 2026.",
    "why_it_matters": "Pemegang saham bisa menjual ke penawar di harga itu. Bandingkan dulu dengan harga pasar sebelum memutuskan.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-07",
    "expires": "2026-12-08",
    "sources": [
@@ -1698,10 +2568,12 @@
      "title": "Agenda Aksi Korporasi Hari Ini, Ada Cum Date Dividen hingga RUPS",
      "url": "https://investor.id/market/463263/agenda-aksi-korporasi-hari-ini-ada-cuma-date-dividen-hingga-rups",
      "time": "2026-11-25 09.29 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-26",
+   "unverified": false,
    "official": false
   },
   {
@@ -1726,17 +2598,20 @@
      "title": "AS Tiba-Tiba Kirim 2 Kabar Buruk Sekaligus, IHSG-Rupiah dalam Bahaya!",
      "url": "https://www.cnbcindonesia.com/research/20261126045253-128-788536/as-tiba-tiba-kirim-2-kabar-buruk-sekaligus-ihsg-rupiah-dalam-bahaya",
      "time": "2026-11-26 06.25 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Warta Ekonomi",
      "title": "Jelang Akhir Pekan, IHSG Menguat 0,86% ke Level 5.242,17",
      "url": "https://wartaekonomi.co.id/read650657/jelang-akhir-pekan-ihsg-menguat-086-ke-level-524217",
      "time": "2026-11-26 16.08 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-26",
+   "unverified": false,
    "official": false
   },
   {
@@ -1763,10 +2638,12 @@
      "title": "IPO, Bumi Atsiri Prima (BUAT) Tawarkan Saham Rp 135 - Rp 190 per Saham",
      "url": "https://www.cnbcindonesia.com/market/20261123143442-17-787639/ipo-bumi-atsiri-prima--buat--tawarkan-saham-rp-135--rp-190-per-saham",
      "time": "2026-11-23 14.38 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-25",
+   "unverified": false,
    "official": false
   },
   {
@@ -1804,17 +2681,28 @@
      "title": "MSCI Bantah Isu Pasar Saham Indonesia Lolos dari Downgrade",
      "url": "https://www.suara.com/bisnis/2026/11/24/112539/msci-bantah-isu-pasar-saham-indonesia-lolos-dari-downgrade",
      "time": "2026-11-24 11.25 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "InvestorTrust",
      "title": "Heboh Kabar Indonesia Aman dari Status Standalone Market, Ini Bantahan Tegas MSCI",
      "url": "https://investortrust.id/market/123498/heboh-kabar-indonesia-aman-dari-status-standalone-market-ini-bantahan-tegas-msci",
      "time": "2026-11-24 11.31 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Bareksa",
+     "title": "MSCI Bantah Batal Turunkan Status RI, Konsultasi Tetap Berjalan",
+     "url": "https://www.bareksa.com/berita/saham/2026-11-24/msci-bantah-batal-turunkan-status-ri-konsultasi-tetap-berjalan",
+     "time": "2026-11-24",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-11-25",
+   "unverified": false,
    "official": false
   },
   {
@@ -1841,17 +2729,28 @@
      "title": "Emiten Prajogo Pangestu (CDIA) Realisasikan Buyback Rp1 Triliun hingga 22 Februari 2027",
      "url": "https://wartaekonomi.co.id/read649671/emiten-prajogo-pangestu-cdia-realisasikan-buyback-rp1-triliun-hingga-22-februari-2027",
      "time": "2026-11-23 10.01 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Investor Daily",
      "title": "IHSG Melaju, 4 Saham Mentok ARA",
      "url": "https://investor.id/market/463017/ihsg-melaju-4-saham-mentok-ara",
      "time": "2026-11-23 16.30 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Mirae Asset Sekuritas",
+     "title": "News Update 23 Nov 2026: CDIA, Grup Merdeka, TINS",
+     "url": "https://sekuritas.miraeasset.co.id/id/news/latest/news-update-23-nov-2026-cdia-grup-merdeka-tins",
+     "time": "2026-11-23 pagi WIB",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-11-23",
+   "unverified": false,
    "official": false
   },
   {
@@ -1878,10 +2777,12 @@
      "title": "Prodia (PRDA) Bakal Stock Split 1:5, Simak Jadwal Lengkapnya",
      "url": "https://investortrust.id/market/119401/prodia-prda-bakal-stock-split-1-5-simak-jadwal-lengkapnya",
      "time": "2026-10-15 16.22 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-23",
+   "unverified": false,
    "official": false
   },
   {
@@ -1908,17 +2809,20 @@
      "title": "Gelar RUPSLB 8 Desember 2026, MBMA Masih Cari Investor Private Placement",
      "url": "https://insight.kontan.co.id/news/gelar-rupslb-8-desember-2026-mbma-masih-cari-investor-private-placement",
      "time": "2026-11-18 07:38 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Bisnis.com",
      "title": "MBMA Rancang Private Placement, Lepas 10,79 Miliar Saham Baru",
      "url": "https://market.bisnis.com/read/20261030/192/2017134/",
      "time": "2026-10-30, jam tidak terbaca",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-18",
+   "unverified": false,
    "official": false
   },
   {
@@ -1958,31 +2862,36 @@
      "title": "IHSG Berpeluang Menguat pada Senin (16/11), Cek Sentimen Serta Rekomendasi Sahamnya",
      "url": "https://investasi.kontan.co.id/news/ihsg-berpeluang-menguat-pada-senin-1611-cek-sentimen-serta-rekomendasi-sahamnya",
      "time": "2026-11-15 16:41 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Bisnis.com",
      "title": "FTSE Russell Coret 14 Saham HSC, Ini Daftar Emitennya",
      "url": "https://market.bisnis.com/read/20261115/7/2021409/ftse-russell-coret-14-saham-hsc-ini-daftar-emitennya",
      "time": "2026-11-15",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "Bisnis.com",
      "title": "Respons BEI usai FTSE Keluarkan 14 Saham RI, Pastikan Pembenahan Pasar Berlanjut",
      "url": "https://market.bisnis.com/read/20261115/7/2021442/respons-bei-usai-ftse-keluarkan-14-saham-ri-pastikan-pembenahan-pasar-berlanjut",
      "time": "2026-11-15",
-     "primary": false
+     "primary": false,
+     "trusted": true
     },
     {
      "name": "CNBC Indonesia",
      "title": "Pasca Pengumuman FTSE Russell, 5 Saham RI Ini Bisa Dilirik",
      "url": "https://www.cnbcindonesia.com/market/20261116082251-17-785427/pasca-pengumuman-ftse-russell-5-saham-ri-ini-bisa-dilirik",
      "time": "2026-11-16 09:46 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-16",
+   "unverified": false,
    "official": false
   },
   {
@@ -2001,7 +2910,7 @@
    "headline": "Pengendali baru TGUK tawar beli saham publik di Rp56 per saham sampai 8 Desember",
    "summary": "Visionary Capital Group, pengendali baru TGUK, wajib menawar membeli saham publik (penawaran tender) di Rp56 per saham untuk paling banyak 766,73 juta saham atau 21,47% dari modal, senilai sampai Rp42,93 miliar. Masa penawaran 9 November sampai 8 Desember 2026. Penjualan TGUK sembilan bulan pertama 2026 Rp460,58 miliar, dibanding Rp2,88 miliar setahun sebelumnya. Harga pasar TGUK tidak ditemukan.",
    "why_it_matters": "Penawaran tender menjadi batas bawah harga sampai 8 Desember. Cek dulu harga pasar sebelum menilai untung atau ruginya.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-08",
    "sources": [
     {
@@ -2009,10 +2918,12 @@
      "title": "VCG Tawarkan Tender Wajib TGUK Rp56 per Saham",
      "url": "https://www.idxchannel.com/market-news/vcg-tawarkan-tender-wajib-tguk-rp56-per-saham",
      "time": "2026-11-16 15:42 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-16",
+   "unverified": false,
    "official": false
   },
   {
@@ -2029,7 +2940,7 @@
    "headline": "Pasar tetap memperkirakan The Fed menaikkan bunga 8 sampai 9 Desember",
    "summary": "Walau harga produsen Oktober sedikit lebih rendah dari perkiraan, pasar masih memperkirakan bank sentral Amerika (The Fed) menaikkan bunga 0,25% pada rapat 8 sampai 9 Desember. Imbal hasil obligasi Amerika 10 tahun naik sekitar 0,05 poin persen ke sekitar 5,15% pada Jumat. Pekan sebelumnya peluang kenaikan 0,25% diperkirakan sekitar 85% sampai 89%. Ini menjaga dolar tetap kuat.",
    "why_it_matters": "Selama bunga Amerika naik, rupiah sulit menguat dan asing bisa terus menjual saham di Indonesia.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-09",
    "sources": [
     {
@@ -2037,10 +2948,20 @@
      "title": "IHSG Berpeluang Menguat pada Senin (16/11), Cek Sentimen Serta Rekomendasi Sahamnya",
      "url": "https://investasi.kontan.co.id/news/ihsg-berpeluang-menguat-pada-senin-1611-cek-sentimen-serta-rekomendasi-sahamnya",
      "time": "2026-11-15 16:41 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Vista Partners",
+     "title": "Weekly Stock Market Summary: November 13, 2026: Nasdaq Slides as Inflation and AI Risks Shape Wall Street",
+     "url": "https://vistapglobal.com/weekly-stock-market-summary-november-13-2026-nasdaq-slides-as-inflation-and-ai-risks-shape-wall-street-ant-eprx-googl-gs-modd-msft-nvda-ser-spcx/",
+     "time": "2026-11-14 05:17 WIB",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-11-16",
+   "unverified": false,
    "official": false
   },
   {
@@ -2057,7 +2978,7 @@
    "headline": "Pasar kini hampir pasti The Fed menaikkan bunga 8 sampai 9 Desember; imbal hasil obligasi 10 tahun sekitar 5,10%",
    "summary": "Pada Kamis 12 November, imbal hasil obligasi Amerika 10 tahun naik sekitar 0,10 poin persen ke sekitar 5,10%, dan yang 2 tahun di sekitar 4,86%. Peluang kenaikan bunga The Fed 0,25% pada rapat 8 sampai 9 Desember sekitar 85% menurut Kitco dan 89% menurut CME FedWatch yang dikutip USAGold; sisanya memperkirakan kenaikan 0,5%. Indeks dolar Amerika di 103,17, dekat titik tertingginya sejak April 2025. Yen di 159,89 per dolar dan dolar Australia di titik terendahnya sejak Januari.",
    "why_it_matters": "Rupiah sudah di rekor terlemahnya Kamis. Dolar yang terus kuat bisa menahan kenaikan IHSG dan menekan saham yang punya utang dolar.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-09",
    "sources": [
     {
@@ -2065,10 +2986,28 @@
      "title": "Gold, silver slide as Treasury yields surge, Fed hike concerns intensify - Kitco PM Report",
      "url": "https://www.kitco.com/news/article/2026-11-12/gold-silver-slide-treasury-yields-surge-fed-hike-concerns-intensify-kitco",
      "time": "2026-11-13 05:16 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "USAGold",
+     "title": "Gold Tumbles 3% To $3,866 As Dollar Hits 19-Month High On Fed Hike Bets; Silver Slides Under $50",
+     "url": "https://www.usagold.com/daily-precious-metals-market-report-november-12-2026/",
+     "time": "2026-11-12 22:46 WIB",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "Finwire",
+     "title": "Financial & Forex Market Recap: Nov. 12, 2026",
+     "url": "https://finwire.io/news/forex-news/financial-forex-market-recap-nov-12-2026",
+     "time": "2026-11-13 dini hari WIB",
+     "primary": false,
+     "trusted": false
     }
    ],
    "date": "2026-11-13",
+   "unverified": false,
    "official": false
   },
   {
@@ -2088,7 +3027,7 @@
    "headline": "Garuda Indonesia menetapkan jadwal rights issue 248,71 miliar saham: cum date Senin 21 Desember 2026",
    "summary": "GIAA akan menerbitkan paling banyak 248,71 miliar saham baru Seri E dengan harga Rp58 sampai Rp68 per saham, sekitar 37,92% dari modal setelah rights issue (penawaran saham baru kepada pemegang saham lama). Danantara Asset Management, pemegang 91,11%, menebus haknya dengan menyerahkan 82,10 miliar saham GMFI (65,77% dari GMFI) senilai Rp5,66 triliun. Jadwalnya: pernyataan pendaftaran diperkirakan efektif 11 Desember, cum date 21 Desember, ex date 22 Desember, perdagangan hak 29 Desember 2026 sampai 7 Januari 2027. Dana tunai dari publik dipakai untuk perbaikan kabin, internet di pesawat, ruang tunggu, dan pengecatan pesawat.",
    "why_it_matters": "Pemegang saham kecil harus siap menebus atau terdilusi sampai 37,92%. Tanggalnya di luar masa pegang swing saat ini.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-21",
    "sources": [
     {
@@ -2096,10 +3035,50 @@
      "title": "Garuda Indonesia Siapkan Rights Issue Rp 6,21 Triliun, Danantara Inbreng Saham GMFI",
      "url": "https://investasi.kontan.co.id/news/garuda-indonesia-siapkan-rights-issue-rp-621-triliun-danantara-inbreng-saham-gmfi",
      "time": "2026-11-11 15:28 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-12",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "fed-desember-pasti-naik",
+   "time": "13:11 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Pasar yakin bunga Amerika naik Desember",
+   "impact": {
+    "score": -1,
+    "why": "Bunga Amerika yang naik biasanya menekan rupiah dan membuat dana asing berhati-hati di pasar berkembang."
+   },
+   "headline": "Peluang bunga Amerika naik pada Desember kini 100% menurut perhitungan pasar, emas tertahan",
+   "summary": "Setelah inflasi Amerika bulan Oktober lebih tinggi dari perkiraan, alat hitung CME menunjukkan peluang kenaikan bunga Amerika pada Desember 100%, dari 84% sebelum data keluar. Goldman Sachs memperkirakan kenaikan lagi pada Maret. Harga emas turun hampir 3% ke 4.017,21 dolar AS per ons pada Selasa, lalu naik tipis 0,3% ke 4.043,62 dolar AS pada Rabu pukul 10.03 WIB. Rapat bank sentral Amerika berikutnya 8 dan 9 Desember.",
+   "why_it_matters": "Emas yang tertahan menjelaskan kenapa ANTM dan AMMN dijual asing. Jangan buru-buru membeli saham emas.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "Business Recorder",
+     "title": "Gold edges higher after sharp selloff, Fed hike bets weigh",
+     "url": "https://www.brecorder.com/news/40448394/gold-edges-higher-after-sharp-selloff-fed-hike-bets-weigh",
+     "time": "2026-11-11 13:11 WIB",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "StockTitan",
+     "title": "Tech Stocks Rise in the Stock Market Today Live, November 11, 2026, With CoreWeave Up the Day After Its Results",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-11-2026",
+     "time": "2026-11-12 01:27 WIB",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-11-12",
+   "unverified": true,
    "official": false
   },
   {
@@ -2118,7 +3097,7 @@
    "headline": "CBRE siapkan rights issue sampai 48 miliar saham, sebagian untuk mengubah utang Rp858,59 miliar menjadi saham",
    "summary": "Dalam pengumuman 9 November, CBRE berencana menerbitkan sampai 48 miliar saham baru bernilai nominal Rp25. Sebagian dipakai untuk mengubah utang Rp858,59 miliar (48,5 juta dolar AS) kepada empat kreditur menjadi saham. Harga dan jumlah akhir ditetapkan di prospektus. RUPS luar biasa dijadwalkan Rabu 16 Desember 2026.",
    "why_it_matters": "Utang yang diubah jadi saham meringankan beban bunga, tetapi menambah jumlah saham sangat banyak. Hindari sampai harganya jelas.",
-   "status": "confirmed",
+   "status": "unconfirmed",
    "event_date": "2026-12-16",
    "sources": [
     {
@@ -2126,10 +3105,50 @@
      "title": "CBRE Siapkan Rights Issue 48 Miliar Saham, Konversi Utang Rp858,59 Miliar",
      "url": "https://www.idxchannel.com/market-news/cbre-siapkan-rights-issue-48-miliar-saham-konversi-utang-rp85859-miliar",
      "time": "2026-11-11 07:06 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-11",
+   "unverified": false,
+   "official": false
+  },
+  {
+   "id": "inflasi-amerika-oktober-panas",
+   "time": "05:44 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Inflasi Amerika di atas perkiraan",
+   "impact": {
+    "score": -1,
+    "why": "Bunga Amerika yang hampir pasti naik membuat dana asing lebih menahan diri di pasar berkembang seperti Indonesia."
+   },
+   "headline": "Harga konsumen Amerika naik 0,4% pada Oktober, di atas perkiraan 0,3%; pasar yakin bunga Amerika naik Desember",
+   "summary": "Harga konsumen Amerika bulan Oktober naik 0,4% dalam sebulan, sedangkan ekonom memperkirakan 0,3%. Ini bulan ketiga beruntun dengan kenaikan 0,4% atau lebih, dan inflasi inti (tanpa makanan dan energi) naik 0,3%, juga di atas perkiraan. Pejabat bank sentral Amerika Christopher Waller mendukung kenaikan bunga Desember, dan Lorie Logan menyebut perlu dua kali kenaikan lagi. Pasar kini memperkirakan bunga pasti naik minimal 0,25 poin persen pada rapat 8 dan 9 Desember, dan imbal hasil obligasi 2 tahun naik hampir 0,19 poin persen ke 4,736%. Angka inflasi tahunan belum ditemukan.",
+   "why_it_matters": "Saham bank dan properti paling rentan saat bunga Amerika naik. Rupiah juga bisa melemah.",
+   "status": "unconfirmed",
+   "event_date": "2026-12-09",
+   "sources": [
+    {
+     "name": "Reuters lewat GV Wire",
+     "title": "Wall St Ends Lower as Hot Inflation Data, Fed Comments Heighten Rate Worries",
+     "url": "https://gvwire.com/2026/11/10/wall-st-ends-lower-as-hot-inflation-data-fed-comments-heighten-rate-worries/",
+     "time": "2026-11-11 05:44 WIB",
+     "primary": false,
+     "trusted": false
+    },
+    {
+     "name": "StockTitan",
+     "title": "The Stock Market Today, November 10, 2026, Closed Lower on the Day BLS Data Show Core Prices Rising Again",
+     "url": "https://www.stocktitan.net/articles/stock-market-today-live-november-10-2026",
+     "time": "2026-11-11 pagi WIB",
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "date": "2026-11-11",
+   "unverified": true,
    "official": false
   },
   {
@@ -2156,10 +3175,12 @@
      "title": "Paragon Karya Perkasa Mau Pecah Saham 1:10, Harga PKPK Jadi Rp 20",
      "url": "https://www.cnbcindonesia.com/market/20261104111936-17-782171/paragon-karya-perkasa-mau-pecah-saham-110-harga-pkpk-jadi-rp-20",
      "time": "2026-11-04 11:23 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "date": "2026-11-04",
+   "unverified": false,
    "official": false
   },
   {
@@ -2180,7 +3201,8 @@
      "title": "Trisula International (TRIS) Siapkan Anggaran untuk Buyback Saham",
      "url": "https://investasi.kontan.co.id/news/trisula-international-tris-siapkan-anggaran-untuk-buyback-saham",
      "time": "2026-11-03 05:53 WIB",
-     "primary": false
+     "primary": false,
+     "trusted": true
     }
    ],
    "scope": "company",
@@ -2190,6 +3212,7 @@
     "why": "Untuk perusahaan sekecil TRIS, buyback Rp10 miliar cukup besar dibanding nilai pasarnya, jadi bisa menopang harga."
    },
    "date": "2026-11-03",
+   "unverified": false,
    "official": false
   }
  ],
@@ -3228,6 +4251,7 @@
   "IGAR": "Champion Pacific Indonesia",
   "IMAS": "Indomobil Sukses Internasional",
   "INDF": "Indofood Sukses Makmur",
+  "IPCC": "Indonesia Kendaraan Terminal",
   "ISAP": "Isra Presisi Indonesia",
   "ITMG": "Indo Tambangraya Megah",
   "JELI": "Niramas Utama",
@@ -3240,15 +4264,19 @@
   "MAPI": "Mitra Adiperkasa",
   "MAYA": "Bank Mayapada Internasional",
   "MBMA": "Merdeka Battery Materials",
+  "MEDC": "Medco Energi Internasional",
   "MLBI": "Multi Bintang Indonesia",
   "MORA": "Ekamas Mora Republik",
   "MPRO": "Maha Properti Indonesia",
   "MTEL": "Dayamitra Telekomunikasi",
   "NEST": "Esta Indonesia",
   "NFCX": "NFC Indonesia",
+  "NINE": "Techno9 Indonesia",
   "NISP": "Bank OCBC NISP",
+  "PACK": "Abadi Nusantara Hijau Investama",
   "PALM": "Provident Investasi Bersama",
   "PART": "Cipta Perdana Lancar",
+  "PGAS": "Perusahaan Gas Negara (Persero)",
   "PJAA": "Pembangunan Jaya Ancol",
   "PKPK": "Paragon Karya Perkasa",
   "POOL": "Pool Advista Indonesia",
@@ -3284,6 +4312,7 @@
   "ULTJ": "Ultrajaya Milk Industry & Trading Company",
   "UNTR": "United Tractors",
   "UNVR": "Unilever Indonesia",
+  "WIKA": "Wijaya Karya (Persero)",
   "WTON": "Wijaya Karya Beton"
  }
 }
