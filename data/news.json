@@ -2827,7 +2827,54 @@
    "official": false
   }
  ],
- "official": [],
+ "official": [
+  {
+   "id": "idx-BNLI-5ad96d35-93ee-476a-ab47-e3e00f6d558d-202",
+   "date": "2026-12-07",
+   "time": "09:23 WIB",
+   "ticker": "BNLI",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal Penjelasan atas Permintaan Penjelasan Bursa No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Seluruh informasi atau fakta material yang diketahui oleh Perseroan telah disampaikan kepada publik sesuai dengan ketentuan Peraturan OJK Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten A",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_BNLI_E023A_5ad96d35-93ee-476a-ab47-e3e00f6d558d-20261207092318.pdf",
+   "files": []
+  },
+  {
+   "id": "idx-GTRA-f1b243eb-c012-4359-9fed-82705e51dd41-202",
+   "date": "2026-12-07",
+   "time": "08:09 WIB",
+   "ticker": "GTRA",
+   "category": "corporate-action",
+   "label": "Rencana rights issue",
+   "title": "Informasi atau Fakta Material lainnya Penyampaian Bukti Pengumuman atas Perubahan KI PMTHMETD_GTRA",
+   "subject": "Penyampaian Bukti Pengumuman atas Perubahan KI PMTHMETD_GTRA",
+   "excerpt": "Merujuk kepada Pasal 15B Peraturan OJK Nomor 14/POJK.04/2019 tentang Perubahan atas Peraturan Otoritas Jasa Keuangan Nomor 32/POJK.04/2015 tentang Penambahan Modal Perusahaan Terbuka Dengan Memberikan Hak Memesan Efek Terlebih Dahulu, Peraturan BEI No I-E sebagaimana tercantum dalam Lampiran Surat Keputusan Direksi PT Bursa Efek Indonesia Nomor KEP-00087/BEI/12-2025 tentang Kewajiban Penyampaian Informasi, dan Surat Perseroan Nomor 499/GT-CORSEC/XII/2026 tertanggal 3 Desember 2026 perihal Penyampaian Perubahan dan/atau Tambahan Informasi atas Keterbukaan Informasi Rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu PT GRAHAPRIMA SUKSESMANDIRI Tbk (\"Perseroan\"), maka melalui surat",
+   "stated_impact": "Dengan menyampaikan bukti pengumuman kepada OJK dan BEI, Perseroan dapat menunjukkan bahwa perubahan atau tambahan informasi PMTHMETD telah diumumkan kepada publik melalui media yang diwajibkan (website BEI dan website Perseroan).",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GTRA_E019_f1b243eb-c012-4359-9fed-82705e51dd41-20261207080941.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_GTRA_E019_f1b243eb-c012-4359-9fed-82705e51dd41_lamp1-20261207080942.pdf"
+   ]
+  },
+  {
+   "id": "idx-PRDL-71271b9c-e4ce-4b9b-8c86-4fee41e5bd34-202",
+   "date": "2026-12-07",
+   "time": "07:19 WIB",
+   "ticker": "PRDL",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal PT Prodia Diagnostic Line Tbk No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Sampai dengan saat diterbitkannya Surat Tanggapan ini, Perseroan belum memiliki dan belum mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur d",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PRDL_E023A_71271b9c-e4ce-4b9b-8c86-4fee41e5bd34-20261207071954.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PRDL_E023A_71271b9c-e4ce-4b9b-8c86-4fee41e5bd34_lamp1-20261207071954.pdf"
+   ]
+  }
+ ],
  "calendar": {
   "updated": "2026-12-04T17:10+07:00",
   "window_trading_days": 10,
@@ -3280,8 +3327,8 @@
    "06:45 WIB"
   ],
   "idx": [
-   "2026-12-06",
-   "03:04 WIB"
+   "2026-12-07",
+   "09:42 WIB"
   ]
  },
  "names": {
@@ -3298,6 +3345,7 @@
   "BLES": "Superior Prima Sukses",
   "BMRI": "Bank Mandiri (Persero)",
   "BNGA": "Bank CIMB Niaga",
+  "BNLI": "Bank Permata",
   "BREN": "Barito Renewables Energy",
   "BRIS": "Bank Syariah Indonesia (Persero)",
   "BRPT": "Barito Pacific",
@@ -3320,6 +3368,7 @@
   "GIAA": "Garuda Indonesia (Persero)",
   "GMFI": "Garuda Maintenance Facility Aero Asia",
   "GPRA": "Perdana Gapura Prima",
+  "GTRA": "Grahaprima Suksesmandiri",
   "ICBP": "Indofood CBP Sukses Makmur",
   "ICON": "Island Concepts Indonesia",
   "IDEA": "Idea Indonesia Akademi",
@@ -3349,6 +3398,7 @@
   "POOL": "Pool Advista Indonesia",
   "PPRI": "Paperocks Indonesia",
   "PRDA": "Prodia Widyahusada",
+  "PRDL": "Prodia Diagnostic Line",
   "PSAT": "Pancaran Samudera Transport",
   "PTBA": "Bukit Asam (Persero)",
   "RANC": "Supra Boga Lestari",
