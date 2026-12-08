@@ -6,6 +6,11 @@
     "file": "data/2026-12-08-premarket.md",
     "demo": false,
     "brief": "data/2026-12-08-premarket.brief.md"
+   },
+   "plan": {
+    "file": "data/2026-12-08-plan.md",
+    "demo": false,
+    "brief": "data/2026-12-08-plan.brief.md"
    }
   }
  },
