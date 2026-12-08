@@ -3859,6 +3859,22 @@
  ],
  "official": [
   {
+   "id": "idx-PAMG-1a95078d-8cca-4659-91fa-9ad8455010c4-202",
+   "date": "2026-12-08",
+   "time": "09:18 WIB",
+   "ticker": "PAMG",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal Jawaban atas Permintaan Penjelasan No Pertanyaan Jawaban 1 Klarifikasi atas kebenaran berita tersebut Perseroan membenarkan informasi mengenai hal tersebut. Perseroan berkomitmen untuk menyampaikan informasi secara transparan dan memastikan seluruh kegiatan usaha dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang berlaku. 2 Latar belakang dan kronologis transaksi hutang piutang yang menjadi dasar pengenaan sanksi oleh OJK. Transaksi tersebut merupakan transaksi pinjaman dari pemegang saham kepada Perseroan yang digunakan untuk memenuhi kewajiban pembayaran angsuran pinjamank",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4-20261208091848.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_PAMG_E023A_1a95078d-8cca-4659-91fa-9ad8455010c4_lamp1-20261208091851.pdf"
+   ]
+  },
+  {
    "id": "idx-DEWA-1578d8e4-548f-439f-9b52-5ded97c2a875-202",
    "date": "2026-12-08",
    "time": "08:54 WIB",
@@ -4739,7 +4755,7 @@
   ],
   "idx": [
    "2026-12-08",
-   "08:55 WIB"
+   "09:52 WIB"
   ]
  },
  "names": {
