@@ -3859,6 +3859,22 @@
  ],
  "official": [
   {
+   "id": "idx-DEWA-1578d8e4-548f-439f-9b52-5ded97c2a875-202",
+   "date": "2026-12-08",
+   "time": "08:54 WIB",
+   "ticker": "DEWA",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Perolehan atau kehilangan kontrak penting",
+   "subject": null,
+   "excerpt": "Dengan ini kami untuk dan atas nama perusahaan menyampaikan Laporan Informasi atau Fakta Material sebagai berikut: Nama Emiten Darma Henwa Tbk Bidang Usaha Jasa Pertambangan Telepon 021- 5025 8888 Faksimili Alamat surat elektronik (E-Mail) corporate.secretary@ptdh.co.id Tanggal Kejadian Jenis Informasi atau Fakta Material Informasi atau Fakta Material Uraian Informasi atau Fakta Material Perseroan telah ditetapkan sebagai pemenang tender pengadaan jasa pemindahan material dan Jasa penyediaan alat rehandling batubara oleh PT Bukit Asam (Persero) Tbk dengan detail sebagai berikut: 1. Jasa Pemindahan Material Tanjung Enim Mining Site: a. Nilai Pekerjaan : Rp 3.657.420.200.000,00 (tiga Triliun e",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_DEWA_E019_1578d8e4-548f-439f-9b52-5ded97c2a875-20261208085442.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_DEWA_E019_1578d8e4-548f-439f-9b52-5ded97c2a875_lamp1-20261208085443.pdf"
+   ]
+  },
+  {
    "id": "idx-BSBK-8231701a-5e82-43bb-9665-93dbe2794657-202",
    "date": "2026-12-07",
    "time": "22:54 WIB",
@@ -4703,8 +4719,7 @@
     "date": "2026-12-07",
     "detail": "Grahaprima Suksesmandiri memberi tahu bursa soal RUPS untuk penambahan modal tanpa hak memesan efek terlebih dahulu (private placement, penjualan saham baru ke investor tertentu). Pengumuman RUPS dimuat Senin 7 Desember; tanggal rapatnya belum terbaca. Pemegang saham lama bisa terdilusi.",
     "source": "Keterbukaan informasi BEI, Penyampaian Bukti Pengumuman atas Perubahan KI PMTHMETD_GTRA, 2026-12-07 08:09 WIB; Kalender aksi korporasi BEI (GetCalendar, salinan 7 Des 11.11 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "BIKE",
@@ -4724,7 +4739,7 @@
   ],
   "idx": [
    "2026-12-08",
-   "03:56 WIB"
+   "08:55 WIB"
   ]
  },
  "names": {
@@ -4759,6 +4774,7 @@
   "CFIN": "Clipan Finance Indonesia",
   "CLEO": "Sariguna Primatirta",
   "CUAN": "Petrindo Jaya Kreasi",
+  "DEWA": "Darma Henwa",
   "DGNS": "Diagnos Laboratorium Utama",
   "DKFT": "Central Omega Resources",
   "DNET": "Indoritel Makmur Internasional",
