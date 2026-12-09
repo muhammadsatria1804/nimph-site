@@ -4125,6 +4125,39 @@
  ],
  "official": [
   {
+   "id": "idx-BALI-1caf7c8d-97ff-4751-a86a-5afd43415984-202",
+   "date": "2026-12-09",
+   "time": "17:02 WIB",
+   "ticker": "BALI",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya Penandatanganan Perjanjian Fasilitas Kredit dengan PT Bank Mandiri (Persero) Tbk.",
+   "subject": "Penandatanganan Perjanjian Fasilitas Kredit dengan PT Bank Mandiri (Persero) Tbk.",
+   "excerpt": "Perseroan telah menandatangani perjanjian penambahan fasilitas dengan PT Bank Mandiri (Persero) Tbk dengan uraian sebagai berikut: Jenis Fasilitas: Kredit Investasi Limit Kredit: Rp 414.850.000.000, Jangka Waktu: 61 bulan terhitung mulai tanggal penandatanganan Perjanjian Kredit dengan ketentuan: a) Availability period selama 1 (satu) bulan sejak penandatanganan Perjanjian Kredit. b) Jangka waktu angsuran maksimal 60 (enam puluh) bulan sejak penarikan pertama. Tujuan Penggunaan Dana: Pembiayaan asset eksisting perusahaan berupa Menara telekomunikasi atas nama PT Bali Towerindo Sentra Tbk beserta seluruh perlengkapan dan peralatan pendukungnya dalam rangka pelunasan jatuh tempo Sukuk Ijarah B",
+   "stated_impact": "Tidak ada",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BALI_E019_1caf7c8d-97ff-4751-a86a-5afd43415984-20261209170243.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BALI_E019_1caf7c8d-97ff-4751-a86a-5afd43415984_lamp1-20261209170243.pdf"
+   ]
+  },
+  {
+   "id": "idx-PKPK-590cde60-a1a9-4199-856e-d7cb5fbf6d91-202",
+   "date": "2026-12-09",
+   "time": "16:55 WIB",
+   "ticker": "PKPK",
+   "category": "news",
+   "label": "Transaksi dengan pihak terafiliasi",
+   "title": "Keterbukaan Informasi Transaksi Afiliasi",
+   "subject": null,
+   "excerpt": "Perseroan menyampaikan informasi tentang Keterbukaan Informasi Transaksi Afiliasi berikut: Tanggal Transaksi 09 Desember 2026 Obyek Transaksi Perseroan berencana melakukan pembelian dari PT Deli Indonesia Raya (\"DIR\") atas 677.999 (enam ratus tujuh puluh tujuh ribu sembilan ratus sembilan puluh sembilan) saham Seri A dan dari PT Karya Niaga Gemilang (\"KNG\") atas 42.375 (empat puluh dua ribu tiga ratus tujuh puluh lima) saham Seri B, atau seluruhnya sebanyak 720.374 (tujuh ratus dua puluh ribu tiga ratus tujuh puluh empat) saham atau sebesar 50,99% (lima puluh koma sembilan sembilan persen) dari seluruh saham yang telah ditempatkan dan disetor penuh dalam PT Deli Pratama Angkutan Laut (\"DPAL\"",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E025A_590cde60-a1a9-4199-856e-d7cb5fbf6d91-20261209165512.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E025A_590cde60-a1a9-4199-856e-d7cb5fbf6d91_lamp1-20261209165514.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PKPK_E025A_590cde60-a1a9-4199-856e-d7cb5fbf6d91_lamp2-20261209165515.pdf"
+   ]
+  },
+  {
    "id": "idx-REAL-7e49ad82-8512-446e-940c-c28f4312671e-202",
    "date": "2026-12-09",
    "time": "16:23 WIB",
@@ -4825,7 +4858,7 @@
   ],
   "idx": [
    "2026-12-09",
-   "16:43 WIB"
+   "17:14 WIB"
   ]
  },
  "names": {
@@ -4839,6 +4872,7 @@
   "ARCI": "Archi Indonesia",
   "ASII": "Astra International",
   "BAJA": "Saranacentral Bajatama",
+  "BALI": "Bali Towerindo Sentra",
   "BBCA": "Bank Central Asia",
   "BBNI": "Bank Negara Indonesia (Persero)",
   "BBRI": "Bank Rakyat Indonesia (Persero)",
