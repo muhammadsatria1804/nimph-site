@@ -3551,7 +3551,72 @@
    "official": false
   }
  ],
- "official": [],
+ "official": [
+  {
+   "id": "idx-PURA-0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1-202",
+   "date": "2026-12-09",
+   "time": "09:34 WIB",
+   "ticker": "PURA",
+   "category": "issue",
+   "label": "Kasus hukum atau utang",
+   "title": "Informasi atau Fakta Material lainnya Perkara hukum Permohonan Penundaan Kewajiban Pembayaran Utang/PKPU dan Pencabutannya PT Putra Rajawali Kencana Tbk",
+   "subject": "Perkara hukum Permohonan Penundaan Kewajiban Pembayaran Utang/PKPU dan Pencabutannya PT Putra",
+   "excerpt": "Ditolaknya permohonan PKPU dengan register perkara nomor 96/Pdt.Sus-PKPU/2026/PN Niaga Sby yang diajukan oleh PT Clemont Finance Indonesia.",
+   "stated_impact": "Dampak kami sampaikan bahwa dengan adanya keputusan PKPU tersebut memiliki dampak yang positif terhadap keberlangsungan usaha Perseroan.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PURA_E019_0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1-20261209093414.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PURA_E019_0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1_lamp1-20261209093416.pdf"
+   ]
+  },
+  {
+   "id": "idx-FITT-0fa7028c-65c1-4553-98f6-753472e2bf72-202",
+   "date": "2026-12-09",
+   "time": "08:46 WIB",
+   "ticker": "FITT",
+   "category": "news",
+   "label": "Kabar anak usaha",
+   "title": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material sehubungan dengan Pendirian Anak Perusahaan",
+   "subject": "Laporan Informasi atau Fakta Material sehubungan dengan Pendirian Anak Perusahaan",
+   "excerpt": "Merujuk kepada Peraturan Otoritas Jasa Keuangan (\u201cOJK\u201d) No. 31/POJK.04/2015 tentang Keterbukaan Informasi atau Fakta Material oleh Emiten atau Perusahaan Publik, juncto Peraturan OJK No. 45 Tahun 2024 tentang Pengembangan dan Penguatan Emiten dan Perusahaan Publik, bersama ini kami PT Fortune Resources Investment Tbk (\u201cPerseroan\u201d) menyampaikan Laporan Informasi atau Fakta Material sehubungan dengan Pendirian Anak Perusahaan (\u201cLaporan\u201d) sebagaimana terlampir.",
+   "stated_impact": "Pendirian anak perusahaan tersebut ditujukan untuk mendukung kegiatan usaha Perseroan serta diharapkan dapat memberikan kontribusi positif terhadap peningkatan pendapatan Perseroan di masa mendatang.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FITT_E019_0fa7028c-65c1-4553-98f6-753472e2bf72-20261209084615.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_FITT_E019_0fa7028c-65c1-4553-98f6-753472e2bf72_lamp1-20261209084616.pdf"
+   ]
+  },
+  {
+   "id": "idx-PMUI-68c7518e-1ab4-4cbf-9d3a-d145b8cfc4c8-202",
+   "date": "2026-12-09",
+   "time": "08:35 WIB",
+   "ticker": "PMUI",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Perseroan tidak mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Mat",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E023A_68c7518e-1ab4-4cbf-9d3a-d145b8cfc4c8-20261209083552.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PMUI_E023A_68c7518e-1ab4-4cbf-9d3a-d145b8cfc4c8_lamp1-20261209083553.pdf"
+   ]
+  },
+  {
+   "id": "idx-DGIK-31f8dd2b-0282-4816-887e-0bfc5fb12365-202",
+   "date": "2026-12-09",
+   "time": "06:40 WIB",
+   "ticker": "DGIK",
+   "category": "news",
+   "label": "Kabar kinerja",
+   "title": "Informasi atau Fakta Material lainnya Press Release : GDK Alihkan 25% Saham DGIK kepada Tokyu Construction, Perkuat Sinergi Strategis dan Prospek Pertumbuhan Bisnis",
+   "subject": "Press Release : GDK Alihkan 25% Saham DGIK kepada Tokyu Construction, Perkuat Sinergi Strategis dan",
+   "excerpt": "Sehubungan dengan telah diselesaikannya transaksi pengalihan 25% saham PT Nusa Konstruksi Enjiniring Tbk (\u201cPerseroan\u201d) dari PT Global Dinamika Kencana (\u201cGDK\u201d) kepada Tokyu Construction Co., Ltd. (\u201cTokyu\u201d) pada tanggal 27 November 2026, Perseroan menyampaikan siaran pers (press release) kepada publik mengenai masuknya Tokyu sebagai salah satu pemegang saham Perseroan. Perseroan menyambut baik masuknya Tokyu sebagai pemegang saham dan memandang hal tersebut sebagai momentum strategis dalam mendukung pengembangan usaha Perseroan ke depan, termasuk membuka peluang kolaborasi bisnis, pertukaran pengetahuan dan teknologi konstruksi, peningkatan kompetensi sumber daya manusia, serta penguatan kapab",
+   "stated_impact": "Penyampaian siaran pers tersebut tidak secara langsung menimbulkan dampak material terhadap kegiatan operasional, status hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan. Namun demikian, masuknya Tokyu sebagai salah satu pemegang saham Perseroan diharapkan dapat memberikan dampak positif dalam jangka panjang melalui terbukanya peluang kolaborasi strategis, peningkatan kapabilitas teknis dan operasional, perluasan akses terhadap peluang bisnis, serta penguatan daya saing Perseroan dalam mendukung pertumbuhan usaha yang berkelanjutan. Perseroan akan senantiasa memperhatikan dan memen",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_DGIK_E019_31f8dd2b-0282-4816-887e-0bfc5fb12365-20261209064030.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_DGIK_E019_31f8dd2b-0282-4816-887e-0bfc5fb12365_lamp1-20261209064033.pdf"
+   ]
+  }
+ ],
  "calendar": {
   "updated": "2026-12-08T17:30+07:00",
   "window_trading_days": 10,
@@ -3776,8 +3841,7 @@
     "date": "2026-12-08",
     "detail": "RUPS luar biasa Selasa 8 Desember untuk menyetujui private placement (penjualan saham baru ke investor tertentu, tanpa hak beli lebih dulu untuk pemegang saham lama) sampai sekitar 10,79 miliar saham baru, atau 10% dari modal. Dana yang dicari sekitar Rp3,2 triliun, dengan asumsi harga Rp298 per saham. Kepemilikan pemegang saham lama bisa turun sampai 9,09%. Harga final belum diumumkan. Menurut Kontan awal Desember, MBMA belum mendapat calon investor untuk private placement ini. Hasil rapat belum ditemukan sampai Selasa sore.",
     "source": "IDX Channel via RCTI+, Merdeka Battery (MBMA) Siap Gelar RUPSLB, Minta Restu Penambahan Modal, 2026-10-31 07:44 WIB; Katadata, Emiten Kongsi Edwin-Boy Thohir MBMA Incar Dana Rp 3,2 T dari Private Placement, 2026-11-02 10:09 WIB; Kontan, Gelar RUPSLB 8 Desember 2026, MBMA Masih Cari Investor Private Placement, 2026-12; Kalender aksi korporasi BEI (GetCalendar, salinan 7 Des 11.11 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "PRDA",
@@ -4089,8 +4153,8 @@
    "06:40 WIB"
   ],
   "idx": [
-   "2026-12-08",
-   "09:52 WIB"
+   "2026-12-09",
+   "09:42 WIB"
   ]
  },
  "names": {
@@ -4126,6 +4190,7 @@
   "CLEO": "Sariguna Primatirta",
   "CUAN": "Petrindo Jaya Kreasi",
   "DEWA": "Darma Henwa",
+  "DGIK": "Nusa Konstruksi EnjiniringTbk",
   "DGNS": "Diagnos Laboratorium Utama",
   "DKFT": "Central Omega Resources",
   "DOID": "BUMA Internasional Grup",
@@ -4135,6 +4200,7 @@
   "ENRG": "Energi Mega Persada",
   "ERAA": "Erajaya Swasembada",
   "FISH": "FKS Multi Agro",
+  "FITT": "Fortune Resources Investment",
   "FPNI": "Lotte Chemical Titan",
   "GIAA": "Garuda Indonesia (Persero)",
   "GMFI": "Garuda Maintenance Facility Aero Asia",
@@ -4166,6 +4232,7 @@
   "PAMG": "Bima Sakti Pertiwi",
   "PART": "Cipta Perdana Lancar",
   "PKPK": "Paragon Karya Perkasa",
+  "PMUI": "Prima Multi Usaha Indonesia",
   "POLA": "Pool Advista Finance",
   "POOL": "Pool Advista Indonesia",
   "PPGL": "Prima Globalindo Logistik",
@@ -4173,6 +4240,7 @@
   "PRDL": "Prodia Diagnostic Line",
   "PSKT": "Red Planet Indonesia",
   "PTBA": "Bukit Asam (Persero)",
+  "PURA": "Putra Rajawali Kencana",
   "RANC": "Supra Boga Lestari",
   "SAME": "Sarana Meditama Metropolitan",
   "SAMF": "Saraswanti Anugerah Makmur",
