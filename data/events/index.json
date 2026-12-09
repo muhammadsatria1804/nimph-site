@@ -125,9 +125,9 @@
   "file": "data/events/2026-11-23-plan.json",
   "status": "failed",
   "demo": false,
-  "started": 1795429616991,
-  "updated": 1795429617991,
-  "steps": 2
+  "started": null,
+  "updated": null,
+  "steps": 0
  },
  {
   "date": "2026-11-20",
