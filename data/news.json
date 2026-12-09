@@ -3553,6 +3553,54 @@
  ],
  "official": [
   {
+   "id": "idx-TRUK-2ee68a4c-3dd8-4971-b4c1-3578b083ce4c-202",
+   "date": "2026-12-09",
+   "time": "11:45 WIB",
+   "ticker": "TRUK",
+   "category": "news",
+   "label": "Kabar kinerja",
+   "title": "Informasi atau Fakta Material lainnya Press Release: Klarifikasi Status Aset Tanah Balaraja, Tegaskan Tidak Ada Sengketa Kepemilikan dan Operasional Tetap Berjalan Normal",
+   "subject": "Press Release: Klarifikasi Status Aset Tanah Balaraja, Tegaskan Tidak Ada Sengketa Kepemilikan dan",
+   "excerpt": "Perseroan menyampaikan Press Release sebagaimana terlampir untuk menanggapi pemberitaan di sejumlah media massa terkait permasalahan lahan dan akses jalan pool armada Perseroan di Balaraja, Perseroan menyampaikan klarifikasi guna memberikan informasi yang komprehensif dan berimbang kepada Bursa Efek Indonesia (BEI), Otoritas Jasa Keuangan (OJK), pemegang saham, investor, serta seluruh pemangku kepentingan.",
+   "stated_impact": "Tidak ada dampak kejadian, informasi atau fakta material tersebut terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha Emiten atau Perusahaan Publik.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TRUK_E019_2ee68a4c-3dd8-4971-b4c1-3578b083ce4c-20261209114542.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_TRUK_E019_2ee68a4c-3dd8-4971-b4c1-3578b083ce4c_lamp1-20261209114542.pdf"
+   ]
+  },
+  {
+   "id": "idx-PGEO-e5884db4-eeed-4121-983f-381c3de58688-202",
+   "date": "2026-12-09",
+   "time": "11:30 WIB",
+   "ticker": "PGEO",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Perolehan atau kehilangan kontrak penting",
+   "subject": null,
+   "excerpt": "Dengan ini kami untuk dan atas nama perusahaan menyampaikan Laporan Informasi atau Fakta Material sebagai berikut: Nama Emiten PT Pertamina Geothermal Energy Tbk Bidang Usaha Menyelenggarakan usaha bidang panas bumi dari hulu/hilir Telepon +62 21 3983 3222 Faksimili +62 21 3983 3230 Alamat surat elektronik (E-Mail) datapge@pertamina.com Tanggal Kejadian 09 Desember 2026 Jenis Informasi atau Fakta Material Informasi atau Fakta Material Uraian Informasi atau Fakta Material PGE dan Lintasarta Tandatangani Head of Agreement, Kaji Pengembangan Sovereign Green Data Center Berbasis Panas Bumi: Pengembangan dimulai bertahap dengan kebutuhan daya awal 5 MW PT Pertamina Geothermal Energy Tbk (PGE) (ID",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PGEO_E019_e5884db4-eeed-4121-983f-381c3de58688-20261209113032.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_PGEO_E019_e5884db4-eeed-4121-983f-381c3de58688_lamp1-20261209113032.pdf"
+   ]
+  },
+  {
+   "id": "idx-MKNT-3b63f7df-4d05-440a-97cf-d1de1327d150-202",
+   "date": "2026-12-09",
+   "time": "11:08 WIB",
+   "ticker": "MKNT",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. S-15079/BEI.PP1/12-2026 tanggal 8 Desember 2026 perihal Permintaan Penjelasan Bursa Sebagaimana terlampir. No Pertanyaan Jawaban 1 Mohon merujuk pada permintaan penjelasan terlampir. Mohon merujuk pada penjelasan terlampir.",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MKNT_E023A_3b63f7df-4d05-440a-97cf-d1de1327d150-20261209110827.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_MKNT_E023A_3b63f7df-4d05-440a-97cf-d1de1327d150_lamp1-20261209110827.pdf"
+   ]
+  },
+  {
    "id": "idx-PURA-0d7ab9ca-82df-45f5-bc4e-5b512dadd4d1-202",
    "date": "2026-12-09",
    "time": "09:34 WIB",
@@ -4154,7 +4202,7 @@
   ],
   "idx": [
    "2026-12-09",
-   "10:12 WIB"
+   "12:01 WIB"
   ]
  },
  "names": {
@@ -4223,6 +4271,7 @@
   "MAYA": "Bank Mayapada Internasional",
   "MBMA": "Merdeka Battery Materials",
   "MEDC": "Medco Energi Internasional",
+  "MKNT": "Remitra Global International",
   "MLBI": "Multi Bintang Indonesia",
   "MORA": "Ekamas Mora Republik",
   "MTEL": "Dayamitra Telekomunikasi",
@@ -4231,6 +4280,7 @@
   "PACK": "Abadi Nusantara Hijau Investama",
   "PAMG": "Bima Sakti Pertiwi",
   "PART": "Cipta Perdana Lancar",
+  "PGEO": "Pertamina Geothermal Energy",
   "PKPK": "Paragon Karya Perkasa",
   "PMUI": "Prima Multi Usaha Indonesia",
   "POLA": "Pool Advista Finance",
@@ -4258,6 +4308,7 @@
   "TOWR": "Sarana Menara Nusantara",
   "TPIA": "Chandra Asri Pacific",
   "TRIS": "Trisula International",
+  "TRUK": "Guna Timur Raya",
   "TSPC": "Tempo Scan Pacific",
   "TYRE": "King Tire Indonesia",
   "ULTJ": "Ultrajaya Milk Industry & Trading Company",
