@@ -166,6 +166,97 @@
    "official": true
   },
   {
+   "id": "IHSG-10des-tutup",
+   "time": "15:49 WIB",
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "IHSG naik 0,95% setelah enam hari turun",
+   "impact": {
+    "score": 1,
+    "why": "IHSG berhenti turun dan kembali ke atas 5.300, tetapi baru satu hari dan asing masih menjual."
+   },
+   "headline": "IHSG naik 0,95% ke 5.312 dan berhenti turun setelah enam hari",
+   "summary": "Kamis 10 Desember IHSG ditutup di 5.312,36, naik 49,76 poin atau 0,95%. Ini kenaikan pertama setelah enam hari turun berturut-turut, dan IHSG kembali ke atas 5.300. Saham LQ45 yang paling naik adalah BUMI (naik 3,60% ke Rp144), HRTA (naik 3,26% ke Rp1.425), dan DEWA (naik 3,01% ke Rp274). Yang paling turun ERAA (turun 1,96% ke Rp500) dan ADRO (turun 1,66% ke Rp2.370). Sepanjang 2026 IHSG masih turun sekitar 39%.",
+   "why_it_matters": "Satu hari naik belum berarti arah sudah berbalik. Tunggu kenaikan lanjutan yang merata sebelum membeli.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "CNBC Indonesia",
+     "title": "IHSG Ditutup Menguat 0,95% ke Level 5.312,36",
+     "url": "https://www.cnbcindonesia.com/market/20261210154933-17-792986/ihsg-ditutup-menguat-095-ke-level-531236",
+     "time": "15:49 WIB",
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Kontan",
+     "title": "IHSG Rebound 0,95% ke 5.312, Top Gainers LQ45: BUMI, HRTA, DEWA, Kamis (10/12)",
+     "url": "https://investasi.kontan.co.id/news/ihsg-rebound-095-ke-5312-top-gainers-lq45-bumi-hrta-dewa-kamis-1012",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Okezone",
+     "title": "IHSG Hari Ini Ditutup Menguat ke Level 5.312",
+     "url": "https://economy.okezone.com/read/2026/12/10/278/3259114/ihsg-hari-ini-ditutup-menguat-ke-level-5-312",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "asing-10des-sesi1",
+   "time": "12:57 WIB",
+   "tickers": [
+    "BMRI",
+    "BBCA"
+   ],
+   "category": "news",
+   "scope": "market",
+   "short": "Asing jual Rp144 miliar, BMRI paling dijual",
+   "impact": {
+    "score": -1,
+    "why": "Asing tetap menjual walau IHSG naik, dan BMRI paling banyak dilepas."
+   },
+   "impacts": {
+    "BMRI": -1,
+    "BBCA": 1
+   },
+   "headline": "IHSG naik di sesi pertama, tetapi asing tetap menjual sekitar Rp144 miliar",
+   "summary": "Sampai akhir sesi pertama Kamis 10 Desember, investor asing jual bersih (lebih banyak menjual daripada membeli) sekitar Rp144,13 miliar di seluruh pasar. Saham yang paling banyak dijual asing adalah BMRI, sekitar Rp172,48 miliar. BBCA justru paling banyak dibeli asing. Angka asing sepanjang hari belum ditemukan. Sejak awal 2026 asing sudah jual bersih sekitar Rp101,49 triliun.",
+   "why_it_matters": "Kenaikan IHSG yang tidak didukung dana asing mudah berbalik. BMRI belum layak dibeli selama asing terus menjual.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "CNBC Indonesia",
+     "title": "IHSG Hijau di Sesi I, Asing Borong 10 Saham Ini",
+     "url": "https://www.cnbcindonesia.com/market/20261210125700-17-792896/ihsg-hijau-di-sesi-i-asing-borong-10-saham-ini",
+     "time": "12:57 WIB",
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Katadata",
+     "title": "IHSG Sesi I Menguat ke 5.287, Investor Asing Catat Net Sell Rp 144 Miliar",
+     "url": "https://katadata.co.id/finansial/bursa/6b1a3fcbcf588/ihsg-sesi-i-menguat-ke-5287-investor-asing-catat-net-sell-rp-144-miliar",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
    "id": "DEWA-jual-asing-9des",
    "time": "12:45 WIB",
    "tickers": [
@@ -179,7 +270,7 @@
     "why": "Ini ambil untung setelah kabar kontrak, bukan kabar baru tentang perusahaan."
    },
    "headline": "DEWA dibuka turun dan dijual asing sekitar Rp30 miliar di sesi pertama Rabu",
-   "summary": "Rabu 9 Desember, DEWA (Darma Henwa) dibuka turun 1,41% ke Rp280, sehari setelah naik 7,58% karena kontrak Rp4,19 triliun dari Bukit Asam. DEWA menjadi saham paling ramai di awal sesi dengan volume sekitar 318 juta saham. Di sesi pertama asing menjual bersih DEWA sekitar Rp30,11 miliar. Harga penutupan DEWA hari Rabu belum ditemukan.",
+   "summary": "Rabu 9 Desember, DEWA (Darma Henwa) dibuka turun 1,41% ke Rp280, sehari setelah naik 7,58% karena kontrak Rp4,19 triliun dari Bukit Asam. DEWA menjadi saham paling ramai di awal sesi dengan volume sekitar 318 juta saham. Di sesi pertama asing menjual bersih DEWA sekitar Rp30,11 miliar. Harga penutupan DEWA hari Rabu belum ditemukan. Kamis 10 Desember DEWA berbalik naik 3,01% ke Rp274 dan termasuk tiga saham LQ45 yang paling naik.",
    "why_it_matters": "Investor asing mengambil untung dari kenaikan DEWA. Desk memakai Rp262 sebagai peringatan pertama; cek apakah harga masih di atasnya.",
    "status": "confirmed",
    "event_date": null,
@@ -458,7 +549,7 @@
     "why": "Turun hampir sebatas ARB tanpa kabar perusahaan, tanda tekanan jual masih kuat."
    },
    "headline": "BRPT dan TPIA, dua saham grup Barito, turun sekitar 6,5% sampai 6,9% pada Rabu",
-   "summary": "Rabu 9 Desember, BRPT (Barito Pacific) ditutup turun sekitar 6,52% ke Rp645 dan masuk tiga saham LQ45 (indeks 45 saham besar) yang paling turun. TPIA (Chandra Asri Pacific) ditutup turun sekitar 6,90% ke Rp1.215, hampir menyentuh ARB (batas turun harian, sekarang 7%). TPIA juga termasuk pemberat utama IHSG. Tidak ditemukan pengumuman perusahaan yang menjelaskan penurunan ini. Program buyback (pembelian kembali saham sendiri) BRPT masih berjalan sampai 31 Desember.",
+   "summary": "Rabu 9 Desember, BRPT (Barito Pacific) ditutup turun sekitar 6,52% ke Rp645 dan masuk tiga saham LQ45 (indeks 45 saham besar) yang paling turun. TPIA (Chandra Asri Pacific) ditutup turun sekitar 6,90% ke Rp1.215, hampir menyentuh ARB (batas turun harian, sekarang 7%). TPIA juga termasuk pemberat utama IHSG. Tidak ditemukan pengumuman perusahaan yang menjelaskan penurunan ini. Program buyback (pembelian kembali saham sendiri) BRPT masih berjalan sampai 31 Desember. Kamis 10 Desember BRPT dibuka naik 2,33% ke Rp660; harga penutupan BRPT dan TPIA belum ditemukan.",
    "why_it_matters": "Saham yang turun hampir sebatas ARB tanpa kabar bisa lanjut turun besok. Jangan menangkap pisau jatuh; tunggu harga berhenti turun dulu.",
    "status": "confirmed",
    "event_date": null,
@@ -481,6 +572,226 @@
     }
    ],
    "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "rupiah-10des-tutup",
+   "time": null,
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Rupiah stabil sekitar Rp18.370 per dolar",
+   "impact": {
+    "score": 0,
+    "why": "Kenaikan bunga Amerika sudah diperkirakan, jadi rupiah hampir tidak bergerak."
+   },
+   "headline": "Rupiah hampir tidak bergerak setelah The Fed menaikkan bunga",
+   "summary": "Kamis 10 Desember rupiah ditutup sekitar Rp18.368 sampai Rp18.389 per dolar AS, tergantung sumber datanya. Perubahannya kurang dari 0,1%. The Fed menaikkan bunga seperempat persen ke 4,00% sampai 4,25% dengan suara bulat. Analis menilai pasar sudah memperkirakan kenaikan itu. Rekor terlemah rupiah masih Rp18.433 pada 4 Desember.",
+   "why_it_matters": "Rupiah yang tenang mengurangi tekanan pada saham. Yang berikutnya ditunggu adalah rapat Bank Indonesia 15 sampai 16 Desember.",
+   "status": "confirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Rupiah Ditutup Menguat Tipis ke Rp 18.389 Per Dolar AS Hari Ini (10/12), Asia Mixed",
+     "url": "https://investasi.kontan.co.id/news/rupiah-ditutup-menguat-tipis-ke-rp-18389-per-dolar-as-hari-ini-1012-asia-mixed",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Bloomberg Technoz",
+     "title": "Di Bawah Tekanan, Rupiah Ditutup Menguat ke Rp18.377/US$",
+     "url": "https://www.bloombergtechnoz.com/detail-news/130323/di-bawah-tekanan-rupiah-ditutup-menguat-ke-rp18-377-us",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "BI-rdg-desember-2026",
+   "time": null,
+   "tickers": [],
+   "category": "news",
+   "scope": "market",
+   "short": "Rapat bunga BI 15 sampai 16 Desember",
+   "impact": {
+    "score": 0,
+    "why": "Arah bunga BI belum diketahui; kenaikan lagi akan menekan saham bank dan properti."
+   },
+   "headline": "Bank Indonesia memutuskan bunga acuan Rabu 16 Desember, setelah The Fed menaikkan bunga",
+   "summary": "Bank Indonesia menggelar Rapat Dewan Gubernur pada Selasa dan Rabu, 15 sampai 16 Desember 2026. Keputusan bunga biasanya diumumkan hari kedua, Rabu 16 Desember. Pada rapat 17 sampai 18 November, BI menaikkan bunga acuan seperempat persen ke 6,00%. Kontan menulis rupiah makin tertekan menjelang rapat ini setelah The Fed menaikkan bunga.",
+   "why_it_matters": "Kalau BI menaikkan bunga lagi, saham bank dan properti biasanya turun. Hati-hati membuka posisi baru menjelang 16 Desember.",
+   "status": "official",
+   "event_date": "2026-12-16",
+   "sources": [
+    {
+     "name": "Bank Indonesia",
+     "title": "BI Rate Naik 25 bps menjadi 6,00 persen Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi",
+     "url": "https://www.bi.go.id/id/iru/highlight-news/Pages/BI-Rate-Naik-25-bps-menjadi-6,00-persen-Memperkuat-Stabilitas,-Mendorong-Pertumbuhan-Ekonomi.aspx",
+     "time": null,
+     "primary": true,
+     "trusted": true
+    },
+    {
+     "name": "Kontan",
+     "title": "The Fed Kerek Bunga, Rupiah Kian Tertekan Jelang Rapat BI",
+     "url": "https://nasional.kontan.co.id/news/the-fed-kerek-bunga-rupiah-kian-tertekan-jelang-rapat-bi",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Bisnis.com",
+     "title": "Jadwal Rapat Dewan Gubernur (RDG) Bank Indonesia 2026, Ini Daftar Lengkap Tanggal Resminya",
+     "url": "https://finansial.bisnis.com/read/20251222/11/1938911/jadwal-rapat-dewan-gubernur-rdg-bank-indonesia-2026-ini-daftar-lengkap-tanggal-resminya",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": true
+  },
+  {
+   "id": "BREN-buyback-rp2t",
+   "time": null,
+   "tickers": [
+    "BREN"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Mau buyback sampai Rp2 triliun",
+   "impact": {
+    "score": 1,
+    "why": "Buyback menahan harga, tetapi nilainya kecil dibanding nilai pasar BREN dan tidak menambah laba."
+   },
+   "headline": "BREN menyiapkan dana sampai Rp2 triliun untuk membeli kembali sahamnya",
+   "summary": "Kontan menulis Barito Renewables Energy (BREN) menyiapkan dana sampai Rp2 triliun dari kas sendiri untuk buyback (membeli kembali sahamnya sendiri). Masa pembelian disebut dari 10 Desember 2026 sampai 28 Februari 2027. Perusahaan menyebut laba bersih tidak berubah karena buyback ini. Pada Oktober BREN sudah mengumumkan buyback sampai Rp1 triliun yang berjalan sampai 31 Desember. Pengumuman resmi di BEI belum terbaca.",
+   "why_it_matters": "Buyback bisa menahan penurunan harga, tetapi tidak membuat bisnisnya tumbuh. Jangan membeli hanya karena kabar buyback.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "BREN Siapkan Dana Rp 2 Triliun untuk Buyback Saham, Ini Jadwal Lengkapnya",
+     "url": "https://investasi.kontan.co.id/news/bren-siapkan-dana-rp-2-triliun-untuk-buyback-saham-ini-jadwal-lengkapnya",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "GEMS-dividen-interim-kedua-2026",
+   "time": null,
+   "tickers": [
+    "GEMS"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "Dividen interim kedua 2026 (belum pasti)",
+   "impact": {
+    "score": 1,
+    "why": "Dividen tunai menambah hasil bagi pemegang, tetapi harga biasanya turun sebesar dividen pada ex date."
+   },
+   "headline": "GEMS disebut membagi dividen interim kedua untuk tahun buku 2026",
+   "summary": "Kontan menulis Golden Energy Mines (GEMS) membagi dividen interim kedua untuk tahun buku 2026, dan sahamnya naik pada Kamis 10 Desember. Ringkasan hasil pencarian menyebut sekitar 100 juta dolar AS atau sekitar Rp1,84 triliun. Nilai per saham, cum date (hari terakhir beli supaya dapat dividen), dan tanggal pembayaran belum ditemukan. Dividen interim pertama 2026 sebesar 200 juta dolar AS dengan cum date 8 Oktober.",
+   "why_it_matters": "Cek cum date dan nilai per saham sebelum membeli untuk dividen. Harga biasanya turun sebesar dividen sehari sesudah cum date.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Bagikan Dividen Interim Kedua 2026, Cek Profil GEMS, Lini Bisnis, dan Kinerja Terbaru",
+     "url": "https://investasi.kontan.co.id/news/bagikan-dividen-interim-kedua-2026-cek-profil-gems-lini-bisnis-dan-kinerja-terbaru",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "PACK-rupslb-11des",
+   "time": null,
+   "tickers": [
+    "PACK"
+   ],
+   "category": "corporate-action",
+   "scope": "company",
+   "short": "RUPS rights issue Rp8,19 triliun Jumat",
+   "impact": {
+    "score": -1,
+    "why": "Rights issue besar bisa mendilusi pemegang lama; harga dan jumlah saham barunya belum ada."
+   },
+   "headline": "PACK menggelar RUPS luar biasa Jumat 11 Desember untuk rights issue sekitar Rp8,19 triliun",
+   "summary": "Abadi Nusantara Hijau Investama (PACK) menunda RUPS luar biasa ke Jumat 11 Desember 2026. Penundaan terjadi karena OJK meminta penjelasan tambahan soal empat agenda aksi korporasi. Agenda utamanya rights issue (penawaran saham baru kepada pemegang saham lama) dengan target dana sekitar Rp8,19 triliun untuk membeli aset nikel. Harga dan jumlah saham baru belum diumumkan.",
+   "why_it_matters": "Pemegang yang tidak ikut membeli saham baru akan terdilusi (porsinya mengecil). Tunggu hasil RUPS dan harga pelaksanaannya.",
+   "status": "confirmed",
+   "event_date": "2026-12-11",
+   "sources": [
+    {
+     "name": "Kontan",
+     "title": "Dimintai Keterangan OJK, RUPSLB PACK Kembali Ditunda Hingga 11 Desember",
+     "url": "https://insight.kontan.co.id/news/dimintai-keterangan-ojk-rupslb-pack-kembali-ditunda-hingga-11-desember",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    },
+    {
+     "name": "Bisnis.com",
+     "title": "Emiten Haji Isam (PACK) Ungkap Alasan RUPSLB Mundur ke 11 Desember 2026",
+     "url": "https://market.bisnis.com/read/20261205/192/2027053/emiten-haji-isam-pack-ungkap-alasan-rupslb-mundur-ke-11-desember-2026",
+     "time": null,
+     "primary": false,
+     "trusted": true
+    }
+   ],
+   "unverified": false,
+   "date": "2026-12-10",
+   "official": false
+  },
+  {
+   "id": "TAXI-ara-10des",
+   "time": null,
+   "tickers": [
+    "TAXI"
+   ],
+   "category": "issue",
+   "scope": "company",
+   "short": "Sentuh ARA tanpa kabar perusahaan",
+   "impact": {
+    "score": -1,
+    "why": "Kenaikan sampai batas atas tanpa kabar mudah berbalik dan bisa memicu peringatan bursa."
+   },
+   "headline": "Saham TAXI naik 11% sampai batas atas harian tanpa kabar perusahaan",
+   "summary": "Kamis 10 Desember pagi saham Express Transindo Utama (TAXI) naik 11,11% ke Rp10 dan menyentuh ARA (batas kenaikan harian tertinggi). Tidak ditemukan kabar perusahaan atau pengumuman BEI yang menjelaskan kenaikan ini. Kabar ini hanya ditemukan di situs berita kecil. Harga penutupan belum ditemukan.",
+   "why_it_matters": "Saham seharga Rp10 yang naik tanpa kabar rawan diberi status UMA (peringatan aktivitas tidak wajar) dan mudah turun lagi. Jangan dikejar.",
+   "status": "unconfirmed",
+   "event_date": null,
+   "sources": [
+    {
+     "name": "Koran Manado",
+     "title": "IHSG Menguat 0,24 Persen Saham TAXI Tembus ARA",
+     "url": "https://www.koranmanado.co.id/ihsg-menguat-saham-taxi-tembus-ara-10-desember-2026",
+     "time": null,
+     "primary": false,
+     "trusted": false
+    }
+   ],
+   "unverified": true,
    "date": "2026-12-10",
    "official": false
   },
@@ -3896,10 +4207,10 @@
   }
  ],
  "calendar": {
-  "updated": "2026-12-09T17:25+07:00",
+  "updated": "2026-12-10T17:25+07:00",
   "window_trading_days": 10,
-  "window": "2026-12-10 to 2026-12-23",
-  "note": "Watchlist (desk/watchlist.json, 2026-12-09): BMRI, ENRG, KOTA, KRAS, BRPT, BUMI, TPIA, EMMI, DKFT, AADI, ARCI, DEWA, PURA, DOID; no paper holdings. Events for those names in the next 10 trading days (10 to 23 Dec; 24 and 25 Dec are exchange holidays): AADI dividend payment 11 Dec; ARCI dividend cum 11 Dec, ex 14 Dec (cash market cum 15, ex 16), recording 17 Dec, pay 22 Dec; BRPT buyback to 31 Dec; TPIA buyback to 28 Jan 2027; KOTA rights issue with no date yet. No BMRI, ENRG, KRAS, BUMI, EMMI, DKFT, DEWA, PURA or DOID event found (DEWA's PTBA contracts have no start date; PURA's PKPU petition was rejected 7 Dec). Built by the cloud night shift from news and IDX GetCalendar via intel/2026-12-09/idx.json (copy of 15:24 WIB); verified true means IDX lists the date.",
+  "window": "2026-12-11 to 2026-12-28",
+  "note": "Watchlist (desk/watchlist.json, 2026-12-09): BMRI, ENRG, KOTA, KRAS, BRPT, BUMI, TPIA, EMMI, DKFT, AADI, ARCI, DEWA, PURA, DOID; no paper holdings. Events for those names in the next 10 trading days (11 to 28 Dec; 24 and 25 Dec are exchange holidays): AADI dividend payment 11 Dec; ARCI dividend cum 11 Dec, ex 14 Dec (cash market cum 15, ex 16), recording 17 Dec, pay 22 Dec; BRPT buyback to 31 Dec; TPIA buyback to 28 Jan 2027; KOTA rights issue approved 27 Nov with no date yet. No BMRI, ENRG, KRAS, BUMI, EMMI, DKFT, DEWA, PURA or DOID event found. Market: BI rate decision 16 Dec. 2026-12-10 evening: the IDX feed for 10 Dec was never pushed, so IDX GetCalendar was not refreshed after the 2026-12-09 18:15 WIB copy; dates added tonight (BREN buyback, PACK RUPSLB, BI 16 Dec) come from media and are verified false. Built by the cloud night shift; verified true means IDX lists the date.",
   "events": [
    {
     "ticker": "INDF",
@@ -4179,7 +4490,7 @@
     "ticker": "*",
     "type": "macro",
     "date": "2026-12-10",
-    "detail": "Hasil rapat bank sentral Amerika keluar Kamis 10 Desember pukul 02.00 WIB. Pasar memperkirakan bunga naik seperempat persen, dari 3,75% sampai 4,00% menjadi 4,00% sampai 4,25%. Dampaknya terasa di bursa Indonesia sejak pembukaan Kamis 10 Desember.",
+    "detail": "The Fed menaikkan bunga seperempat persen menjadi 4,00% sampai 4,25% pada Kamis 10 Desember sekitar pukul 02.00 WIB, sesuai perkiraan. Proyeksinya menunjukkan dua kenaikan lagi pada 2027. IHSG hari itu justru naik 0,95% ke 5.312,36.",
     "source": "CNBC Indonesia, AS Tiba-Tiba Kirim 2 Kabar Buruk Sekaligus, IHSG-Rupiah dalam Bahaya!, 2026-11-26 06:25 WIB; Suara, Rupiah Hari Ini Ditutup Menguat Tipis ke Rp 18.396, Pasar Nantikan Sinyal Suku Bunga The Fed, 2026-12-09 16:18 WIB",
     "verified": false
    },
@@ -4504,13 +4815,39 @@
     "source": "Kalender aksi korporasi BEI (GetCalendar, salinan 9 Des 15.24 WIB)",
     "verified": true,
     "idx": true
+   },
+   {
+    "ticker": "BREN",
+    "type": "buyback",
+    "from": "2026-12-10",
+    "until": "2027-02-28",
+    "amount_rp": 2000000000000,
+    "source": "Kontan, BREN Siapkan Dana Rp 2 Triliun untuk Buyback Saham, Ini Jadwal Lengkapnya, 2026-12-10",
+    "verified": false,
+    "detail": "Program buyback (pembelian kembali saham sendiri) baru sampai Rp2 triliun dari kas sendiri, dari 10 Desember 2026 sampai 28 Februari 2027. Laba bersih disebut tidak berubah. Pengumuman resmi BEI belum terbaca, jadi tanggalnya belum pasti."
+   },
+   {
+    "ticker": "PACK",
+    "type": "rups_rights_issue",
+    "date": "2026-12-11",
+    "source": "Kontan, Dimintai Keterangan OJK, RUPSLB PACK Kembali Ditunda Hingga 11 Desember, 2026-12-05; Bisnis.com, Emiten Haji Isam (PACK) Ungkap Alasan RUPSLB Mundur ke 11 Desember 2026, 2026-12-05",
+    "verified": false,
+    "detail": "RUPS luar biasa Jumat 11 Desember untuk rights issue (penawaran saham baru kepada pemegang saham lama) dengan target dana sekitar Rp8,19 triliun untuk membeli aset nikel. Rapat ini sudah ditunda karena OJK meminta penjelasan tambahan. Pemegang yang tidak ikut membeli akan terdilusi."
+   },
+   {
+    "ticker": "*",
+    "type": "macro",
+    "date": "2026-12-16",
+    "source": "Bisnis.com, Jadwal Rapat Dewan Gubernur (RDG) Bank Indonesia 2026, Ini Daftar Lengkap Tanggal Resminya, 2025-12-22; Bank Indonesia, BI Rate Naik 25 bps menjadi 6,00 persen, November 2026",
+    "verified": false,
+    "detail": "Bank Indonesia mengumumkan bunga acuan Rabu 16 Desember, di hari kedua rapat 15 sampai 16 Desember. Bunga acuan sekarang 6,00% setelah naik seperempat persen pada November. The Fed baru menaikkan bunga 10 Desember, jadi BI bisa ikut menaikkan bunga. Kenaikan biasanya menekan saham bank dan properti."
    }
   ]
  },
  "updated": {
   "desk": [
    "2026-12-10",
-   "06:35 WIB"
+   "17:20 WIB"
   ],
   "idx": [
    "2026-12-09",
@@ -4567,6 +4904,7 @@
   "FITT": "Fortune Resources Investment",
   "FPNI": "Lotte Chemical Titan",
   "FUTR": "Futura Energi Global",
+  "GEMS": "Golden Energy Mines",
   "GIAA": "Garuda Indonesia (Persero)",
   "GMFI": "Garuda Maintenance Facility Aero Asia",
   "GOTO": "GoTo Gojek Tokopedia",
@@ -4624,6 +4962,7 @@
   "SSIA": "Surya Semesta Internusa",
   "SSMS": "Sawit Sumbermas Sarana",
   "STAA": "Sumber Tani Agung Resources",
+  "TAXI": "Express Transindo Utama",
   "TBIG": "Tower Bersama Infrastructure",
   "TEBE": "Dana Brata Luhur",
   "TKIM": "Pabrik Kertas Tjiwi Kimia",
