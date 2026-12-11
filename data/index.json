@@ -2,10 +2,20 @@
  {
   "date": "2026-12-11",
   "shifts": {
+   "evening": {
+    "file": "data/2026-12-11-evening.md",
+    "demo": false,
+    "brief": "data/2026-12-11-evening.brief.md"
+   },
    "premarket": {
     "file": "data/2026-12-11-premarket.md",
     "demo": false,
     "brief": "data/2026-12-11-premarket.brief.md"
+   },
+   "plan": {
+    "file": "data/2026-12-11-plan.md",
+    "demo": false,
+    "brief": "data/2026-12-11-plan.brief.md"
    }
   }
  },
