@@ -3110,6 +3110,22 @@
  ],
  "official": [
   {
+   "id": "idx-BINO-08237b79-14aa-48c9-8a4c-f1987213ff4c-202",
+   "date": "2026-12-15",
+   "time": "09:41 WIB",
+   "ticker": "BINO",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal S-15394/BEI.PP3/12-2026 tanggal 11 Desember 2026 Perihal Permintaan Penjelasan Atas Volatilitas Transaksi Efek No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Perseroan tidak mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana d",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BINO_E023A_08237b79-14aa-48c9-8a4c-f1987213ff4c-20261215094145.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BINO_E023A_08237b79-14aa-48c9-8a4c-f1987213ff4c_lamp1-20261215094146.pdf"
+   ]
+  },
+  {
    "id": "idx-CSIS-47f9aa9c-de09-4cbe-a518-a18c4e6d363b-202",
    "date": "2026-12-15",
    "time": "07:38 WIB",
@@ -3892,7 +3908,7 @@
   ],
   "idx": [
    "2026-12-15",
-   "09:08 WIB"
+   "10:03 WIB"
   ]
  },
  "names": {
@@ -3917,6 +3933,7 @@
   "BBRI": "Bank Rakyat Indonesia (Persero)",
   "BIKE": "Bhineka Inovasi Ketahanan Energi",
   "BINA": "Bank Ina Perdana",
+  "BINO": "Perma Plasindo",
   "BLES": "Superior Prima Sukses",
   "BMAS": "Bank Kasikorn Indonesia",
   "BMRI": "Bank Mandiri (Persero)",
