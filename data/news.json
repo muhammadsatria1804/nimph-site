@@ -3110,6 +3110,22 @@
  ],
  "official": [
   {
+   "id": "idx-CSIS-47f9aa9c-de09-4cbe-a518-a18c4e6d363b-202",
+   "date": "2026-12-15",
+   "time": "07:38 WIB",
+   "ticker": "CSIS",
+   "category": "news",
+   "label": "Kabar anak usaha",
+   "title": "Informasi atau Fakta Material lainnya Perubahan Anggaran Dasar PT Bogorindo Cemerlang (\u201cBC\u201d) yang merupakan Entitas Anak Perseroan.",
+   "subject": "Perubahan Anggaran Dasar PT Bogorindo Cemerlang (\u201cBC\u201d) yang merupakan Entitas Anak Perseroan.",
+   "excerpt": "Pada 14 Desember 2026, Entitas Anak Perseroan yaitu BC telah menerima Pemberitahuan Perubahan Anggaran Dasar BC Nomor: AHU-AH.01.03-0283373 tertanggal 14 Desember 2026 dari Kementerian Hukum dan Hak Asasi Manusia Republik Indonesia. Adapun perubahan Anggaran Dasar BC dengan rincian sebagai berikut: 1. Perubahan nilai nominal saham, sehingga mengubah Pasal 4 Anggaran Dasar BC; 2. Perubahan Pasal 5 Anggaran Dasar BC, sehubungan dengan klasifikasi saham; 3. Perubahan Pasal 18 Anggaran Dasar BC tentang pembagian dividen interim sebelum tahun buku BC berakhir.",
+   "stated_impact": "1. Informasi atau fakta material yang diungkapkan tidak memiliki dampak material terhadap kegiatan operasional, hukum, dan kondisi keuangan atau kelangsungan usaha Perseroan. 2. Kejadian terkait tidak menyebabkan adanya perubahan kepemilikan Perseroan pada BC. Informasi lain Bahwa selain daripada informasi yang telah kami ungkapkan di atas, saat ini tidak terdapat kejadian, Informasi, atau Fakta Material lain yang tidak kami ungkapkan selain informasi tersebut di atas.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CSIS_E019_47f9aa9c-de09-4cbe-a518-a18c4e6d363b-20261215073856.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_CSIS_E019_47f9aa9c-de09-4cbe-a518-a18c4e6d363b_lamp1-20261215073856.pdf"
+   ]
+  },
+  {
    "id": "idx-INOV-a6279bec-25cd-4b73-923e-7d9e95ae59c3-202",
    "date": "2026-12-14",
    "time": "17:08 WIB",
@@ -3876,7 +3892,7 @@
   ],
   "idx": [
    "2026-12-15",
-   "06:22 WIB"
+   "09:08 WIB"
   ]
  },
  "names": {
@@ -3921,6 +3937,7 @@
   "CFIN": "Clipan Finance Indonesia",
   "CITA": "Cita Mineral Investindo",
   "CLEO": "Sariguna Primatirta",
+  "CSIS": "Cahayasakti Investindo Sukses",
   "CUAN": "Petrindo Jaya Kreasi",
   "DOID": "BUMA Internasional Grup",
   "DSSA": "Dian Swastatika Sentosa",
