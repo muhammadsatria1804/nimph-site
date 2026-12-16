@@ -2837,6 +2837,22 @@
  ],
  "official": [
   {
+   "id": "idx-ARGO-709c7ea6-3646-4910-a7f9-532d3cf1f00e-202",
+   "date": "2026-12-16",
+   "time": "14:00 WIB",
+   "ticker": "ARGO",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Sampai dengan tanggal surat ini, Perseroan tidak mengetahui adanya informasi atau fakta material yang belum diungkapkan kepada publik yang dapat mempengaruhi nilai efek atau keputusan investasi pemodal sebagaimana diatur dalam POJK tersebut. 2 Apakah Perseroan menget",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARGO_E023A_709c7ea6-3646-4910-a7f9-532d3cf1f00e-20261216140035.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_ARGO_E023A_709c7ea6-3646-4910-a7f9-532d3cf1f00e_lamp1-20261216140036.pdf"
+   ]
+  },
+  {
    "id": "idx-STRK-2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-202",
    "date": "2026-12-16",
    "time": "11:59 WIB",
@@ -3743,7 +3759,7 @@
   ],
   "idx": [
    "2026-12-16",
-   "12:19 WIB"
+   "14:27 WIB"
   ]
  },
  "names": {
@@ -3760,6 +3776,7 @@
   "ANJT": "Austindo Nusantara Jaya",
   "ANTM": "ANTAM (Persero)",
   "ARCI": "Archi Indonesia",
+  "ARGO": "Argo Pantes",
   "BBCA": "Bank Central Asia",
   "BBNI": "Bank Negara Indonesia (Persero)",
   "BBRI": "Bank Rakyat Indonesia (Persero)",
