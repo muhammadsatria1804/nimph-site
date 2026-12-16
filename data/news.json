@@ -2837,6 +2837,39 @@
  ],
  "official": [
   {
+   "id": "idx-STRK-2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-202",
+   "date": "2026-12-16",
+   "time": "11:59 WIB",
+   "ticker": "STRK",
+   "category": "corporate-action",
+   "label": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+   "title": "Laporan Penggunaan Dana Hasil Penawaran Umum",
+   "subject": null,
+   "excerpt": "Laporan Penggunaan Dana Hasil Penawaran Umum yang telah dilakukan adalah sebagai berikut: Jenis Penawaran Umum: IPO Saham Periode Pelaporan: 30 Juni 2026 Laporan Penggunaan Dana Hasil Penawaran Umum Berdasarkan: Prospektus Apakah ini pengisian pertama untuk Laporan Penggunaan Dana Hasil Penawaran Umum Prospektus atau RUPS Perubahan Penggunaan Dana atau Keterbukaan Informasi Perubahan Penggunaan Dana? Tidak Nama Emisi/Emiten STRK - PT Lovina Beach Brewery Tbk. Kode Emisi/Emiten STRK Tanggal Efektif 10 Oktober 2023 Satuan Mata Uang IDR Jumlah Hasil Penawaran Umum 118.000.000.000 Biaya Penawaran Umum 4.221.016.432 Hasil Bersih Penawaran Umum 113.778.983.568 Rencana Penggunaan Dana Menurut Prosp",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661-20261216115945.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661_lamp1-20261216115944.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_STRK_E022_2c7d87ea-04dc-45d0-8c1b-dd0ae2b8a661_lamp2-20261216115945.pdf"
+   ]
+  },
+  {
+   "id": "idx-JARR-85dda252-c904-4968-8d74-50ca566ed33d-202",
+   "date": "2026-12-16",
+   "time": "11:57 WIB",
+   "ticker": "JARR",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. S-15454/BEI.PP2/12-2026 tanggal 14 Desember 2026 perihal Permintaan Penjelasan Atas Volatilitas Transaksi Efek (Penjelasan) No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Perseroan tidak mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diat",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JARR_E023A_85dda252-c904-4968-8d74-50ca566ed33d-20261216115800.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JARR_E023A_85dda252-c904-4968-8d74-50ca566ed33d_lamp1-20261216115801.pdf"
+   ]
+  },
+  {
    "id": "idx-ANJT-2f159edf-d1ef-4fd1-b49f-61ece0c07ec4-202",
    "date": "2026-12-16",
    "time": "08:45 WIB",
@@ -3710,7 +3743,7 @@
   ],
   "idx": [
    "2026-12-16",
-   "11:48 WIB"
+   "12:19 WIB"
   ]
  },
  "names": {
@@ -3778,6 +3811,7 @@
   "INDF": "Indofood Sukses Makmur",
   "IPCC": "Indonesia Kendaraan Terminal",
   "ITMG": "Indo Tambangraya Megah",
+  "JARR": "Jhonlin Agro Raya",
   "KEJU": "Mulia Boga Raya",
   "KICI": "Kedaung Indah Can",
   "KLBF": "Kalbe Farma",
@@ -3824,6 +3858,7 @@
   "SSIA": "Surya Semesta Internusa",
   "SSMS": "Sawit Sumbermas Sarana",
   "STAA": "Sumber Tani Agung Resources",
+  "STRK": "Lovina Beach Brewery",
   "TAXI": "Express Transindo Utama",
   "TBIG": "Tower Bersama Infrastructure",
   "TKIM": "Pabrik Kertas Tjiwi Kimia",
