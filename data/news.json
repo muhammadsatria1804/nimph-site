@@ -2837,6 +2837,22 @@
  ],
  "official": [
   {
+   "id": "idx-LPIN-02b372af-6fc9-41b4-8780-5e5673c481c0-202",
+   "date": "2026-12-16",
+   "time": "15:04 WIB",
+   "ticker": "LPIN",
+   "category": "corporate-action",
+   "label": "Jadwal dividen tunai",
+   "title": "Pembagian dividen interim",
+   "subject": null,
+   "excerpt": "Dengan ini kami untuk dan atas nama perusahaan menyampaikan Laporan Informasi atau Fakta Material sebagai berikut: Nama Emiten Multi Prima Sejahtera Tbk Bidang Usaha Automotive and Components Telepon (021) 5589 767, 5589 823 Faksimili (021) 2300 450 Alamat surat elektronik (E-Mail) corporatesecretary@multiprimasejahtera.net rivaldi.ys@multiprimasejahtera.net Tanggal Kejadian Jenis Informasi atau Fakta Material Informasi atau Fakta Material Uraian Informasi atau Fakta Material Perseroan berencana untuk melakukan Pembagian Dividen Interim. Pembagian Dividen Interim ini dilakukan sesuai dengan Pasal 72 ayat (1) dan ayat (4) Undang-Undang Nomor 40 Tahun 2007 tentang Perseroan Terbatas (\"UUPT\") d",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E019_02b372af-6fc9-41b4-8780-5e5673c481c0-20261216150426.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E019_02b372af-6fc9-41b4-8780-5e5673c481c0_lamp1-20261216150426.pdf"
+   ]
+  },
+  {
    "id": "idx-JAYA-2b254a94-749a-4b17-8c43-3b9b4c2af290-202",
    "date": "2026-12-16",
    "time": "14:40 WIB",
@@ -3791,7 +3807,7 @@
   ],
   "idx": [
    "2026-12-16",
-   "14:58 WIB"
+   "15:45 WIB"
   ]
  },
  "names": {
@@ -3867,6 +3883,7 @@
   "KLBF": "Kalbe Farma",
   "KLIN": "Klinko Karya Imaji",
   "KOTA": "DMS Propertindo",
+  "LPIN": "Multi Prima Sejahtera",
   "MAPI": "Mitra Adiperkasa",
   "MAYA": "Bank Mayapada Internasional",
   "MBMA": "Merdeka Battery Materials",
