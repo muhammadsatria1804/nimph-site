@@ -3,11 +3,11 @@
   "date": "2026-12-16",
   "shift": "plan",
   "file": "data/events/2026-12-16-plan.json",
-  "status": "running",
+  "status": "done",
   "demo": false,
   "started": 1797396371532,
-  "updated": 1797396957391,
-  "steps": 161
+  "updated": 1797397684816,
+  "steps": 163
  },
  {
   "date": "2026-12-15",
