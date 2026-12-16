@@ -1,12 +1,30 @@
 [
  {
+  "date": "2026-12-16",
+  "shifts": {
+   "premarket": {
+    "file": "data/2026-12-16-premarket.md",
+    "demo": false,
+    "brief": "data/2026-12-16-premarket.brief.md"
+   }
+  }
+ },
+ {
   "date": "2026-12-15",
   "shifts": {
+   "evening": {
+    "file": "data/2026-12-15-evening.md",
+    "demo": false,
+    "brief": "data/2026-12-15-evening.brief.md"
+   },
    "premarket": {
     "file": "data/2026-12-15-premarket.md",
     "demo": false,
     "brief": "data/2026-12-15-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti: laporan tidak sempat dibuat."
   }
  },
  {

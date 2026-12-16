@@ -1,13 +1,23 @@
 [
  {
+  "date": "2026-12-16",
+  "shift": "plan",
+  "file": "data/events/2026-12-16-plan.json",
+  "status": "running",
+  "demo": false,
+  "started": null,
+  "updated": null,
+  "steps": 0
+ },
+ {
   "date": "2026-12-15",
   "shift": "plan",
   "file": "data/events/2026-12-15-plan.json",
-  "status": "running",
+  "status": "failed",
   "demo": false,
   "started": 1797291494324,
-  "updated": 1797300487380,
-  "steps": 27
+  "updated": 1797300533300,
+  "steps": 45
  },
  {
   "date": "2026-12-14",
@@ -128,15 +138,5 @@
   "started": 1795744384317,
   "updated": 1795747018269,
   "steps": 42
- },
- {
-  "date": "2026-11-26",
-  "shift": "plan",
-  "file": "data/events/2026-11-26-plan.json",
-  "status": "failed",
-  "demo": false,
-  "started": 1795657938627,
-  "updated": 1795657938627,
-  "steps": 3
  }
 ]
