@@ -618,41 +618,6 @@
    "official": false
   },
   {
-   "id": "ihsg-16des-proyeksi",
-   "time": null,
-   "tickers": [
-    "BMRI",
-    "TLKM",
-    "ACES"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Analis: IHSG masih rawan turun hari ini",
-   "impact": {
-    "score": -1,
-    "why": "Analis melihat IHSG masih di bawah rata-rata 20 hari, jadi arah jangka pendek masih turun."
-   },
-   "headline": "Analis memperkirakan IHSG masih rawan turun Rabu, menunggu keputusan bunga BI",
-   "summary": "Analis BRI Danareksa Sekuritas memperkirakan IHSG masih melanjutkan penurunan pada Rabu 16 Desember. IHSG sudah di bawah rata-rata harga 20 hari (MA20) di sekitar 5.303. Mereka tetap menyebut BMRI, TLKM dan ACES layak dibeli. Analis Mirae Asset melihat ruang turun terbatas karena volume transaksi mulai mengecil. IHSG Selasa ditutup 5.120,50 dan titik terendah hari itu 5.029,60.",
-   "why_it_matters": "Pendapat analis bukan jaminan. Batas bawah yang perlu dijaga hari ini adalah titik terendah Selasa, sekitar 5.029.",
-   "status": "unconfirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investortrust",
-     "title": "IHSG Cenderung Lanjutkan Koreksi, Tiga Saham Dipimpian BMRI Layak Dilirik Hari Ini",
-     "url": "https://investortrust.id/market/125760/ihsg-cenderung-lanjutkan-koreksi-tiga-saham-dipimpian-bmri-layak-dilirik-hari-ini",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "expires": "2026-12-16",
-   "date": "2026-12-16",
-   "official": false
-  },
-  {
    "id": "ihsg-16des-tutup",
    "time": null,
    "tickers": [
@@ -912,83 +877,6 @@
    "official": true
   },
   {
-   "id": "jawab-bursa-volatilitas-14des",
-   "time": "18:48 WIB",
-   "tickers": [
-    "BMAS",
-    "PANI",
-    "HDFA",
-    "ANJT",
-    "ALII",
-    "RUNS"
-   ],
-   "category": "issue",
-   "scope": "market",
-   "short": "Enam emiten menjawab pertanyaan bursa",
-   "impact": {
-    "score": -1,
-    "why": "Bursa bertanya karena harga atau berita tidak biasa, dan sebagian perusahaan tidak tahu penyebabnya."
-   },
-   "headline": "BMAS, PANI, HDFA, ANJT, ALII, dan RUNS menjawab pertanyaan bursa pada Senin 14 Desember",
-   "summary": "BMAS dan HDFA menjawab pertanyaan bursa soal volatilitas (gerak harga yang tidak biasa) dan menyatakan tidak mengetahui informasi material. PANI menjawab pertanyaan serupa dan menyatakan semua informasi wajib sudah diungkapkan. ANJT menjawab pertanyaan bursa soal pemberitaan media, tetapi isi jawabannya ada di lampiran yang belum terbaca. ALII dan RUNS juga menjawab lewat lampiran yang belum terbaca.",
-   "why_it_matters": "Saham yang ditanya bursa tanpa kabar jelas rawan UMA (peringatan bursa soal aktivitas tidak wajar) atau suspensi. Jangan mengejar.",
-   "status": "official",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_RUNS_E023A_a016d95e-bd7d-447f-8fc7-6eb44fc33081-20261214233112.pdf",
-     "time": "23:31 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ANJT_E023A_0256bf12-84f8-4b5d-86e1-813f6f8aeee5-20261214195537.pdf",
-     "time": "19:55 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_BMAS_E023A_93472adc-f1b9-49d1-9f86-1e711fa70188-20261214184837.pdf",
-     "time": "18:48 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_PANI_E023A_7db9244d-a086-4bd9-b09e-89437323bd4c-20261214180606.pdf",
-     "time": "18:06 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_HDFA_E023A_6db05858-7931-4f99-a5ef-d5eca6d0cf97-20261214151322.pdf",
-     "time": "15:13 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261214_ALII_E023A_4f26ac67-14e1-4a5e-8ff4-665657c733dc-20261214224628.pdf",
-     "time": "22:46 WIB",
-     "primary": true,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": true
-  },
-  {
    "id": "BINA-pmthmetd-350juta",
    "time": "18:07 WIB",
    "tickers": [
@@ -1027,69 +915,6 @@
    "unverified": false,
    "date": "2026-12-15",
    "official": true
-  },
-  {
-   "id": "ihsg-15des-tutup",
-   "time": "16:04 WIB",
-   "tickers": [
-    "DEWA",
-    "WIFI",
-    "AMRT"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "IHSG turun 0,97% ke 5.120",
-   "impact": {
-    "score": -1,
-    "why": "IHSG turun tiga hari berturut-turut dan hampir semua sektor melemah, jadi arah pasar masih turun."
-   },
-   "impacts": {
-    "DEWA": -1,
-    "WIFI": -1,
-    "AMRT": -1
-   },
-   "headline": "IHSG turun 0,97% ke 5.120,50, sempat jatuh ke 5.029 pagi hari",
-   "summary": "Selasa 15 Desember IHSG ditutup di 5.120,50, turun 49,99 poin atau 0,97%. IHSG dibuka di 5.176,12, lalu sempat jatuh sampai 5.029,60 sekitar pukul 10.14 WIB, turun 2,65%, sebelum sedikit pulih. Sebanyak 591 saham turun dan hanya 127 naik. Sektor yang paling turun adalah barang konsumen primer (turun 2,46%), teknologi (turun 2,18%) dan transportasi (turun 2,02%). Di indeks LQ45, yang paling turun DEWA (turun 6,92%), WIFI (turun 5,96%) dan AMRT (turun 5,24%).",
-   "why_it_matters": "Ini penurunan tiga hari berturut-turut, dan IHSG sudah di bawah batas bawah 5.132 yang disebut analis pagi tadi. Jangan membeli sebelum keputusan bunga BI Rabu sore.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "IHSG Ditutup Melemah Nyaris 1% ke Level 5.120",
-     "url": "https://www.cnbcindonesia.com/market/20261215160400-17-794443/ihsg-ditutup-melemah-nyaris-1-ke-level-5120",
-     "time": "16:04 WIB",
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "IHSG Melemah 0,97% ke 5.120 pada Selasa (15/12), DEWA, WIFI, AMRT Top Losers LQ45",
-     "url": "https://investasi.kontan.co.id/news/ihsg-melemah-097-ke-5120-pada-selasa-1512-dewa-wifi-amrt-top-losers-lq45",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "IHSG Ditutup Melemah ke 5.120, Saham Big Caps BBCA hingga AMMN Terkoreksi",
-     "url": "https://market.bisnis.com/read/20261215/7/2029783/ihsg-ditutup-melemah-ke-5120-saham-big-caps-bbca-hingga-ammn-terkoreksi",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Warta Ekonomi",
-     "title": "IHSG Babak Belur ke Level 5.120, 591 Saham Merah!",
-     "url": "https://wartaekonomi.co.id/read654921/ihsg-babak-belur-ke-level-5120-591-saham-merah",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": false
   },
   {
    "id": "BTEL-pemantauan-khusus-kriteria",
@@ -1245,236 +1070,6 @@
      "time": "07:35 WIB",
      "primary": false,
      "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": false
-  },
-  {
-   "id": "global-14des-wallstreet-turun",
-   "time": null,
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Wall Street turun lebih dari 1%",
-   "impact": {
-    "score": -1,
-    "why": "Bursa Amerika turun serentak karena saham teknologi dan kekhawatiran bunga naik lagi, jadi sentimen pagi ini negatif."
-   },
-   "headline": "Wall Street ditutup turun lebih dari 1% pada Senin 14 Desember waktu Amerika",
-   "summary": "Senin 14 Desember waktu Amerika, Dow Jones turun 494,33 poin atau 1,01% ke 48.499,55. S&P 500 turun 81,59 poin atau 1,15% ke 6.984,58. Nasdaq turun 279,21 poin atau sekitar 1,18% ke sekitar 23.308,75. Penekannya saham teknologi dan saham yang terkait kecerdasan buatan, ditambah pernyataan pejabat bank sentral Amerika bahwa bunga mungkin perlu naik lagi untuk menekan inflasi.",
-   "why_it_matters": "Pasar dunia kembali turun tepat saat IHSG sudah turun dua hari. Lebih aman menunggu arah IHSG di awal sesi daripada membeli di pembukaan.",
-   "status": "unconfirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Wall Street Lesu: Dow, S&P 500 dan Nasdaq Ditutup Turun 1% Kekhawatiran AI Masih Ada",
-     "url": "https://investasi.kontan.co.id/news/wall-street-lesu-dow-sp-500-dan-nasdaq-ditutup-turun-1-kekhawatiran-ai-masih-ada",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "De Aandeelhouder",
-     "title": "Wall Street sluit lager",
-     "url": "https://www.deaandeelhouder.nl/nieuws/2026/12/14/wall-street-sluit-lager-13/",
-     "time": null,
-     "primary": false,
-     "trusted": false
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": false
-  },
-  {
-   "id": "asing-14des-sehari",
-   "time": null,
-   "tickers": [
-    "TLKM",
-    "BRPT",
-    "AMMN",
-    "BBCA",
-    "BBRI",
-    "BREN",
-    "ANTM",
-    "GOTO"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing jual bersih Rp178,8 miliar Senin",
-   "impact": {
-    "score": -1,
-    "why": "Beli bersih di sesi pertama berbalik menjadi jual bersih di akhir hari, jadi asing belum kembali membeli."
-   },
-   "headline": "Asing jual bersih sekitar Rp178,8 miliar pada Senin 14 Desember, padahal sesi pertama sempat beli bersih",
-   "summary": "Sepanjang Senin 14 Desember, investor asing menjual bersih saham sekitar Rp178,8 miliar di seluruh pasar. Di sesi pertama mereka sempat membeli bersih sekitar Rp43 miliar. Yang paling banyak dibeli asing di pasar reguler: TLKM Rp86,4 miliar, BRPT Rp35,8 miliar, AMMN Rp23,8 miliar, BRMS Rp13,1 miliar, dan PGAS Rp12,2 miliar. Yang paling banyak dijual: BBCA Rp91,9 miliar, BBRI Rp87,2 miliar, BREN Rp67,4 miliar, ANTM Rp44,4 miliar, dan GOTO Rp21,9 miliar. Sepanjang 2026 asing sudah menjual bersih sekitar Rp104,7 triliun.",
-   "why_it_matters": "Jual bersih asing jauh lebih kecil dari Jumat (Rp2,85 triliun), tetapi bank besar masih dijual. TLKM dan BRPT dibeli asing dua sesi berturut-turut dan layak dipantau.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Investortrust",
-     "title": "Net Sell Melanda Pasar Rp 178,82 Miliar Hari Ini, Saham BBCA dan BBRI Dilepas",
-     "url": "https://investortrust.id/market/125598/net-sell-melanda-pasar-rp-178-82-miliar-hari-ini-saham-bbca-dan-bbri-dilepas",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "Saham-Saham yang Banyak Dikoleksi Asing Saat IHSG Terkoreksi ke-5.170, Senin (14/12)",
-     "url": "https://investasi.kontan.co.id/news/saham-saham-yang-banyak-dikoleksi-asing-saat-ihsg-terkoreksi-ke-5170-senin-1412",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": false
-  },
-  {
-   "id": "bi-rate-desember-2026",
-   "time": null,
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Putusan bunga BI keluar hari ini",
-   "impact": {
-    "score": -1,
-    "why": "Ekonom terbelah antara bunga tetap dan naik, dan rupiah di rekor terlemah, jadi pasar cenderung menunggu."
-   },
-   "headline": "Rapat bunga Bank Indonesia mulai Selasa 15 Desember, keputusan diumumkan Rabu 16 Desember",
-   "summary": "Bank Indonesia rapat Selasa dan Rabu, 15 sampai 16 Desember, dan keputusannya diumumkan Rabu siang. Bunga acuan sekarang 6,00%, setelah naik dari 5,75% pada November. Dalam survei Bloomberg, 21 dari 37 ekonom memperkirakan bunga ditahan dan 16 memperkirakan naik; ekonom UOB memperkirakan naik ke 6,25%. Selisih bunga BI dengan bunga Amerika tinggal 1,75 poin persen, sehingga ada tekanan untuk menaikkan bunga demi menjaga rupiah. Rupiah ditutup Rp18.420 per dolar AS pada Selasa, dekat rekor terlemah.",
-   "why_it_matters": "Kenaikan bunga biasanya menekan saham bank dan properti. Sampai Rabu sore, lebih baik tidak membuka posisi besar.",
-   "status": "confirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "BI Diprediksi Tahan Suku Bunga di Level 6% pada RDG Desember 2026",
-     "url": "https://nasional.kontan.co.id/news/bi-diprediksi-tahan-suku-bunga-di-6-pada-rdg-desember-2026",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "Rupiah Spot Ditutup Melemah 0,14% ke Rp 18.433 per Dolar AS pada Senin (14/12/2026)",
-     "url": "https://investasi.kontan.co.id/news/rupiah-spot-ditutup-melemah-014-ke-rp-18433-per-dolar-as-pada-senin-14122026",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "Jelang Rilis Hasil RDG BI, Rupiah Naik Tipis ke Rp 18.420 per Dolar AS Selasa (15/12)",
-     "url": "https://investasi.kontan.co.id/news/jelang-rilis-hasil-rdg-bi-rupiah-naik-tipis-ke-rp-18420-per-dolar-as-selasa-1512",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "BI Rate Diperkirakan Kembali Naik pada RDG Desember 2026",
-     "url": "https://ekonomi.bisnis.com/read/20261213/9/2029145/bi-rate-diperkirakan-kembali-naik-pada-rdg-desember-2026",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Investor Daily",
-     "title": "Demi Jaga Daya Beli dan Kredit, BI Disarankan Tahan Suku Bunga Acuan di 6%",
-     "url": "https://investor.id/macroeconomy/465598/demi-jaga-daya-beli-dan-kredit-bi-disarankan-tahan-suku-bunga-acuan-di-6",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": false
-  },
-  {
-   "id": "asing-15des-sesi1",
-   "time": null,
-   "tickers": [
-    "BRPT",
-    "BREN"
-   ],
-   "category": "news",
-   "scope": "market",
-   "short": "Asing lepas BRPT dan BREN",
-   "impact": {
-    "score": -1,
-    "why": "Asing berbalik menjual BRPT sehari setelah membelinya, jadi belum ada tanda asing kembali masuk."
-   },
-   "impacts": {
-    "BRPT": -1,
-    "BREN": -1
-   },
-   "headline": "Asing jual bersih Rp44,88 miliar di sesi pertama, BRPT dan BREN paling banyak dilepas",
-   "summary": "Di sesi pertama Selasa 15 Desember, investor asing menjual lebih banyak daripada membeli, selisihnya sekitar Rp44,88 miliar di seluruh pasar. Saham yang paling banyak dijual asing adalah BRPT sekitar Rp61,56 miliar dan BREN sekitar Rp33,93 miliar. Padahal Senin BRPT masih dibeli asing sekitar Rp35,8 miliar. BRPT juga menjadi saham LQ45 yang paling turun di sesi pertama, turun 4,76%. Angka asing sepanjang hari belum ditemukan.",
-   "why_it_matters": "Pembelian asing di BRPT hari Senin tidak berlanjut. Untuk saham grup Barito, tunggu sampai asing membeli dua hari berturut-turut.",
-   "status": "confirmed",
-   "event_date": null,
-   "sources": [
-    {
-     "name": "Katadata",
-     "title": "IHSG Sesi I Turun ke 5.136, Saham Prajogo BRPT dan BREN Banyak Dijual Asing",
-     "url": "https://katadata.co.id/finansial/bursa/6b20d5b5713fb/ihsg-sesi-i-turun-ke-5136-saham-prajogo-brpt-dan-bren-banyak-dijual-asing",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "IHSG Melemah ke 5.136,2 di Sesi Pertama (15/12), Top Losers LQ45: BRPT, DEWA, AMRT",
-     "url": "https://investasi.kontan.co.id/news/ihsg-melemah-ke-51362-di-sesi-pertama-1512-top-losers-lq45-brpt-dewa-amrt",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-15",
-   "official": false
-  },
-  {
-   "id": "rupiah-15des-tutup",
-   "time": null,
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rupiah menguat tipis ke Rp18.420",
-   "impact": {
-    "score": 0,
-    "why": "Rupiah hanya menguat sedikit dan pagi tadi sempat mencetak rekor terlemah baru, jadi tekanan belum hilang."
-   },
-   "headline": "Rupiah ditutup menguat tipis ke Rp18.420 per dolar AS jelang keputusan BI",
-   "summary": "Rupiah di pasar spot ditutup di Rp18.420 per dolar AS pada Selasa 15 Desember, menguat Rp13 atau 0,07% dari Rp18.433 hari Senin. Pagi tadi rupiah sempat melemah ke sekitar Rp18.440, rekor terlemah baru. Penguatan sore didukung bunga obligasi pemerintah tenor 10 tahun yang naik ke level tertinggi sejak 2020. Pejabat BI menyebut rupiah saat ini lebih murah dari nilai wajarnya.",
-   "why_it_matters": "Rupiah yang tetap di dekat rekor terlemah membuat asing enggan masuk. Keputusan BI Rabu sore menentukan arah berikutnya.",
-   "status": "unconfirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "Kontan",
-     "title": "Jelang Rilis Hasil RDG BI, Rupiah Naik Tipis ke Rp 18.420 per Dolar AS Selasa (15/12)",
-     "url": "https://investasi.kontan.co.id/news/jelang-rilis-hasil-rdg-bi-rupiah-naik-tipis-ke-rp-18420-per-dolar-as-selasa-1512",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Tirto",
-     "title": "Kurs Rupiah Hari Ini: Fluktuatif Menjelang RDG Bank Indonesia",
-     "url": "https://tirto.id/kurs-rupiah-hari-ini-15-desember-2026-fluktuatif-menjelang-rdg-bank-indonesia-ieRf",
-     "time": null,
-     "primary": false,
-     "trusted": false
     }
    ],
    "unverified": false,
@@ -1960,44 +1555,6 @@
    "official": true
   },
   {
-   "id": "rupiah-14des-tutup",
-   "time": "15:01 WIB",
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rupiah melemah dekat rekor terlemah",
-   "impact": {
-    "score": -1,
-    "why": "Rupiah yang lemah menekan saham yang banyak berutang dolar dan membuat BI lebih mungkin menaikkan bunga."
-   },
-   "headline": "Rupiah ditutup melemah ke sekitar Rp18.405 sampai Rp18.433 per dolar AS jelang rapat BI",
-   "summary": "Senin 14 Desember rupiah ditutup melemah. Menurut data Refinitiv, rupiah melemah 0,08% ke Rp18.405 per dolar AS. Menurut data Bloomberg di pasar spot, rupiah melemah 0,14% ke Rp18.433, sama dengan rekor terlemah 4 Desember. Pagi tadi rupiah sempat menguat tipis ke sekitar Rp18.385. Pasar menunggu keputusan bunga Bank Indonesia hari Rabu 16 Desember.",
-   "why_it_matters": "Selama rupiah dekat rekor terlemah, asing cenderung menjauhi saham Indonesia. Ini menambah alasan untuk menunggu keputusan BI.",
-   "status": "confirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "CNBC Indonesia",
-     "title": "Rupiah Ditutup ke Level Rp18.405/US$ Sore Ini",
-     "url": "https://www.cnbcindonesia.com/market/20261214150120-17-794031/rupiah-ditutup-ke-level-rp18405-us--sore-ini",
-     "time": "15:01 WIB",
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "Rupiah Spot Ditutup Melemah 0,14% ke Rp 18.433 per Dolar AS pada Senin (14/12/2026)",
-     "url": "https://investasi.kontan.co.id/news/rupiah-spot-ditutup-melemah-014-ke-rp-18433-per-dolar-as-pada-senin-14122026",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-14",
-   "official": false
-  },
-  {
    "id": "SCPI-go-private-buyback",
    "time": "13:02 WIB",
    "tickers": [
@@ -2240,60 +1797,6 @@
    "official": true
   },
   {
-   "id": "bi-rate-desember-2026",
-   "time": null,
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "BI bisa naikkan bunga 16 Desember",
-   "impact": {
-    "score": -1,
-    "why": "Kenaikan bunga BI biasanya menekan saham bank dan properti, tetapi keputusannya belum ada."
-   },
-   "headline": "Ekonom terbelah: BI tahan bunga 6% atau naik lagi di rapat 15 sampai 16 Desember",
-   "summary": "Bunga acuan BI sekarang 6,00% setelah naik pada November. Kepala ekonom Bank Mandiri memperkirakan BI menahan bunga di 6% pada Desember dan baru naik 0,25 poin persen pada 2027. Seorang ekonom yang dikutip Bisnis.com melihat peluang kenaikan 0,25 sampai 0,50 poin persen mulai rapat Desember, sampai 6,75% pada 2027. DBS dan Mirae Asset Sekuritas memperkirakan 6,5% pada paruh pertama 2027. Keputusan diumumkan Rabu 16 Desember. Senin 14 Desember, konsensus Bloomberg memperkirakan BI menahan bunga di 6%, tetapi 14 dari 31 ekonom yang disurvei memperkirakan kenaikan 0,25 poin persen ke 6,25%. Rupiah ditutup dekat rekor terlemah hari ini.",
-   "why_it_matters": "Hati-hati membeli saham bank dan properti sebelum Rabu 16 Desember. Kalau bunga tidak naik, saham-saham itu bisa sedikit lega.",
-   "status": "unconfirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "Bisnis.com",
-     "title": "AS Naikkan Suku Bunga, Ekonom Proyeksikan BI Rate Naik sampai 6,75% hingga 2027",
-     "url": "https://finansial.bisnis.com/read/20261210/11/2028542/as-naikkan-suku-bunga-ekonom-proyeksikan-bi-rate-naik-sampai-675-hingga-2027",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Fortune IDN",
-     "title": "Bank Mandiri Proyeksikan BI Rate Naik ke 6,25 Persen pada 2027 guna Jaga Rupiah",
-     "url": "https://www.fortuneidn.com/finance/bank-mandiri-proyeksikan-bi-rate-naik-ke-6-25-persen-pada-2027-guna-jaga-rupiah-00-ccw2k-d8f4ph",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Fortune IDN",
-     "title": "DBS Group Research Perkirakan Suku Bunga BI Kembali Naik 50 bps hingga Pertengahan 2027",
-     "url": "https://www.fortuneidn.com/finance/dbs-group-research-perkirakan-suku-bunga-bi-kembali-naik-50-bps-hingga-pertengahan-2027-00-ccw2k-7y00f8",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "Rupiah Tertekan Senin (14/12), BI Diperkirakan Kembali Naikkan Suku Bunga Pekan Ini",
-     "url": "https://investasi.kontan.co.id/news/rupiah-tertekan-senin-1412-bi-diperkirakan-kembali-naikkan-suku-bunga-pekan-ini",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-14",
-   "official": false
-  },
-  {
    "id": "NCKL-dividen-interim-2026",
    "time": "19:52 WIB",
    "tickers": [
@@ -2436,90 +1939,6 @@
    "unverified": false,
    "date": "2026-12-11",
    "official": false
-  },
-  {
-   "id": "bi-rate-desember-2026",
-   "time": null,
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "BI bisa naikkan bunga 16 Desember",
-   "impact": {
-    "score": -1,
-    "why": "Kenaikan bunga BI biasanya menekan saham bank dan properti, tetapi keputusannya belum ada."
-   },
-   "headline": "Ekonom terbelah soal kenaikan bunga BI di rapat 15 sampai 16 Desember",
-   "summary": "Bunga acuan BI sekarang 6,00% setelah naik seperempat persen pada November. Ekonom Bank Danamon memperkirakan BI menaikkan bunga lagi ke 6,25% pada Desember, sementara kepala ekonom Bank Mandiri melihat kenaikan lebih mungkin di awal 2027. Mirae Asset Sekuritas memperkirakan bunga BI 6,5% pada paruh pertama 2027. Keputusan diumumkan Rabu 16 Desember.",
-   "why_it_matters": "Hati-hati membeli saham bank dan properti sebelum Rabu 16 Desember. Kalau bunga tidak naik, saham-saham itu bisa sedikit lega.",
-   "status": "unconfirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "Fortune IDN",
-     "title": "BI Rate Sudah 6 Persen, Diprediksi Kembali Naik Desember 2026",
-     "url": "https://www.fortuneidn.com/finance/bi-rate-sudah-6-persen-diprediksi-kembali-naik-desember-2026-00-ccw2k-dk4dlm/amp",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "Ekonom Bank Mandiri Prediksi BI Rate Masih Bisa Naik 25 bps pada 2027",
-     "url": "https://keuangan.kontan.co.id/news/ekonom-bank-mandiri-prediksi-bi-rate-masih-bisa-naik-25-bps-pada-2027",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-11",
-   "official": false
-  },
-  {
-   "id": "BI-rdg-desember-2026",
-   "time": null,
-   "tickers": [],
-   "category": "news",
-   "scope": "market",
-   "short": "Rapat bunga BI 15 sampai 16 Desember",
-   "impact": {
-    "score": 0,
-    "why": "Arah bunga BI belum diketahui; kenaikan lagi akan menekan saham bank dan properti."
-   },
-   "headline": "Bank Indonesia memutuskan bunga acuan Rabu 16 Desember, setelah The Fed menaikkan bunga",
-   "summary": "Bank Indonesia menggelar Rapat Dewan Gubernur pada Selasa dan Rabu, 15 sampai 16 Desember 2026. Keputusan bunga biasanya diumumkan hari kedua, Rabu 16 Desember. Pada rapat 17 sampai 18 November, BI menaikkan bunga acuan seperempat persen ke 6,00%. Kontan menulis rupiah makin tertekan menjelang rapat ini setelah The Fed menaikkan bunga.",
-   "why_it_matters": "Kalau BI menaikkan bunga lagi, saham bank dan properti biasanya turun. Hati-hati membuka posisi baru menjelang 16 Desember.",
-   "status": "official",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "Bank Indonesia",
-     "title": "BI Rate Naik 25 bps menjadi 6,00 persen Memperkuat Stabilitas, Mendorong Pertumbuhan Ekonomi",
-     "url": "https://www.bi.go.id/id/iru/highlight-news/Pages/BI-Rate-Naik-25-bps-menjadi-6,00-persen-Memperkuat-Stabilitas,-Mendorong-Pertumbuhan-Ekonomi.aspx",
-     "time": null,
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "The Fed Kerek Bunga, Rupiah Kian Tertekan Jelang Rapat BI",
-     "url": "https://nasional.kontan.co.id/news/the-fed-kerek-bunga-rupiah-kian-tertekan-jelang-rapat-bi",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Bisnis.com",
-     "title": "Jadwal Rapat Dewan Gubernur (RDG) Bank Indonesia 2026, Ini Daftar Lengkap Tanggal Resminya",
-     "url": "https://finansial.bisnis.com/read/20251222/11/1938911/jadwal-rapat-dewan-gubernur-rdg-bank-indonesia-2026-ini-daftar-lengkap-tanggal-resminya",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-10",
-   "official": true
   },
   {
    "id": "PRDA-stock-split-pelaksanaan",
@@ -2883,46 +2302,6 @@
    "official": false
   },
   {
-   "id": "CBRE-rights-issue",
-   "time": null,
-   "tickers": [
-    "CBRE"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rights issue 48 miliar saham untuk bayar utang",
-   "impact": {
-    "score": -1,
-    "why": "Dilusi besar untuk mengubah utang menjadi saham; angkanya belum dicek ke sumber resmi."
-   },
-   "headline": "CBRE siapkan rights issue sampai 48 miliar saham untuk konversi utang",
-   "summary": "Cakra Buana Resources Energi (CBRE) menyiapkan rights issue sampai 48 miliar saham baru untuk mengubah utang menjadi saham. RUPSLB dijadwalkan Rabu 16 Desember 2026. Harga dan rasio belum ditemukan. Berita ini dari media kecil dan belum dicek ke pengumuman resmi.",
-   "why_it_matters": "Mengubah utang jadi saham dalam jumlah besar biasanya menekan harga. Hindari sampai rinciannya jelas.",
-   "status": "unconfirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "Bisnis.com",
-     "title": "CBRE Rancang Rights Issue Lepas 48 Miliar Saham",
-     "url": "https://market.bisnis.com/read/20261109/7/2019735/cbre-rancang-rights-issue-lepas-48-miliar-saham",
-     "time": "2026-11-09, jam tidak terbaca",
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Demokratis",
-     "title": "CBRE Siapkan Rights Issue 48 Miliar Saham untuk Konversi Utang",
-     "url": "https://demokratis.co.id/cbre-rights-issue-konversi-utang",
-     "time": "jam tidak terbaca",
-     "primary": false,
-     "trusted": false
-    }
-   ],
-   "date": "2026-12-02",
-   "unverified": false,
-   "official": false
-  },
-  {
    "id": "MTEL-buyback",
    "time": "07:42 WIB",
    "tickers": [
@@ -3264,38 +2643,6 @@
     }
    ],
    "date": "2026-11-12",
-   "unverified": false,
-   "official": false
-  },
-  {
-   "id": "CBRE-rights-issue-48miliar",
-   "time": "07:06 WIB",
-   "tickers": [
-    "CBRE"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rights issue 48 miliar saham, ubah utang",
-   "impact": {
-    "score": -1,
-    "why": "Jumlah saham baru sangat besar dan harganya belum ditetapkan, jadi pemegang saham lama bisa sangat terdilusi."
-   },
-   "headline": "CBRE siapkan rights issue sampai 48 miliar saham, sebagian untuk mengubah utang Rp858,59 miliar menjadi saham",
-   "summary": "Dalam pengumuman 9 November, CBRE berencana menerbitkan sampai 48 miliar saham baru bernilai nominal Rp25. Sebagian dipakai untuk mengubah utang Rp858,59 miliar (48,5 juta dolar AS) kepada empat kreditur menjadi saham. Harga dan jumlah akhir ditetapkan di prospektus. RUPS luar biasa dijadwalkan Rabu 16 Desember 2026.",
-   "why_it_matters": "Utang yang diubah jadi saham meringankan beban bunga, tetapi menambah jumlah saham sangat banyak. Hindari sampai harganya jelas.",
-   "status": "unconfirmed",
-   "event_date": "2026-12-16",
-   "sources": [
-    {
-     "name": "IDX Channel",
-     "title": "CBRE Siapkan Rights Issue 48 Miliar Saham, Konversi Utang Rp858,59 Miliar",
-     "url": "https://www.idxchannel.com/market-news/cbre-siapkan-rights-issue-48-miliar-saham-konversi-utang-rp85859-miliar",
-     "time": "2026-11-11 07:06 WIB",
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "date": "2026-11-11",
    "unverified": false,
    "official": false
   },
@@ -3832,8 +3179,7 @@
     "amount_rp": 53.59,
     "detail": "Dividen interim 2026 Rp53,59 per saham, total sekitar Rp1,35 triliun. Rabu 9 Desember cum date, Kamis 10 Desember ex date (harga biasanya turun sekitar Rp53,59), dibayar Rabu 16 Desember.",
     "source": "Kontan, CIMB Niaga (BNGA) Tebar Dividen Interim Rp 1,35 Triliun, Cek Jadwalnya!, 2026-12-01 16:34 WIB; Kalender aksi korporasi BEI (GetCalendar, salinan 7 Des 11.11 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "MTEL",
@@ -3872,8 +3218,7 @@
     "date": "2026-12-16",
     "detail": "RUPS luar biasa Rabu 16 Desember untuk rights issue sampai 48 miliar saham baru, untuk mengubah utang menjadi saham. Dilusi bisa sangat besar. Harga dan rasio belum ditemukan.",
     "source": "Bisnis.com, CBRE Rancang Rights Issue Lepas 48 Miliar Saham, 2026-11-09; Demokratis, CBRE Siapkan Rights Issue 48 Miliar Saham untuk Konversi Utang; Kalender aksi korporasi BEI (GetCalendar, salinan 7 Des 11.11 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "MORA",
@@ -4045,8 +3390,7 @@
     "date": "2026-12-16",
     "detail": "Dividen interim BCA dibayar Rabu 16 Desember. Cum date sudah lewat, jadi pembeli baru tidak mendapat dividen ini.",
     "source": "Kalender aksi korporasi BEI (GetCalendar, salinan 9 Des 15.24 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "TOWR",
@@ -4075,8 +3419,7 @@
     "date": "2026-12-16",
     "detail": "Superkrane Mitra Utama: Selasa 15 Desember hari terakhir beli supaya dapat dividen interim Rp6 per saham (cum date). Rabu 16 Desember hari pertama tanpa dividen (ex date). Dibayar Selasa 22 Desember.",
     "source": "Kalender aksi korporasi BEI (GetCalendar, salinan 9 Des 15.24 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "BSBK",
@@ -4084,8 +3427,7 @@
     "date": "2026-12-16",
     "detail": "Wulandari Bangun Laksana: Selasa 15 Desember hari terakhir beli supaya dapat dividen interim (cum date). Rabu 16 Desember hari pertama tanpa dividen (ex date). Dibayar Selasa 22 Desember.",
     "source": "Kalender aksi korporasi BEI (GetCalendar, salinan 9 Des 15.24 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "PKPK",
@@ -4207,8 +3549,7 @@
     "date": "2026-12-16",
     "verified": true,
     "source": "kalender aksi korporasi BEI (salinan 14 Des, 13.33 WIB)",
-    "detail": "Saratoga Investama Sedaya mengadakan RUPS (rapat umum pemegang saham) pada Rabu 16 Desember 2026. Agenda rapat belum terbaca malam ini.",
-    "idx": true
+    "detail": "Saratoga Investama Sedaya mengadakan RUPS (rapat umum pemegang saham) pada Rabu 16 Desember 2026. Agenda rapat belum terbaca malam ini."
    },
    {
     "ticker": "HITS",
@@ -4216,8 +3557,7 @@
     "date": "2026-12-16",
     "verified": true,
     "source": "kalender aksi korporasi BEI (salinan 14 Des, 13.33 WIB)",
-    "detail": "Humpuss Intermoda Transportasi mengadakan RUPS (rapat umum pemegang saham) pada Rabu 16 Desember 2026. Agenda rapat belum terbaca malam ini.",
-    "idx": true
+    "detail": "Humpuss Intermoda Transportasi mengadakan RUPS (rapat umum pemegang saham) pada Rabu 16 Desember 2026. Agenda rapat belum terbaca malam ini."
    },
    {
     "ticker": "ACST,EAST,TCID",
@@ -4331,7 +3671,8 @@
     "amount_rp": 68,
     "detail": "Multi Prima Sejahtera (pembuat busi) membagi dividen interim tahun buku 2026 Rp68 per saham, total Rp28,9 miliar. Dasarnya laba sembilan bulan pertama 2026 sebesar Rp31,3 miliar, jadi hampir semua laba itu dibagikan. Senin 28 Desember hari terakhir beli supaya dapat dividen (cum date). Selasa 29 Desember hari pertama tanpa dividen (ex date), harga biasanya turun kira-kira sebesar dividen. Dibayar Rabu 13 Januari 2027.",
     "source": "Keterbukaan informasi BEI, LPIN Jadwal Aksi Korporasi Dividen Tunai Interim, 2026-12-16 16:18 WIB",
-    "verified": true
+    "verified": true,
+    "idx": true
    },
    {
     "ticker": "BFIN,DGWG,JTPE",
@@ -4422,8 +3763,8 @@
    "17:30 WIB"
   ],
   "idx": [
-   "2026-12-16",
-   "17:24 WIB"
+   "2026-12-17",
+   "06:13 WIB"
   ]
  },
  "names": {
@@ -4433,10 +3774,8 @@
   "ADCP": "Adhi Commuter Properti",
   "ADHI": "Adhi Karya (Persero)",
   "ADRO": "Alamtri Resources Indonesia",
-  "ALII": "Ancara Logistics Indonesia",
   "ALMI": "Alumindo Light Metal Industry",
   "AMMN": "Amman Mineral Internasional",
-  "AMRT": "Sumber Alfaria Trijaya",
   "ANJT": "Austindo Nusantara Jaya",
   "ANTM": "ANTAM (Persero)",
   "ARCI": "Archi Indonesia",
@@ -4449,8 +3788,6 @@
   "BINA": "Bank Ina Perdana",
   "BINO": "Perma Plasindo",
   "BLES": "Superior Prima Sukses",
-  "BMAS": "Bank Kasikorn Indonesia",
-  "BMRI": "Bank Mandiri (Persero)",
   "BNGA": "Bank CIMB Niaga",
   "BPFI": "Woori Finance Indonesia",
   "BREN": "Barito Renewables Energy",
@@ -4469,7 +3806,6 @@
   "CPIN": "Charoen Pokphand Indonesia",
   "CSIS": "Cahayasakti Investindo Sukses",
   "CUAN": "Petrindo Jaya Kreasi",
-  "DEWA": "Darma Henwa",
   "DKFT": "Central Omega Resources",
   "DSSA": "Dian Swastatika Sentosa",
   "DUTI": "Duta Pertiwi",
@@ -4487,7 +3823,6 @@
   "GOTO": "GoTo Gojek Tokopedia",
   "GRPM": "Graha Prima Mentari",
   "GTRA": "Grahaprima Suksesmandiri",
-  "HDFA": "Radana Bhaskara Finance",
   "HELI": "Jaya Trishindo",
   "HGII": "Hero Global Investment",
   "HITS": "Humpuss Intermoda Transportasi",
@@ -4543,7 +3878,6 @@
   "RDTX": "Roda Vivatex",
   "ROCK": "Rockfields Properti Indonesia",
   "ROTI": "Nippon Indosari Corpindo",
-  "RUNS": "Global Sukses Solusi",
   "SAME": "Sarana Meditama Metropolitan",
   "SCPI": "Organon Pharma Indonesia",
   "SIPD": "Sreeya Sewu Indonesia",
@@ -4570,7 +3904,6 @@
   "UNTR": "United Tractors",
   "UNVR": "Unilever Indonesia",
   "WIDI": "Widiant Jaya Krenindo",
-  "WIFI": "Solusi Sinergi Digital",
   "WSKT": "Waskita Karya (Persero)"
  }
 }
