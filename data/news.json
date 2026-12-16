@@ -2837,6 +2837,38 @@
  ],
  "official": [
   {
+   "id": "idx-JAYA-2b254a94-749a-4b17-8c43-3b9b4c2af290-202",
+   "date": "2026-12-16",
+   "time": "14:40 WIB",
+   "ticker": "JAYA",
+   "category": "news",
+   "label": "Transaksi dengan pihak terafiliasi",
+   "title": "Informasi atau Fakta Material lainnya Transaksi Afiliasi dengan PT Aman Bae Sentosa",
+   "subject": "Transaksi Afiliasi dengan PT Aman Bae Sentosa",
+   "excerpt": "1. Tanggal Transaksi :14 Desember 2026 2. Objek Transaksi : Latar belakang dilakukan Transaksi Afiliasi dengan PT Aman Bae Sentosa (\u201cABS\u201d) adalah terkait dengan kebutuhan modal kerja di mana Perseroan hendak memberikan penambahan setoran modal kepada ABS. Dengan adanya Transaksi Afiliasi ini diharapkan ABS sebagai anak perusahaan Perseroan dapat memaksimalkan kinerja usahanya dan diharapkan dapat berkontribusi dan memberikan nilai tambah bagi Perseroan sebagai pemegang saham ABS. 3. Nilai Transaksi : Nilai Transaksi sebesar Rp 7.000.000.000 Transaksi Afiliasi ini merupakan Transaksi Afiliasi yang dikecualikan berdasarkan Pasal 6 ayat (1) huruf b POJK 42/2020, dimana 99,99% dari modal disetor",
+   "stated_impact": "Tidak Bedampak Negatif",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JAYA_E019_2b254a94-749a-4b17-8c43-3b9b4c2af290-20261216144041.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_JAYA_E019_2b254a94-749a-4b17-8c43-3b9b4c2af290_lamp1-20261216144041.pdf"
+   ]
+  },
+  {
+   "id": "idx-PADA-c48100ef-903f-4ae3-86cc-c38ac0799d2d-202",
+   "date": "2026-12-16",
+   "time": "14:37 WIB",
+   "ticker": "PADA",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. S-15484/BEI.PP1/12-2026 tanggal 15 Desember 2026 perihal Permintaan Penjelasan Atas Volatilitas Transaksi Efek Tanggapan Permintaan Penjelasan No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Perseroan tidak mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek Perseroan atau keputusan investasi pemoda",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PADA_E023A_c48100ef-903f-4ae3-86cc-c38ac0799d2d-20261216143708.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_PADA_E023A_c48100ef-903f-4ae3-86cc-c38ac0799d2d_lamp1-20261216143709.pdf"
+   ]
+  },
+  {
    "id": "idx-ARGO-709c7ea6-3646-4910-a7f9-532d3cf1f00e-202",
    "date": "2026-12-16",
    "time": "14:00 WIB",
@@ -3759,7 +3791,7 @@
   ],
   "idx": [
    "2026-12-16",
-   "14:27 WIB"
+   "14:58 WIB"
   ]
  },
  "names": {
@@ -3829,6 +3861,7 @@
   "IPCC": "Indonesia Kendaraan Terminal",
   "ITMG": "Indo Tambangraya Megah",
   "JARR": "Jhonlin Agro Raya",
+  "JAYA": "Armada Berjaya Trans",
   "KEJU": "Mulia Boga Raya",
   "KICI": "Kedaung Indah Can",
   "KLBF": "Kalbe Farma",
@@ -3849,6 +3882,7 @@
   "NFCX": "NFC Indonesia",
   "NOBU": "Bank Nationalnobu",
   "PACK": "Abadi Nusantara Hijau Investama",
+  "PADA": "Personel Alih Daya",
   "PANI": "Pantai Indah Kapuk Dua",
   "PART": "Cipta Perdana Lancar",
   "PGEO": "Pertamina Geothermal Energy",
