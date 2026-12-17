@@ -3189,6 +3189,22 @@
  ],
  "official": [
   {
+   "id": "idx-DNET-e6e10ea7-461a-44ae-b60c-2393fa24627c-202",
+   "date": "2026-12-17",
+   "time": "08:39 WIB",
+   "ticker": "DNET",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya Perseroan telah menandatangani Perjanjian Kredit",
+   "subject": null,
+   "excerpt": "Perseroan telah menandatangani Perjanjian Kredit No. 43 tertanggal 16 Desember 2026 yang dibuat di hadapan Kumala Tjahjani Widodo, S.H., M.H., M.Kn., dengan PT Bank Danamon Indonesia Tbk",
+   "stated_impact": "Tidak terdapat dampak material dari kejadian, informasi, atau fakta material tersebut terhadap kondisi keuangan, aspek hukum, maupun kelangsungan usaha Perseroan, selain kewajiban Perseroan untuk melakukan pembayaran bunga dan pokok pinjaman sesuai dengan Perjanjian Kredit.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DNET_E019_e6e10ea7-461a-44ae-b60c-2393fa24627c-20261217083939.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_DNET_E019_e6e10ea7-461a-44ae-b60c-2393fa24627c_lamp1-20261217083940.pdf"
+   ]
+  },
+  {
    "id": "idx-BBKP-537e8502-d534-414e-a636-6a5afeefb48a-202",
    "date": "2026-12-16",
    "time": "17:11 WIB",
@@ -4189,7 +4205,7 @@
   ],
   "idx": [
    "2026-12-17",
-   "06:13 WIB"
+   "09:33 WIB"
   ]
  },
  "names": {
@@ -4201,6 +4217,7 @@
   "ADRO": "Alamtri Resources Indonesia",
   "ALMI": "Alumindo Light Metal Industry",
   "AMMN": "Amman Mineral Internasional",
+  "ANDA": "Andalan Artha Primanusa",
   "ANJT": "Austindo Nusantara Jaya",
   "ANTM": "ANTAM (Persero)",
   "ARCI": "Archi Indonesia",
@@ -4237,6 +4254,7 @@
   "CUAN": "Petrindo Jaya Kreasi",
   "DEWA": "Darma Henwa",
   "DKFT": "Central Omega Resources",
+  "DNET": "Indoritel Makmur Internasional",
   "DOID": "BUMA Internasional Grup",
   "DSSA": "Dian Swastatika Sentosa",
   "DUTI": "Duta Pertiwi",
