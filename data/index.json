@@ -1,12 +1,30 @@
 [
  {
+  "date": "2026-12-18",
+  "shifts": {
+   "premarket": {
+    "file": "data/2026-12-18-premarket.md",
+    "demo": false,
+    "brief": "data/2026-12-18-premarket.brief.md"
+   }
+  }
+ },
+ {
   "date": "2026-12-17",
   "shifts": {
+   "evening": {
+    "file": "data/2026-12-17-evening.md",
+    "demo": false,
+    "brief": "data/2026-12-17-evening.brief.md"
+   },
    "premarket": {
     "file": "data/2026-12-17-premarket.md",
     "demo": false,
     "brief": "data/2026-12-17-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 13.41: laporan tidak sempat dibuat, setelah 3 kali percobaan."
   }
  },
  {
