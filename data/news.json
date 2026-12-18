@@ -3375,6 +3375,54 @@
  ],
  "official": [
   {
+   "id": "idx-ECII-f0166733-ce81-4162-a68b-bdaa9d484952-202",
+   "date": "2026-12-18",
+   "time": "16:09 WIB",
+   "ticker": "ECII",
+   "category": "news",
+   "label": "Pengumuman Bagi Pemegang Saham Yang Memiliki Saham Perseroan...",
+   "title": "Informasi atau Fakta Material lainnya",
+   "subject": "",
+   "excerpt": "Pengumuman Bagi Pemegang Saham Yang Memiliki Saham Perseroan Dalam Bentuk Warkat Untuk Mengembalikan Surat Kolektif Saham Kepada Perseroan Dalam Rangka Pelaksanaan Dematerialisasi Saham Berdasarkan Peraturan Otoritas Jasa Keuangan No. 9 Tahun 2025 Tentang Dematerialisasi Efek Bersifat Ekuitas Dan Pengelolaan Aset Yang Tidak Diklaim Di Pasar Modal (\u201cPOJK 9/2025\u201d)",
+   "stated_impact": "Tidak ada",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ECII_E019_f0166733-ce81-4162-a68b-bdaa9d484952-20261218160927.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_ECII_E019_f0166733-ce81-4162-a68b-bdaa9d484952_lamp1-20261218160928.pdf"
+   ]
+  },
+  {
+   "id": "idx-DOID-785207a6-286f-4c4f-9e16-337dab28887f-202",
+   "date": "2026-12-18",
+   "time": "16:05 WIB",
+   "ticker": "DOID",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal Permintaan Penjelasan Bursa No Pertanyaan Jawaban 1 Mohon merujuk pada permintaan penjelasan terlampir. Merujuk kepada surat PT Bursa Efek Indonesia (\u201cBEI\u201d) nomor S- 15453/BEI.PP1/12-2026 yang kami terima pada tanggal 15 Desember 2026 melalui IDXNet perihal Permintaan Penjelasan Bursa, maka melalui surat ini PT BUMA Internasional Grup Tbk (\u201cPerseroan\u201d) menyampaikan penjelasan atau tanggapan sebagaimana yang dijabarkan dalam Lampiran surat ini.",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E023A_785207a6-286f-4c4f-9e16-337dab28887f-20261218160535.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_DOID_E023A_785207a6-286f-4c4f-9e16-337dab28887f_lamp1-20261218160536.pdf"
+   ]
+  },
+  {
+   "id": "idx-WIDI-875420bc-fb6c-4a7d-85c5-7033beb279b7-202",
+   "date": "2026-12-18",
+   "time": "15:59 WIB",
+   "ticker": "WIDI",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal PT Widiant Jaya Krenindo Tbk No Pertanyaan Jawaban 1 Bursa meminta Perseroan untuk menyampaikan penjelasan terkait dengan hal sebagaimana terlampir paling lambat 2 (dua) Hari Bursa setelah diterimanya permintaan penjelasan dari Bursa. Sebagaimana terlampir",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIDI_E023A_875420bc-fb6c-4a7d-85c5-7033beb279b7-20261218155932.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_WIDI_E023A_875420bc-fb6c-4a7d-85c5-7033beb279b7_lamp1-20261218155933.pdf"
+   ]
+  },
+  {
    "id": "idx-VOKS-8476580c-08a0-4976-97a2-b0aff6c38609-202",
    "date": "2026-12-18",
    "time": "15:27 WIB",
@@ -4749,7 +4797,7 @@
   ],
   "idx": [
    "2026-12-18",
-   "15:35 WIB"
+   "16:15 WIB"
   ]
  },
  "names": {
@@ -4806,6 +4854,7 @@
   "DSSA": "Dian Swastatika Sentosa",
   "DUTI": "Duta Pertiwi",
   "DVLA": "Darya-Varia Laboratoria",
+  "ECII": "Electronic City Indonesia",
   "EKAD": "Ekadharma International",
   "ENAK": "Champ Resto Indonesia",
   "ENRG": "Energi Mega Persada",
