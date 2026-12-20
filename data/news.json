@@ -3116,8 +3116,7 @@
     "pay": "2026-12-18",
     "detail": "Jasa Angkasa Semesta membagi dividen tunai interim. Rabu 9 Desember hari terakhir beli supaya dapat dividen (cum date), Kamis 10 Desember ex date, Jumat 11 Desember tanggal pencatatan, dibayar Jumat 18 Desember. Nilai per saham belum terbaca.",
     "source": "Kalender aksi korporasi BEI (GetCalendar, salinan 7 Des 11.11 WIB)",
-    "verified": true,
-    "idx": true
+    "verified": true
    },
    {
     "ticker": "IGAR",
@@ -3651,8 +3650,8 @@
    "06:40 WIB"
   ],
   "idx": [
-   "2026-12-19",
-   "01:07 WIB"
+   "2026-12-21",
+   "06:50 WIB"
   ]
  },
  "names": {
