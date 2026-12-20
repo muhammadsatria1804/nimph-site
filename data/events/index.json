@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-21",
+  "shift": "plan",
+  "file": "data/events/2026-12-21-plan.json",
+  "status": "running",
+  "demo": false,
+  "started": null,
+  "updated": null,
+  "steps": 0
+ },
+ {
   "date": "2026-12-18",
   "shift": "plan",
   "file": "data/events/2026-12-18-plan.json",
@@ -128,15 +138,5 @@
   "started": 1796176613366,
   "updated": 1796177643502,
   "steps": 542
- },
- {
-  "date": "2026-12-01",
-  "shift": "plan",
-  "file": "data/events/2026-12-01-plan.json",
-  "status": "done",
-  "demo": false,
-  "started": 1796117380789,
-  "updated": 1796117966232,
-  "steps": 81
  }
 ]
