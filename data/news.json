@@ -2649,6 +2649,40 @@
  ],
  "official": [
   {
+   "id": "idx-GTRA-df14c891-24ff-4cfe-abd6-61e8f11a3f4a-202",
+   "date": "2026-12-21",
+   "time": "14:37 WIB",
+   "ticker": "GTRA",
+   "category": "corporate-action",
+   "label": "Rencana rights issue",
+   "title": "Informasi atau Fakta Material lainnya Penyampaian PerubahanKeterbukaan Informasi Rencana Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu PT GRAHAPRIMA SUKSESMANDIRI Tbk (&#34;Perseroan&#34;)",
+   "subject": "Penyampaian Perubahan Keterbukaan Informasi Rencana Penambahan Modal Tanpa Hak Memesan Efek",
+   "excerpt": "Perseroan berencana untuk melaksanakan PMTHMETD sebagai bagian dari upaya untuk memperkuat struktur permodalan dan meningkatkan fleksibilitas keuangannya. Seiring dengan pertumbuhan kegiatan usahanya, Perseroan memerlukan struktur permodalan yang lebih kuat dan sehat untuk menjaga stabilitas keuangan, meningkatkan kapasitas pendanaan, serta memitigasi risiko keuangan yang relevan. Penguatan struktur permodalan ini diharapkan dapat meningkatkan ketahanan Perseroan dalam menghadapi dinamika industri dan mendukung strategi pertumbuhan Perseroan yang berkelanjutan.",
+   "stated_impact": "Melalui langkah ini, Perseroan bertujuan untuk memperkuat landasan keuangannya guna mendukung pertumbuhan serta meningkatkan nilai jangka panjang bagi pemegang saham dan pemangku kepentingan lainnya. Informasi lain Perubahan Keterbukaan informasi ini disampaikan untuk melengkapi surat No. 0533A/GT-CORSEC/XII/ tertanggal 18 Desember mengenai Penyampaian Pengumuman atas Rencana Pelaksanaan Penambahan Modal Tanpa Hak Memesan Efek Terlebih Dahulu PT GRAHAPRIMA SUKSESMANDIRI Tbk",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GTRA_E019_df14c891-24ff-4cfe-abd6-61e8f11a3f4a-20261221143712.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GTRA_E019_df14c891-24ff-4cfe-abd6-61e8f11a3f4a_lamp1-20261221143712.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GTRA_E019_df14c891-24ff-4cfe-abd6-61e8f11a3f4a_lamp2-20261221143712.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_GTRA_E019_df14c891-24ff-4cfe-abd6-61e8f11a3f4a_lamp3-20261221143713.pdf"
+   ]
+  },
+  {
+   "id": "idx-INAI-70d42b49-1df8-4ef9-83a5-711252b9e39c-202",
+   "date": "2026-12-21",
+   "time": "14:25 WIB",
+   "ticker": "INAI",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. S-15808/BEI.PP1/12-2026 tanggal 17 Desember 2026 perihal Permintaan Penjelasan Bursa No Pertanyaan Jawaban 1 Mohon dapat merujuk kepada surat permintaan penjelasan terlampir. Perseroan telah melampirkan jawaban atas permintaan penjelasan (terlampir)",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INAI_E023A_70d42b49-1df8-4ef9-83a5-711252b9e39c-20261221142545.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INAI_E023A_70d42b49-1df8-4ef9-83a5-711252b9e39c_lamp1-20261221142546.pdf"
+   ]
+  },
+  {
    "id": "idx-DOOH-fbc93476-9c44-459b-ba38-d53dc19373a2-202",
    "date": "2026-12-21",
    "time": "13:18 WIB",
@@ -3896,7 +3930,7 @@
   ],
   "idx": [
    "2026-12-21",
-   "14:11 WIB"
+   "14:41 WIB"
   ]
  },
  "names": {
@@ -3959,6 +3993,7 @@
   "ICBP": "Indofood CBP Sukses Makmur",
   "IGAR": "Champion Pacific Indonesia",
   "IMAS": "Indomobil Sukses Internasional",
+  "INAI": "Indal Aluminium Industry",
   "INDF": "Indofood Sukses Makmur",
   "INDS": "Indospring",
   "IPCM": "Jasa Armada Indonesia",
