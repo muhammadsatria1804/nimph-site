@@ -2649,6 +2649,38 @@
  ],
  "official": [
   {
+   "id": "idx-DOID-8847ff1c-bbee-41c9-8f7f-3145b9efdbed-202",
+   "date": "2026-12-21",
+   "time": "10:56 WIB",
+   "ticker": "DOID",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya Laporan Informasi atau Fakta Material",
+   "subject": "Laporan Informasi atau Fakta Material",
+   "excerpt": "Pada tanggal 16 Desember 2026, BUMA Australia Pty Ltd (\u201cBUMA Australia\u201d), anak perusahaan yang dimiliki sepenuhnya oleh PT Bukit Makmur Mandiri Utama (\u201cBUMA\u201d), yang merupakan anak perusahaan terkendali Perseroan, memperoleh perpanjangan kontrak jasa pertambangan dengan BHP Mitsubishi Alliance (\u201cBMA\u201d) di Tambang Goonyella Riverside (\u201cGoonyella\u201d), salah satu tambang batu bara metalurgi terbuka terbesar di Australia, yang terletak di Bowen Basin, Queensland (\u201cPerpanjangan Kontrak\u201d). Untuk informasi lebih lanjut, mohon mengacu pada keterbukaan informasi terlampir",
+   "stated_impact": "Perpanjangan Kontrak ini diharapkan dapat memberikan kontribusi positif terhadap kinerja operasional dan keuangan Grup Perseroan. The Contract Extension is expected to contribute positively to the Company Group\u2019s operational and financial performance.Perpanjangan Kontrak ini diharapkan dapat memberikan kontribusi positif terhadap kinerja operasional dan keuangan Grup Perseroan.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E019_8847ff1c-bbee-41c9-8f7f-3145b9efdbed-20261221105653.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E019_8847ff1c-bbee-41c9-8f7f-3145b9efdbed_lamp1-20261221105653.pdf"
+   ]
+  },
+  {
+   "id": "idx-DOID-8c268931-7c4e-40b9-bd07-fda448648e34-202",
+   "date": "2026-12-21",
+   "time": "10:56 WIB",
+   "ticker": "DOID",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal Permintaan Penjelasan Bursa No Pertanyaan Jawaban 1 Mohon merujuk pada permintaan penjelasan terlampir. Merujuk kepada surat PT Bursa Efek Indonesia (\u201cBEI\u201d) nomor S- 15453/BEI.PP1/12-2026 yang kami terima pada tanggal 15 Desember 2026 melalui IDXNet perihal Permintaan Penjelasan Bursa, maka melalui surat ini PT BUMA Internasional Grup Tbk (\u201cPerseroan\u201d) menyampaikan penjelasan atau tanggapan sebagaimana yang dijabarkan dalam Lampiran surat ini.",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E023A_8c268931-7c4e-40b9-bd07-fda448648e34-20261221105629.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_DOID_E023A_8c268931-7c4e-40b9-bd07-fda448648e34_lamp1-20261221105631.pdf"
+   ]
+  },
+  {
    "id": "idx-IRSX-3e2f2564-3193-4193-b2cd-650d43981cbd-202",
    "date": "2026-12-21",
    "time": "10:14 WIB",
@@ -3802,7 +3834,7 @@
   ],
   "idx": [
    "2026-12-21",
-   "10:34 WIB"
+   "11:05 WIB"
   ]
  },
  "names": {
