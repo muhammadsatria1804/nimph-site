@@ -2649,6 +2649,24 @@
  ],
  "official": [
   {
+   "id": "idx-IRSX-3e2f2564-3193-4193-b2cd-650d43981cbd-202",
+   "date": "2026-12-21",
+   "time": "10:14 WIB",
+   "ticker": "IRSX",
+   "category": "corporate-action",
+   "label": "Rencana rights issue",
+   "title": "Informasi atau Fakta Material lainnya Keterbukaan Informasi terkait Aksi Korporasi - HMETD - 21122026",
+   "subject": "Keterbukaan Informasi terkait Aksi Korporasi - HMETD - 21122026",
+   "excerpt": "Dengan Hormat, Hak Memesan Efek Terlebih Dahulu Perseroan menyampaikan rencana penerbitan Hak Memesan Efek Terlebih Dahulu sesuai dengan Hasil Rapat Pemegang Saham tanggal 24 September 2026 dengan rincian sebagai berikut: Jumlah saham baru yang akan diterbitkan Sebanyak-banyaknya 12.390.094.754 Saham Rencana penggunaan dana Penggunaan dana hasil PMHMETD I setelah dikurangi biaya-biaya emisi akan digunakan untuk penyetoran modal kepada Perusahaan Anak (PT Folago Karya Indonesia, PT Folago Digital Media, PT Folago Artificial Intelligent Commerce, PT Folago Picture Indonesia, dan PT Digital Nata Karya) sebagai modal kerja dan belanja modal, dan sisanya sebagai modal kerja Perseroan. Dana hasil ",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IRSX_E019_3e2f2564-3193-4193-b2cd-650d43981cbd-20261221101437.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IRSX_E019_3e2f2564-3193-4193-b2cd-650d43981cbd_lamp1-20261221101438.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IRSX_E019_3e2f2564-3193-4193-b2cd-650d43981cbd_lamp2-20261221101437.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_IRSX_E019_3e2f2564-3193-4193-b2cd-650d43981cbd_lamp3-20261221101438.pdf"
+   ]
+  },
+  {
    "id": "idx-MGLV-7bfae84e-889e-4587-97cc-1a39968d4b52-202",
    "date": "2026-12-21",
    "time": "08:59 WIB",
@@ -3784,7 +3802,7 @@
   ],
   "idx": [
    "2026-12-21",
-   "09:28 WIB"
+   "10:34 WIB"
   ]
  },
  "names": {
@@ -3848,6 +3866,7 @@
   "INDF": "Indofood Sukses Makmur",
   "INDS": "Indospring",
   "IPCM": "Jasa Armada Indonesia",
+  "IRSX": "Folago Global Nusantara",
   "ITMG": "Indo Tambangraya Megah",
   "KLBF": "Kalbe Farma",
   "KOKA": "Koka Indonesia",
