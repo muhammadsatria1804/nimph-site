@@ -2647,7 +2647,122 @@
    "official": false
   }
  ],
- "official": [],
+ "official": [
+  {
+   "id": "idx-INDS-ca967352-6923-4154-b5ab-2b5ab151aa6b-202",
+   "date": "2026-12-21",
+   "time": "08:51 WIB",
+   "ticker": "INDS",
+   "category": "news",
+   "label": "Transaksi dengan pihak terafiliasi",
+   "title": "Keterbukaan Informasi Transaksi Afiliasi",
+   "subject": null,
+   "excerpt": "Perseroan menyampaikan informasi tentang Keterbukaan Informasi Transaksi Afiliasi berikut: Tanggal Transaksi 21 Desember 2026 Obyek Transaksi Perjanjian Sewa tanah dan bangunan Nilai Transaksi 2.101.161.000 Nama Pihak Sifat Hubungan Afiliasi Keterangan PT Toshin Prima Fine Blanking hubungan antara 2 (dua) perusahaan yang dikendalikan, baik langsung maupun tidak langsung, oleh pihak yang sama Perusahaan sepengendali dan memiliki manajemen yang sama. Penilaian Kewajaran Transaksi Nama KJPP - Nama Penilai Independen - Nomor STTD Penilai - Tanggal Penilaian 21 Desember 2026 Objek Penilaian - Pendapat Kewajaran atas Transaksi Wajar Informasi lain Nilai transaksi yang dilaporkan kurang dari 0,5% d",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_ca967352-6923-4154-b5ab-2b5ab151aa6b-20261221085200.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_ca967352-6923-4154-b5ab-2b5ab151aa6b_lamp1-20261221085200.pdf"
+   ]
+  },
+  {
+   "id": "idx-INDS-75bfdec4-e015-46ca-9edb-82262a609eb5-202",
+   "date": "2026-12-21",
+   "time": "08:51 WIB",
+   "ticker": "INDS",
+   "category": "news",
+   "label": "Transaksi dengan pihak terafiliasi",
+   "title": "Keterbukaan Informasi Transaksi Afiliasi",
+   "subject": null,
+   "excerpt": "Perseroan menyampaikan informasi tentang Keterbukaan Informasi Transaksi Afiliasi berikut: Tanggal Transaksi 21 Desember 2026 Obyek Transaksi Perjanjian Sewa Ruangan Kantor Nilai Transaksi 120.000.000 Nama Pihak Sifat Hubungan Afiliasi Keterangan PT Indoprima Investama hubungan antara 2 (dua) perusahaan yang dikendalikan, baik langsung maupun tidak langsung, oleh pihak yang sama Entitas Induk Akhir Perusahaan dengan kepemilikan langsung dan tidak langsung sebesar 90,23% Penilaian Kewajaran Transaksi Nama KJPP - Nama Penilai Independen - Nomor STTD Penilai - Tanggal Penilaian 21 Desember 2026 Objek Penilaian - Pendapat Kewajaran atas Transaksi Wajar Informasi lain Nilai transaksi yang dilapor",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_75bfdec4-e015-46ca-9edb-82262a609eb5-20261221085138.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_INDS_E025A_75bfdec4-e015-46ca-9edb-82262a609eb5_lamp1-20261221085138.pdf"
+   ]
+  },
+  {
+   "id": "idx-SDPC-a9c2d077-fd86-436b-a666-314c78ee0eec-202",
+   "date": "2026-12-21",
+   "time": "08:35 WIB",
+   "ticker": "SDPC",
+   "category": "news",
+   "label": "Fakta material lain",
+   "title": "Informasi atau Fakta Material lainnya Perpanjangan Fasilitas Kredit dari PT Bank CIMB Niaga Tbk",
+   "subject": "Perpanjangan Fasilitas Kredit dari PT Bank CIMB Niaga Tbk",
+   "excerpt": "Sesuai dengan surat terlampir.",
+   "stated_impact": "Fasilitas kredit ini menunjang kegiatan usaha Perseoan.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SDPC_E019_a9c2d077-fd86-436b-a666-314c78ee0eec-20261221083519.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SDPC_E019_a9c2d077-fd86-436b-a666-314c78ee0eec_lamp1-20261221083520.pdf"
+   ]
+  },
+  {
+   "id": "idx-MGLV-61a6fff0-0007-4608-8a0e-748450b98a1a-202",
+   "date": "2026-12-21",
+   "time": "08:22 WIB",
+   "ticker": "MGLV",
+   "category": "news",
+   "label": "Kabar anak usaha",
+   "title": "Informasi atau Fakta Material lainnya Keterbukaan Informasi kepada Publik dan Otoritas Jasa Keuangan sehubungan dengan Informasi atau Fakta Material",
+   "subject": "Keterbukaan Informasi kepada Publik dan Otoritas Jasa Keuangan sehubungan dengan Informasi atau Fakta",
+   "excerpt": "Pada tanggal 21 Desember 2026, Perseroan menerbitkan Siaran Pers berjudul NexAI Statement on Export Control Compliance(terlampir) untuk menyampaikan posisi resmi Perseroan beserta seluruh entitas anaknya atas komitmen kepatuhan penuh terhadap seluruh peraturan perundang-undangan yang berlaku atas kegiatan usahanya, termasuk ketentuan regulasi pengendalian ekspor Amerika Serikat (U.S. export control regulations). Menyusul perkembangan terkini atas ketentuan pengendalian ekspor Amerika Serikat, Perseroan melalui entitas anaknya telah meninjau hubungan dengan para pelanggannya dan mengambil langkah-langkah untuk sepenuhnya mematuhi peraturan yang berlaku, termasuk melakukan penghentian layanan ",
+   "stated_impact": "Sampai dengan tanggal Laporan Informasi ini, informasi tersebut tidak memiliki dampak yang merugikan terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha Perseroan Informasi lain Sesuai dengan ketentuan kerahasiaan dalam perjanjian komersial, Perseroan tidak mengungkapkan identitas pelanggan maupun rincian kontraktual.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_61a6fff0-0007-4608-8a0e-748450b98a1a-20261221082240.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_61a6fff0-0007-4608-8a0e-748450b98a1a_lamp1-20261221082240.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_61a6fff0-0007-4608-8a0e-748450b98a1a_lamp2-20261221082241.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_MGLV_E019_61a6fff0-0007-4608-8a0e-748450b98a1a_lamp3-20261221082241.pdf"
+   ]
+  },
+  {
+   "id": "idx-TOWR-8f5e5e21-80d6-4eb4-8a33-4662a66a996c-202",
+   "date": "2026-12-21",
+   "time": "08:17 WIB",
+   "ticker": "TOWR",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya Penandatangan Perubahan Keempat Atas Perubahan dan Pernyataan Kembali Perjanjian Fasilitas antara Protelindo, Iforte, STP, BIT, VTS, IBST dan IPAY dengan PT Bank SMBC Indonesia Tbk",
+   "subject": "Penandatangan Perubahan Keempat Atas Perubahan dan Pernyataan Kembali Perjanjian Fasilitas antara",
+   "excerpt": "Pada tanggal 18 Desember 2026, Bank sebagai pemberi pinjaman, serta Protelindo, Iforte, IBST, SUPR, BIT, VTS, dan IPAY sebagai para peminjam (\u201cPara Peminjam\u201d), telah menandatangani Perjanjian Perubahan atas Perjanjian Fasilitas tertanggal 22 Oktober 2024 senilai Rp4.000.000.000.000 (sebagaimana diubah dari waktu ke waktu) (\u201cPerjanjian Fasilitas\u201d), yang mengubah batas total fasilitas pinjaman yang diberikan kepada Para Peminjam menjadi Rp2.000.000.000.000. Berdasarkan Perjanjian Fasilitas, Protelindo telah memberikan jaminan perusahaan untuk menjamin pemenuhan seluruh kewajiban Para Peminjam berdasarkan Perjanjian Fasilitas (\u201cPerjanjian Penanggungan\u201d dan bersama- sama dengan Perjanjian Fasili",
+   "stated_impact": "Pelaksanaan atas Transaksi tersebut tidak menimbulkan dampak negatif yang material dan merugikan terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_8f5e5e21-80d6-4eb4-8a33-4662a66a996c-20261221081751.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_8f5e5e21-80d6-4eb4-8a33-4662a66a996c_lamp1-20261221081751.pdf"
+   ]
+  },
+  {
+   "id": "idx-TOWR-885daf7b-6639-4e5b-9d6d-0c704445384f-202",
+   "date": "2026-12-21",
+   "time": "08:15 WIB",
+   "ticker": "TOWR",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya Penandatangan Perjanjian Perubahan atas Perjanjian Fasilitas antara Protelindo, Iforte, SUPR, dan IBST dengan MUFG Bank Ltd., Cabang Jakarta",
+   "subject": "Penandatangan Perjanjian Perubahan atas Perjanjian Fasilitas antara Protelindo, Iforte, SUPR, dan IBST dengan",
+   "excerpt": "Pada tanggal 18 Desember 2026, MUFG selaku pemberi pinjaman dan Protelindo, Iforte, SUPR, dan IBST selaku para peminjam (selanjutnya secara bersama-sama disebut \u201cPara Peminjam\u201d), telah menandatangani Perjanjian Perubahan atas Perjanjian Fasilitas tertanggal 12 Agustus 2024 (sebagaimana telah diubah dari waktu ke waktu) dengan jumlah fasilitas sebesar Rp2.500.000.000.000 (atau nilai setara dalam Dolar AS atau Yen Jepang) sehubungan dengan perpanjangan jangka waktu fasilitas (\u201cPerjanjian Fasilitas\u201d). Berdasarkan Perjanjian Fasilitas, Protelindo memberikan jaminan perusahaan untuk menjamin pelaksanaan seluruh kewajiban berdasarkan Perjanjian Fasilitas (\u201cPerjanjian Penanggungan\u201d dan bersama-sama",
+   "stated_impact": "Pelaksanaan atas Transaksi tersebut tidak memiliki dampak material yang negatif yang merugikan kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha Perseroan.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_885daf7b-6639-4e5b-9d6d-0c704445384f-20261221081544.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_TOWR_E019_885daf7b-6639-4e5b-9d6d-0c704445384f_lamp1-20261221081544.pdf"
+   ]
+  },
+  {
+   "id": "idx-SUPR-2163b2bb-6209-4cc6-864f-ba5aca736777-202",
+   "date": "2026-12-21",
+   "time": "08:07 WIB",
+   "ticker": "SUPR",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya Penandatangan Perubahan Keempat Atas Perubahan dan Pernyataan Kembali Perjanjian Fasilitas antara Protelindo, Iforte, STP, BIT, VTS, IBST dan IPAY dengan PT Bank SMBC Indonesia Tbk",
+   "subject": "Penandatangan Perubahan Keempat Atas Perubahan dan Pernyataan Kembali Perjanjian Fasilitas antara",
+   "excerpt": "Pada tanggal 18 Desember 2026, Bank sebagai pemberi pinjaman, serta Perseroan, Protelindo, Iforte, IBST, BIT, VTS, dan IPAY sebagai para peminjam (\u201cPara Peminjam\u201d), telah menandatangani Perjanjian Perubahan atas Perjanjian Fasilitas tertanggal 22 Oktober 2024 (sebagaimana diubah dari waktu ke waktu) (\u201cPerjanjian Fasilitas\u201d), yang mengubah batas total fasilitas pinjaman yang diberikan kepada Para Peminjam menjadi Rp2.000.000.000.000 Berdasarkan Perjanjian Fasilitas, sub-limit yang diberikan untuk Perseroan adalah sebesar Rp1.400.000.000.000. Berdasarkan Perjanjian Fasilitas, Protelindo telah memberikan jaminan perusahaan untuk menjamin pemenuhan seluruh kewajiban Para Peminjam berdasarkan Per",
+   "stated_impact": "Pelaksanaan atas Transaksi tersebut tidak menimbulkan dampak negatif yang material dan merugikan terhadap kegiatan operasional, aspek hukum, kondisi keuangan, maupun kelangsungan usaha Perseroan.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E019_2163b2bb-6209-4cc6-864f-ba5aca736777-20261221080727.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_SUPR_E019_2163b2bb-6209-4cc6-864f-ba5aca736777_lamp1-20261221080727.pdf"
+   ]
+  }
+ ],
  "calendar": {
   "updated": "2026-12-18T17:30+07:00",
   "window_trading_days": 10,
@@ -3651,7 +3766,7 @@
   ],
   "idx": [
    "2026-12-21",
-   "06:50 WIB"
+   "08:57 WIB"
   ]
  },
  "names": {
@@ -3713,6 +3828,7 @@
   "IGAR": "Champion Pacific Indonesia",
   "IMAS": "Indomobil Sukses Internasional",
   "INDF": "Indofood Sukses Makmur",
+  "INDS": "Indospring",
   "IPCM": "Jasa Armada Indonesia",
   "ITMG": "Indo Tambangraya Megah",
   "KLBF": "Kalbe Farma",
@@ -3725,6 +3841,7 @@
   "MBMA": "Merdeka Battery Materials",
   "MDKA": "Merdeka Copper Gold",
   "MEDC": "Medco Energi Internasional",
+  "MGLV": "NexAI Digital Infrastruktur",
   "MLBI": "Multi Bintang Indonesia",
   "MORA": "Ekamas Mora Republik",
   "MTEL": "Dayamitra Telekomunikasi",
@@ -3750,6 +3867,7 @@
   "ROTI": "Nippon Indosari Corpindo",
   "SAME": "Sarana Meditama Metropolitan",
   "SCPI": "Organon Pharma Indonesia",
+  "SDPC": "Millennium Pharmacon International",
   "SHID": "Hotel Sahid Jaya",
   "SHIP": "Sillo Maritime Perdana",
   "SKRN": "Superkrane Mitra Utama",
@@ -3759,6 +3877,7 @@
   "SSIA": "Surya Semesta Internusa",
   "SSMS": "Sawit Sumbermas Sarana",
   "STAA": "Sumber Tani Agung Resources",
+  "SUPR": "Solusi Tunas Pratama",
   "TBIG": "Tower Bersama Infrastructure",
   "TEBE": "Dana Brata Luhur",
   "TKIM": "Pabrik Kertas Tjiwi Kimia",
