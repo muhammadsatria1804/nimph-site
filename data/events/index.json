@@ -5,9 +5,9 @@
   "file": "data/events/2026-12-25-plan.json",
   "status": "running",
   "demo": false,
-  "started": null,
-  "updated": null,
-  "steps": 0
+  "started": 1798178038746,
+  "updated": 1798178093377,
+  "steps": 14
  },
  {
   "date": "2026-12-21",
