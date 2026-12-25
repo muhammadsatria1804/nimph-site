@@ -1,7 +1,13 @@
 [
  {
   "date": "2026-12-25",
-  "shifts": {}
+  "shifts": {
+   "plan": {
+    "file": "data/2026-12-25-plan.md",
+    "demo": false,
+    "brief": "data/2026-12-25-plan.brief.md"
+   }
+  }
  },
  {
   "date": "2026-12-24",
