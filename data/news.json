@@ -2360,8 +2360,7 @@
     "source": "Media Kompeten, BLES Bagikan Dividen Interim Rp89,79 Miliar pada Desember 2026, 2026-12-02; Suara Garut, BLES Bagikan Dividen Interim Rp 89,79 Miliar, 2026-12-02; Kalender aksi korporasi BEI (GetCalendar, salinan 7 Des 11.11 WIB)",
     "verified": true,
     "ex": "2026-12-11",
-    "recording": "2026-12-14",
-    "idx": true
+    "recording": "2026-12-14"
    },
    {
     "ticker": "AALI",
@@ -2445,7 +2444,8 @@
     "date": "2027-01-14",
     "detail": "Solusi Bangun Indonesia akan go private (menjadi perusahaan tertutup) dan keluar dari bursa. Harga pembelian saham publik Rp960 per saham, sampai 118,84 juta saham (1,32%), dana maksimal sekitar Rp114,08 miliar. RUPS luar biasa Kamis 14 Januari 2027. Tahap pertama pembelian 18 Januari sampai 21 April 2027. Saham disuspensi sejak 31 Januari 2025, jadi tidak bisa dibeli di bursa. Di luar jendela 10 hari.",
     "source": "CNBC Indonesia, Mau Delisting, SMCB Bakal Buyback Semua Saham Investor di Harga Rp960, 2026-12-08 11:52 WIB; keterbukaan informasi BEI, SMCB, 2026-12-04 06:28 WIB",
-    "verified": false
+    "verified": true,
+    "idx": true
    },
    {
     "ticker": "TOWR",
@@ -2457,8 +2457,7 @@
     "detail": "Dividen interim Sarana Menara Nusantara. Rabu 16 Desember hari terakhir beli supaya dapat dividen (cum date). Kamis 17 Desember hari pertama tanpa dividen (ex date), harga biasanya turun kira-kira sebesar dividen. Jumat 18 Desember tanggal pencatatan. Dibayar Rabu 23 Desember. Besar dividen Rp8 per saham, total sekitar Rp450 miliar (menurut media).",
     "source": "Kalender aksi korporasi BEI (GetCalendar, salinan 9 Des 15.24 WIB)",
     "verified": true,
-    "amount_rp": 8,
-    "idx": true
+    "amount_rp": 8
    },
    {
     "ticker": "GMFI",
@@ -2756,8 +2755,8 @@
    "06:45 WIB"
   ],
   "idx": [
-   "2026-12-26",
-   "01:35 WIB"
+   "2026-12-28",
+   "06:33 WIB"
   ]
  },
  "names": {
