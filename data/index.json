@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-28",
+  "shifts": {
+   "premarket": {
+    "file": "data/2026-12-28-premarket.md",
+    "demo": false,
+    "brief": "data/2026-12-28-premarket.brief.md"
+   }
+  }
+ },
+ {
   "date": "2026-12-26",
   "shifts": {
    "weekly": {
