@@ -1,5 +1,9 @@
 [
  {
+  "date": "2026-12-29",
+  "shifts": {}
+ },
+ {
   "date": "2026-12-28",
   "shifts": {
    "evening": {
@@ -12,6 +16,9 @@
     "demo": false,
     "brief": "data/2026-12-28-premarket.brief.md"
    }
+  },
+  "missing": {
+   "plan": "Run pagi berhenti pukul 06.33: login Claude expired, perlu login ulang."
   }
  },
  {

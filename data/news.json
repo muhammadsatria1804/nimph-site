@@ -1377,55 +1377,6 @@
    "official": true
   },
   {
-   "id": "GIAA-rights-issue-rp63",
-   "time": null,
-   "tickers": [
-    "GIAA",
-    "GMFI"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Rights issue Rp63, jadwal cum masih simpang siur",
-   "impact": {
-    "score": -2,
-    "why": "Pemegang yang tidak menebus haknya turun porsinya sampai 19,51%."
-   },
-   "headline": "Rights issue Garuda di Rp63: tanggal terakhir beli untuk dapat hak masih berbeda antar sumber",
-   "summary": "Garuda Indonesia (GIAA) menjual saham baru kepada pemegang lama di Rp63 per saham. Setiap 1 miliar saham lama mendapat 242.433.592 hak beli. Jadwal awal menyebut hari terakhir beli supaya dapat hak di pasar reguler adalah Senin 21 Desember, sehingga mulai hari ini Selasa 22 Desember saham GIAA diperdagangkan tanpa hak. Satu media yang lebih baru menyebut batasnya Selasa 22 Desember. Pengumuman bursa 15 Desember menyebut daftar pemegang yang berhak ditetapkan 28 Desember, dan hak beli mulai diperdagangkan 30 Desember. Menurut media, harga tebus Rp63 lebih tinggi dari harga pasar, sehingga sebagian besar dana datang dari setoran saham anak usaha GMFI, bukan uang tunai. Satu media lain juga menyebut perdagangan tanpa hak (ex-right) di pasar reguler mulai Selasa 22 Desember. Harga GIAA sekitar Rp40 pada 21 Desember, jauh di bawah harga tebus Rp63.",
-   "why_it_matters": "Jangan membeli GIAA hanya demi hak rights issue. Kalau harga tebus di atas harga pasar, hak beli itu hampir tidak bernilai.",
-   "status": "official",
-   "event_date": "2026-12-28",
-   "sources": [
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "DISCLOSURE OF INFORMATION TO SHAREHOLDERS IN THE CONTEXT OF CAPITAL INCREASE",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_GIAA_E019_21fcf21a-ff17-4e86-b824-3adcafba348a_lamp2-20261215213115.pdf",
-     "time": "21:31 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Katadata",
-     "title": "Right Issue Garuda (GIAA) Disorot, Harga Tebus Lebih Tinggi 50% dari Harga Pasar",
-     "url": "https://katadata.co.id/finansial/bursa/6b25284690433/right-issue-garuda-giaa-disorot-harga-tebus-lebih-tinggi-50-dari-harga-pasar",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "IDX Channel",
-     "title": "Garuda (GIAA) Gelar Rights Issue 98,69 Miliar Saham, Harga Eksekusi Dipatok Rp63",
-     "url": "https://www.idxchannel.com/market-news/garuda-giaa-gelar-rights-issue-9869-miliar-saham-harga-eksekusi-dipatok-rp63",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-22",
-   "official": true
-  },
-  {
    "id": "IDEA-tender-wajib-rp66",
    "time": null,
    "tickers": [
@@ -1456,54 +1407,6 @@
    "unverified": false,
    "date": "2026-12-22",
    "official": false
-  },
-  {
-   "id": "SRTG-dividen-tambahan-rp147",
-   "time": "17:13 WIB",
-   "tickers": [
-    "SRTG"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Dividen tambahan Rp147,47, cum 28 Desember",
-   "impact": {
-    "score": 1,
-    "why": "Dividen tunai; harga biasanya turun sebesar dividen pada ex date."
-   },
-   "headline": "Saratoga membagikan dividen tambahan Rp147,47 per saham, total Rp2 triliun",
-   "summary": "Saratoga Investama Sedaya (SRTG) membagikan dividen tunai tambahan dari laba tahun buku 2025 sebesar Rp147,47 per saham, totalnya Rp2 triliun. Ini disetujui RUPS luar biasa 16 Desember 2026, dan menambah dividen Rp103,30 per saham yang sudah dibayar Juni 2026. Hari terakhir beli supaya dapat dividen (cum date) di pasar reguler Senin 28 Desember. Ex date (hari pertama tanpa dividen) Selasa 29 Desember, dan pembayaran Rabu 13 Januari 2027. Satu analis di Kontan mencatat kas SRTG sekitar Rp1,5 triliun, lebih kecil dari kebutuhan Rp2 triliun, sehingga perusahaan mengandalkan dividen dari AADI dan ADRO.",
-   "why_it_matters": "Yang membeli sampai 28 Desember mendapat Rp147,47 per saham, tetapi harga biasanya turun sekitar sebesar itu pada 29 Desember. Besar imbal hasilnya belum kami hitung karena harga terakhir SRTG belum didapat.",
-   "status": "official",
-   "event_date": "2026-12-28",
-   "sources": [
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Dividen Tunai",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_SRTG_E0X3_f142ab0d-b6bd-4d69-aa2c-b7a446574a8b-20261218171325.pdf",
-     "time": "17:13 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "EmitenNews",
-     "title": "Total Rp2T! Saratoga (SRTG) Bagi Tambahan Dividen 2025 Rp147,47/Saham",
-     "url": "https://emitennews.com/news/total-rp2t-saratoga-srtg-bagi-tambahan-dividen-2025-rp14747saham",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    },
-    {
-     "name": "Kontan",
-     "title": "SRTG Bagikan Dividen Final 2025 Tambahan, Simak Rekomendasi dan Prospeknya",
-     "url": "https://investasi.kontan.co.id/news/srtg-bagikan-dividen-final-2025-tambahan-simak-rekomendasi-dan-prospeknya",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-21",
-   "official": true
   },
   {
    "id": "GSMF-private-placement-tahap2",
@@ -1842,78 +1745,6 @@
    "official": false
   },
   {
-   "id": "GDST-dividen-interim-rp5",
-   "time": "16:23 WIB",
-   "tickers": [
-    "GDST"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Dividen interim Rp5,2 per saham",
-   "impact": {
-    "score": 1,
-    "why": "Dividen tunai kecil; harga biasanya turun sebesar dividen di hari ex date."
-   },
-   "headline": "Gunawan Dianjaya Steel (GDST) membagi dividen interim Rp5,2 per saham",
-   "summary": "GDST membagi dividen interim tahun buku 2026 sebesar Rp5,2 per saham, total Rp48,06 miliar. Laba bersih sembilan bulan pertama 2026 sebesar Rp71,88 miliar, jadi sekitar 67% laba dibagikan. Hari terakhir membeli supaya dapat dividen (cum date) Senin 28 Desember, ex date (hari pertama tanpa dividen) Selasa 29 Desember. Dividen dibayar Jumat 15 Januari 2027.",
-   "why_it_matters": "Harga GDST belum terbaca, jadi imbal hasilnya belum bisa dihitung. Harga biasanya turun sebesar dividen pada 29 Desember.",
-   "status": "official",
-   "event_date": "2026-12-28",
-   "sources": [
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Jadwal Aksi Korporasi Dividen Tunai Interim",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_GDST_E007_1162117d-d96e-4c61-90d5-4f3eb9529f7d-20261216162303.pdf",
-     "time": "16:23 WIB",
-     "primary": true,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-17",
-   "official": true
-  },
-  {
-   "id": "LPIN-naik-jelang-dividen",
-   "time": "16:15 WIB",
-   "tickers": [
-    "LPIN"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Naik 17,89% jelang dividen Rp68",
-   "impact": {
-    "score": 1,
-    "why": "Dividen Rp68 berarti imbal hasil sekitar 11,7% di harga Rp580, tetapi harga sudah naik tajam sehari setelah pengumuman."
-   },
-   "headline": "LPIN melonjak 17,89% ke Rp580 sehari setelah mengumumkan dividen interim Rp68",
-   "summary": "Saham Multi Prima Sejahtera (LPIN, pembuat busi) naik 17,89% ke Rp580 pada Kamis 17 Desember. Sehari sebelumnya perusahaan mengumumkan dividen interim Rp68 per saham, total Rp28,9 miliar, dari laba sembilan bulan pertama 2026 sebesar Rp31,3 miliar. Di harga Rp580, dividen itu sekitar 11,7% dari harga saham. Hari terakhir beli supaya dapat dividen (cum date) Senin 28 Desember, dan dividen dibayar Rabu 13 Januari 2027.",
-   "why_it_matters": "Pada hari pertama tanpa dividen (ex date, Selasa 29 Desember) harga biasanya turun sekitar sebesar dividen. Membeli setelah lonjakan 17,89% berisiko, karena sebagian besar kabar baik sudah masuk ke harga.",
-   "status": "official",
-   "event_date": "2026-12-28",
-   "sources": [
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Pembagian dividen interim",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E019_2a3a777c-54aa-4c78-93a0-7e85a0195c51-20261216161653.pdf",
-     "time": "16:16 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Okezone",
-     "title": "IHSG Hari Ini Ditutup Melemah ke Level 5.061",
-     "url": "https://economy.okezone.com/read/2026/12/17/278/3260511/ihsg-hari-ini-ditutup-melemah-ke-level-5-061",
-     "time": null,
-     "primary": false,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-17",
-   "official": true
-  },
-  {
    "id": "ENAK-private-placement",
    "time": "15:55 WIB",
    "tickers": [
@@ -1967,46 +1798,6 @@
    ],
    "unverified": false,
    "date": "2026-12-17",
-   "official": true
-  },
-  {
-   "id": "LPIN-dividen-interim-rp68",
-   "time": "16:18 WIB",
-   "tickers": [
-    "LPIN"
-   ],
-   "category": "corporate-action",
-   "scope": "company",
-   "short": "Dividen interim Rp68 per saham",
-   "impact": {
-    "score": 1,
-    "why": "Dividen tunai; harga biasanya turun sebesar dividen pada ex date."
-   },
-   "headline": "Multi Prima Sejahtera (LPIN) membagi dividen interim Rp68 per saham",
-   "summary": "Multi Prima Sejahtera, pembuat busi kendaraan, membagi dividen interim tahun buku 2026 sebesar Rp68 per saham, total Rp28,9 miliar. Dasarnya laba bersih sembilan bulan pertama 2026 sebesar Rp31,3 miliar, jadi sekitar 92% laba itu dibagikan. Hari terakhir beli supaya dapat dividen (cum date) di pasar reguler Senin 28 Desember. Hari pertama tanpa dividen (ex date) Selasa 29 Desember. Dividen dibayar Rabu 13 Januari 2027.",
-   "why_it_matters": "Dividen ini cukup besar dibanding laba, jadi bisa menarik pembeli sampai 28 Desember. Harga penutupan LPIN belum terbaca, jadi besar imbal hasil dividen belum bisa dihitung.",
-   "status": "official",
-   "event_date": "2026-12-28",
-   "sources": [
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Jadwal Aksi Korporasi Dividen Tunai Interim",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E007_986c33b8-ed0b-4b66-82fb-b0c45549c962-20261216161830.pdf",
-     "time": "16:18 WIB",
-     "primary": true,
-     "trusted": true
-    },
-    {
-     "name": "Keterbukaan informasi BEI",
-     "title": "Pembagian dividen interim",
-     "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261216_LPIN_E019_2a3a777c-54aa-4c78-93a0-7e85a0195c51-20261216161653.pdf",
-     "time": "16:16 WIB",
-     "primary": true,
-     "trusted": true
-    }
-   ],
-   "unverified": false,
-   "date": "2026-12-16",
    "official": true
   },
   {
@@ -2551,6 +2342,54 @@
   }
  ],
  "official": [
+  {
+   "id": "idx-MEJA-aa118389-9d44-4074-93fe-08c644b894dd-202",
+   "date": "2026-12-28",
+   "time": "23:39 WIB",
+   "ticker": "MEJA",
+   "category": "corporate-action",
+   "label": "Rencana rights issue",
+   "title": "Informasi atau Fakta Material lainnya RENCANA PENAMBAHAN MODAL DENGAN MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU I (\u201cPMHMETD I\u201d), RENCANA PENAMBAHAN KEGIATAN USAHA, DAN TRANSAKSI MATERIAL",
+   "subject": "RENCANA PENAMBAHAN MODAL DENGAN MEMBERIKAN HAK MEMESAN EFEK TERLEBIH DAHULU I",
+   "excerpt": "Terlampir",
+   "stated_impact": "Terlampir",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E019_aa118389-9d44-4074-93fe-08c644b894dd-20261228233902.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E019_aa118389-9d44-4074-93fe-08c644b894dd_lamp1-20261228233904.pdf"
+   ]
+  },
+  {
+   "id": "idx-MEJA-62fb7ba8-6015-45a3-b852-20cad782edf9-202",
+   "date": "2026-12-28",
+   "time": "23:38 WIB",
+   "ticker": "MEJA",
+   "category": "corporate-action",
+   "label": "Rencana rights issue",
+   "title": "Aksi Korporasi - Rencana Penambahan Modal dengan HMETD",
+   "subject": null,
+   "excerpt": "Dengan ini Perusahaan menyampaikan Informasi Rencana Penambahan Modal dengan HMETD Perseroan menyampaikan informasi sebagaimana terlampir sebagai berikut: Tanggal Pengumuman RUPS 28 Desember 2026 Tanggal RUPS 03 Februari 2027 Tanggal Keterbukaan Informasi 28 Desember 2026 Jumlah maksimal rencana pengeluaran saham dengan memberikan HMETD 4.700.000.000 Jumlah maksimal Efek yang menyertai HMETD (Contoh Waran) 470.000.000 Perkiraan periode pelaksanaan penambahan modal HMETD 22 April 2027 s.d. 28 April 2027 Rencana penggunaan dana hasil penambahan modal dengan HMETD Rencana Penggunaan Dana Hasil Persentase Rencana Penggunaan Dana Pengambilalihan 5.400.000 lembar saham atau 45,00% saham PT Trimata",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E0X1_62fb7ba8-6015-45a3-b852-20cad782edf9-20261228233834.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_MEJA_E0X1_62fb7ba8-6015-45a3-b852-20cad782edf9_lamp1-20261228233835.pdf"
+   ]
+  },
+  {
+   "id": "idx-CSMI-d485c436-d392-4abf-a639-aaa02edf58d9-202",
+   "date": "2026-12-28",
+   "time": "23:12 WIB",
+   "ticker": "CSMI",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. tanggal perihal Terlampir No Pertanyaan Jawaban 1 Terlampir Terlampir",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CSMI_E023A_d485c436-d392-4abf-a639-aaa02edf58d9-20261228231258.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CSMI_E023A_d485c436-d392-4abf-a639-aaa02edf58d9_lamp1-20261228231258.pdf"
+   ]
+  },
   {
    "id": "idx-INDY-3c4ff197-7f5d-4fea-b2ed-fef68b325eb8-202",
    "date": "2026-12-28",
@@ -3545,8 +3384,8 @@
    "17:40 WIB"
   ],
   "idx": [
-   "2026-12-28",
-   "22:50 WIB"
+   "2026-12-29",
+   "02:06 WIB"
   ]
  },
  "names": {
@@ -3578,6 +3417,7 @@
   "CDIA": "Chandra Daya Investasi",
   "CFIN": "Clipan Finance Indonesia",
   "CITA": "Cita Mineral Investindo",
+  "CSMI": "Cipta Selera Murni",
   "CUAN": "Petrindo Jaya Kreasi",
   "DEWA": "Darma Henwa",
   "DEWI": "Dewi Shri Farmindo",
@@ -3614,6 +3454,7 @@
   "LPIN": "Multi Prima Sejahtera",
   "MANG": "Manggung Polahraya",
   "MEDC": "Medco Energi Internasional",
+  "MEJA": "Harta Djaya Karya",
   "MMIX": "Multi Medika Internasional",
   "MTEL": "Dayamitra Telekomunikasi",
   "NCKL": "Trimegah Bangun Persada",
