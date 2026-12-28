@@ -2158,7 +2158,56 @@
    "official": false
   }
  ],
- "official": [],
+ "official": [
+  {
+   "id": "idx-OASA-36eb4ec1-65df-44a3-b187-bc9bc62ff6b8-202",
+   "date": "2026-12-28",
+   "time": "11:21 WIB",
+   "ticker": "OASA",
+   "category": "corporate-action",
+   "label": "Rencana tambah modal",
+   "title": "Informasi atau Fakta Material lainnya KETERBUKAAN INFORMASI KEPADA PEMEGANG SAHAMSEHUBUNGAN DENGAN RENCANA PELAKSANAAN PENAMBAHAN MODAL TANPA HAK MEMESAN EFEK TERLEBIH DAHULU",
+   "subject": "KETERBUKAAN INFORMASI KEPADA PEMEGANG SAHAM SEHUBUNGAN DENGAN RENCANA",
+   "excerpt": "KETERBUKAAN INFORMASI KEPADA PEMEGANG SAHAM SEHUBUNGAN DENGAN RENCANA PELAKSANAAN PENAMBAHAN MODAL TANPA HAK MEMESAN EFEK TERLEBIH DAHULU Dengan ini kami untuk dan atas nama perusahaan menyampaikan Laporan Informasi atau Fakta Material sebagai berikut: Nama Emiten PT Maharaksa Biru Energi Tbk Bidang Usaha Energi Terbarukan Telepon (021) 50105555 Faksimili Alamat surat elektronik (E-Mail) info@maharaksabiru.com Tanggal Kejadian 22 Desember 2026 Jenis Informasi atau Fakta Material Informasi atau Fakta Material lainnya Uraian Informasi atau Fakta Material Dampak kejadian, informasi atau fakta material tersebut terhadap kegiatan operasional, hukum, kondisi keuangan, atau kelangsungan usaha Emite",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_OASA_E019_36eb4ec1-65df-44a3-b187-bc9bc62ff6b8-20261228112117.pdf",
+   "files": []
+  },
+  {
+   "id": "idx-CDIA-57c8708e-449f-40d7-8549-1acdce49ad67-202",
+   "date": "2026-12-28",
+   "time": "09:22 WIB",
+   "ticker": "CDIA",
+   "category": "news",
+   "label": "Kabar kinerja",
+   "title": "Informasi atau Fakta Material lainnya Siaran Pers: Dorong Pengembangan Infrastruktur Pengolahan Sampah Terintegrasi, Chandra Waste Energy dan Denera Jalin Kemitraan Pengembangan PSEL Serang Raya",
+   "subject": "Siaran Pers: Dorong Pengembangan Infrastruktur Pengolahan Sampah Terintegrasi, Chandra Waste Energy dan",
+   "excerpt": "Sebagaimana terlampir.",
+   "stated_impact": "-",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CDIA_E019_57c8708e-449f-40d7-8549-1acdce49ad67-20261228092222.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CDIA_E019_57c8708e-449f-40d7-8549-1acdce49ad67_lamp1-20261228092222.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_CDIA_E019_57c8708e-449f-40d7-8549-1acdce49ad67_lamp2-20261228092222.pdf"
+   ]
+  },
+  {
+   "id": "idx-FMII-abfd939c-84fd-4aff-a129-8b4cb726bf27-202",
+   "date": "2026-12-28",
+   "time": "09:10 WIB",
+   "ticker": "FMII",
+   "category": "news",
+   "label": "Transaksi dengan pihak terafiliasi",
+   "title": "Keterbukaan Informasi Transaksi Afiliasi",
+   "subject": null,
+   "excerpt": "Perseroan menyampaikan informasi tentang Keterbukaan Informasi Transaksi Afiliasi berikut: Tanggal Transaksi 23 Desember 2026 Obyek Transaksi a) Pihak-pihak yang melakukan transaksi ; \u00b7 Informasi tentang Perseroan : Nama : PT.Fortune Mate Indonesia Tbk. (\u201cPT FMI\u201d) Alamat Kantor: Gedung Gozco Jalan Raya Darmo No: 54-56, Lantai 6, Surabaya 60265, Email: corsec@fmiindo.com Telpon : +62 31 5612818 (hunting); PT Fortune Mate Indonesia Tbk adalah merupakan perusahaan Real Estate,dan pemegang 99,99 % saham PT ISWP. \u00b7 Informasi tentang Entitas Anak Perseroan : Nama : PT Indosuryo Wahyupahala (\u201cPT ISWP\u201d) Alamat Kantor: Jl Tambak Sawah No:12 RT007RW001, Desa Tambakrejo, Kec.Waru Kab. Sidoarjo PT ISWP ",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_FMII_E025A_abfd939c-84fd-4aff-a129-8b4cb726bf27-20261228091009.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_FMII_E025A_abfd939c-84fd-4aff-a129-8b4cb726bf27_lamp1-20261228091011.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_FMII_E025A_abfd939c-84fd-4aff-a129-8b4cb726bf27_lamp2-20261228091014.pdf"
+   ]
+  }
+ ],
  "calendar": {
   "updated": "2026-12-23T17:30+07:00",
   "window_trading_days": 10,
@@ -2756,7 +2805,7 @@
   ],
   "idx": [
    "2026-12-28",
-   "06:33 WIB"
+   "12:35 WIB"
   ]
  },
  "names": {
@@ -2787,6 +2836,7 @@
   "ELSA": "Elnusa",
   "ENAK": "Champ Resto Indonesia",
   "ENRG": "Energi Mega Persada",
+  "FMII": "Fortune Mate Indonesia",
   "GDST": "Gunawan Dianjaya Steel",
   "GEMS": "Golden Energy Mines",
   "GIAA": "Garuda Indonesia (Persero)",
