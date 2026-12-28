@@ -2160,6 +2160,20 @@
  ],
  "official": [
   {
+   "id": "idx-PGEO-71a88981-3c6d-4ad7-9e95-f8cc5994a15c-202",
+   "date": "2026-12-28",
+   "time": "13:54 WIB",
+   "ticker": "PGEO",
+   "category": "news",
+   "label": "Kontrak atau kerja sama baru",
+   "title": "Informasi atau Fakta Material lainnya PGE\u2013PLN Teken PJBL 45 MW, Perkuat Kolaborasi Panas Bumi di Ulubelu dan Lahendong",
+   "subject": "PGE\u2013PLN Teken PJBL 45 MW, Perkuat Kolaborasi Panas Bumi di Ulubelu dan Lahendong",
+   "excerpt": "PT Pertamina Geothermal Energy Tbk (PGE) (IDX: PGEO) dan PT PLN (Persero) menyiapkan tambahan 45 megawatt (MW) listrik panas bumi dari Ulubelu, Lampung, dan Lahendong, Sulawesi Utara. Langkah ini ditandai dengan penandatanganan Perjanjian Jual Beli Tenaga Listrik (PJBL) antara PLN dan dua perusahaan patungan PGE bersama PT PLN Indonesia Geothermal (PLN IGEO) pada Rabu (23/12). Direktur Utama PLN Suroso Isnandar menandatangani PJBL PLTP Ulubelu Bottoming Unit berkapasitas 30 MW bersama Direktur Utama PT Geothermal Power Indonesia Ulubelu (GEPI Ulubelu) Edy Sudarmadi. Untuk PLTP Lahendong Bottoming Unit berkapasitas 15 MW, Suroso menandatangani PJBL bersama Direktur Utama PT Geothermal Power I",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PGEO_E019_71a88981-3c6d-4ad7-9e95-f8cc5994a15c-20261228135431.pdf",
+   "files": []
+  },
+  {
    "id": "idx-TBMS-ecd46cbb-484d-4ca7-8253-b225b594d4a3-202",
    "date": "2026-12-28",
    "time": "13:10 WIB",
@@ -2838,7 +2852,7 @@
   ],
   "idx": [
    "2026-12-28",
-   "13:20 WIB"
+   "13:55 WIB"
   ]
  },
  "names": {
@@ -2896,6 +2910,7 @@
   "NOBU": "Bank Nationalnobu",
   "OASA": "Maharaksa Biru Energi",
   "PACK": "Abadi Nusantara Hijau Investama",
+  "PGEO": "Pertamina Geothermal Energy",
   "PGJO": "Bahtera Bumi Raya",
   "PKPK": "Paragon Karya Perkasa",
   "POLA": "Pool Advista Finance",
