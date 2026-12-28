@@ -2160,6 +2160,39 @@
  ],
  "official": [
   {
+   "id": "idx-TBMS-ecd46cbb-484d-4ca7-8253-b225b594d4a3-202",
+   "date": "2026-12-28",
+   "time": "13:10 WIB",
+   "ticker": "TBMS",
+   "category": "issue",
+   "label": "Menjawab pertanyaan bursa",
+   "title": "Penjelasan atas Permintaan Penjelasan Bursa (Publish)",
+   "subject": null,
+   "excerpt": "Permintaan Penjelasan Bursa Berikut kami sampaikan Penjelasan atas surat Bursa No. S-16019/BEI.PP1/12-2026 tanggal 22 Desember 2026 perihal Permintaan Penjelasan Atas Volatilitas Transaksi Efek PT Tembaga Mulia Semanan, Tbk No Pertanyaan Jawaban 1 Apakah Perseroan mengetahui adanya informasi atau fakta material yang dapat mempengaruhi nilai efek perusahaan atau keputusan investasi pemodal sebagaimana diatur dalam Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Oleh Emiten Atau Perusahaan Publik? Perseroan mengetahui dan memahami Peraturan Otoritas Jasa Keuangan Nomor 31/POJK.04/2015 Tentang Keterbukaan Informasi Atau Fakta Material Ole",
+   "stated_impact": null,
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TBMS_E023A_ecd46cbb-484d-4ca7-8253-b225b594d4a3-20261228131027.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_TBMS_E023A_ecd46cbb-484d-4ca7-8253-b225b594d4a3_lamp1-20261228131028.pdf"
+   ]
+  },
+  {
+   "id": "idx-PGJO-5b182c3e-2f40-4466-8640-3508b5ed0d82-202",
+   "date": "2026-12-28",
+   "time": "12:31 WIB",
+   "ticker": "PGJO",
+   "category": "news",
+   "label": "Transaksi dengan pihak terafiliasi",
+   "title": "Informasi atau Fakta Material lainnya Penyampaian Perubahan dan/atau Tambahan Informasi atas RencanaTransaksi Afiliasi dan Transaksi Material PT Bahtera Bumi Raya Tbk.",
+   "subject": "Penyampaian Perubahan dan/atau Tambahan Informasi atas Rencana Transaksi Afiliasi dan Transaksi Material",
+   "excerpt": "Untuk memenuhi ketentuan Peraturan Otoritas Jasa Keuangan No.17/POJK.04/2020 tentang Transaksi Material dan Perubahan Kegiatan Usaha, bersama ini Perseroan menyampaikan Perubahan dan/atau Tambahan atas Keterbukaan Informasi kepada Pemegang Saham PT Bahtera Bumi Raya Tbk. (\u201cPerseroan\u201d) yang sebelumnya telah diumumkan pada tanggal 23 November 2026, sehubungan dengan rencana pelaksanaan Rapat Umum Pemegang Saham Luar Biasa Perseroan pada tanggal 30 Desember 2026.",
+   "stated_impact": "Agar pemegang saham Perseroan mendapatkan informasi yang terkini terkait mata acara RUPSLB yang akan dilaksanakan pada tanggal 30 Desember 2026 mendatang.",
+   "url": "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PGJO_E019_5b182c3e-2f40-4466-8640-3508b5ed0d82-20261228123110.pdf",
+   "files": [
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PGJO_E019_5b182c3e-2f40-4466-8640-3508b5ed0d82_lamp1-20261228123111.pdf",
+    "https://www.idx.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261228_PGJO_E019_5b182c3e-2f40-4466-8640-3508b5ed0d82_lamp2-20261228123111.pdf"
+   ]
+  },
+  {
    "id": "idx-OASA-36eb4ec1-65df-44a3-b187-bc9bc62ff6b8-202",
    "date": "2026-12-28",
    "time": "11:21 WIB",
@@ -2805,7 +2838,7 @@
   ],
   "idx": [
    "2026-12-28",
-   "12:35 WIB"
+   "13:20 WIB"
   ]
  },
  "names": {
@@ -2878,6 +2911,7 @@
   "SMCB": "Solusi Bangun Indonesia",
   "SRTG": "Saratoga Investama Sedaya",
   "TBIG": "Tower Bersama Infrastructure",
+  "TBMS": "Tembaga Mulia Semanan",
   "TKIM": "Pabrik Kertas Tjiwi Kimia",
   "TOWR": "Sarana Menara Nusantara",
   "TPIA": "Chandra Asri Pacific",
